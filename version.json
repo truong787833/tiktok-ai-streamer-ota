@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.4",
-  "build": 5,
+  "version": "1.0.5",
+  "build": 6,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.4/update_v1.0.4.zip",
-  "changelog": "Tự động sơ-vin gọn gàng vào quần âu đen + thắt lưng da khóa bạc cho tất cả áo 3D, lọc sạch câu đố trùng đáp án + tự động sinh ngầm câu đố mẹo Việt Nam vô tận, bắt buộc gọi rõ tên khán giả (chuẩn hóa cả font kiểu đặc biệt), thêm nút 1-Click 'Vào chủ đề ngay', và khen cả người thắng #1 lẫn những người trả lời đúng ngay sau đó."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.5/update_v1.0.5.zip",
+  "changelog": "Thêm dải chữ chạy ngang phát sáng vinh danh tối đa 5 người trả lời đúng (người nhanh nhất #1 + tối đa 4 bạn trả lời đúng tiếp theo) ngay dưới khung Đáp án, tự động cập nhật theo thời gian thực và chạy xuyên suốt 45 giây cả khi sang câu hỏi mới."
 }
