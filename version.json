@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.3",
-  "build": 4,
+  "version": "1.0.4",
+  "build": 5,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.3/update_v1.0.3.zip",
-  "changelog": "Sửa lỗi tự tắt máy chủ 127.0.0.1 ERR_CONNECTION_REFUSED trên máy khách khi Microsoft Edge chạy nền, bổ sung tự động khởi động lại Server khi gặp sự cố, nâng cấp giọng nói & cách trả lời tự nhiên (temp 0.65, bỏ câu khuôn mẫu)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.4/update_v1.0.4.zip",
+  "changelog": "Tự động sơ-vin gọn gàng vào quần âu đen + thắt lưng da khóa bạc cho tất cả áo 3D, lọc sạch câu đố trùng đáp án + tự động sinh ngầm câu đố mẹo Việt Nam vô tận, bắt buộc gọi rõ tên khán giả (chuẩn hóa cả font kiểu đặc biệt), thêm nút 1-Click 'Vào chủ đề ngay', và khen cả người thắng #1 lẫn những người trả lời đúng ngay sau đó."
 }
