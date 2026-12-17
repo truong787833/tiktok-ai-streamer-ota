@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.22",
-  "build": 23,
+  "version": "1.0.23",
+  "build": 24,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.22/update_v1.0.22.zip",
-  "changelog": "Sửa triệt để âm thanh khi phát Video MP4 trên Tivi & tải Video nhạc nền (gỡ khóa tắt tiếng mặc định, mở autoplay Edge và fallback FFmpeg từ imageio); nâng cấp bộ lọc GPU Chroma Key 2 lớp khử sạch 100% sọc trắng/lóa nháy bên trong màn hình Tivi; ghi config.json an toàn chống mất cài đặt."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.23/update_v1.0.23.zip",
+  "changelog": "Đồng bộ khớp tức thì clip Nhận quà vui & Vẫy tay chào theo tiếng AI phát: nạp trước video từ lúc đệm audio (khử trễ nhịp miệng) và tự động nối tiếp sang clip Nói chuyện sau khi hết 1 nhịp chào/cảm ơn."
 }
