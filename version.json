@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.47",
-  "build": 48,
+  "version": "1.0.48",
+  "build": 49,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.47/update_v1.0.47.zip",
-  "changelog": "Đại tu Bộ 5 Mini-Game Show tương tác (Đuổi Hình Bắt Chữ, Nối Từ Thần Tốc, Đấu Trường 2 Phe, Đoán Bí Mật, Mở Thẻ Thông Điệp): (1) Kho 65+ câu Đuổi Hình Bắt Chữ thuần Việt + lưu lịch sử chống lặp game_history.json + tự sinh câu hỏi vô hạn bằng Gemini, (2) Tích hợp Quà tặng thông minh cho cả 5 game (mở chữ gợi ý, cứu từ & +2 chuỗi, bơm lực kéo, mở mật mã, rút thẻ Gold VIP SSR/SR), (3) Nâng cấp giọng AI MC tự nhiên, hóm hỉnh như người live thật, (4) Giao diện foil 3D-bevel, thanh VS Clash rực sáng & thẻ Tarot Hologram."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.48/update_v1.0.48.zip",
+  "changelog": "Chống nhấp nháy tuyệt đối & nâng cấp ảnh 3D + ô chữ Đuổi Hình Bắt Chữ: (1) Chỉ cập nhật text đồng hồ đếm ngược mỗi giây thay vì vẽ lại toàn bộ bảng Game -> hết 100% nhấp nháy, (2) Thay emoji hệ thống 2D bằng ảnh Emoji 3D bóng đẹp chuẩn Apple (kèm fallback an toàn), (3) Làm lại bảng ô chữ vuông bo góc 3D sắc nét, không vỡ dòng giữa từ và thu gọn đẹp cho cả câu tục ngữ 6 tiếng."
 }
