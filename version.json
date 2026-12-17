@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.41",
-  "build": 42,
+  "version": "1.0.42",
+  "build": 43,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.41/update_v1.0.41.zip",
-  "changelog": "Nâng cấp đột phá Đấu Trường Săn Boss với Canvas VFX 60fps toàn khung (kiếm khí phát sáng, tia sét rồng phân nhánh, cầu thiên thạch nổ sóng xung kích, pháo hoa KO!), âm thanh chiến đấu Web Audio SFX, thanh máu trắng tụt trễ kiểu game đối kháng, 5 nút test chiêu ngay trên Dashboard; đồng thời giữ nguyên đọc quà bình thường cho các game/chế độ live khác."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.42/update_v1.0.42.zip",
+  "changelog": "Ra mắt Bộ 3 Siêu Phẩm Game 3D WebGL (Three.js) tràn màn hình 9:16 + Streamer PiP Cam + Avatar TikTok thật của người chơi: (1) 🐉 Săn Boss Đại Chiến 3D (chưởng đẩy lực 3D, sét/thiên thạch/pháo hoa 3D), (2) 🏰 Bảo Vệ Thành MC 3D (tháp pha lê, khiên năng lượng & đợt quái 3D, MC kêu cứu thật), (3) 🏎️ Đường Đua Thần Tốc 3D (đường đua Neon 4 làn cuộn 60fps, bật Nitro vượt top #1)."
 }
