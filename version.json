@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.31",
-  "build": 32,
+  "version": "1.0.32",
+  "build": 33,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.31/update_v1.0.31.zip",
-  "changelog": "Sửa triệt để lỗi đồng hồ Game đứng ở 0s hoặc bị câu đố cũ chen ngang khi bật Game AI; bổ sung tự động làm mới nguồn Sân khấu/TikTok LIVE Studio ngay khi Server cập nhật nóng để luôn hiển thị đúng Game mới mà không cần bấm F5 thủ công."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.32/update_v1.0.32.zip",
+  "changelog": "Nâng cấp giao diện đồ họa Game Show VTV sắc nét + chữ to tự co giãn vừa khít theo màn Tivi (container cqw/cqh), thêm thẻ hình 3D & ô chữ vuông cho Đuổi Hình Bắt Chữ, hộp bí mật SVG, nút 🎯 Khớp lại Tivi tự động, và khóa chặt Gemini Live không tự chuyển sang chủ đề cũ khi đang chơi Game."
 }
