@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.42",
-  "build": 43,
+  "version": "1.0.43",
+  "build": 44,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.42/update_v1.0.42.zip",
-  "changelog": "Ra mắt Bộ 3 Siêu Phẩm Game 3D WebGL (Three.js) tràn màn hình 9:16 + Streamer PiP Cam + Avatar TikTok thật của người chơi: (1) 🐉 Săn Boss Đại Chiến 3D (chưởng đẩy lực 3D, sét/thiên thạch/pháo hoa 3D), (2) 🏰 Bảo Vệ Thành MC 3D (tháp pha lê, khiên năng lượng & đợt quái 3D, MC kêu cứu thật), (3) 🏎️ Đường Đua Thần Tốc 3D (đường đua Neon 4 làn cuộn 60fps, bật Nitro vượt top #1)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.43/update_v1.0.43.zip",
+  "changelog": "Nâng cấp đồ họa AAA cho Bộ 3 Game 3D WebGL: (1) Tách nền trong suốt (transparent cutout) toàn bộ nhân vật Hero & 6 Boss trên bệ đá vòng tròn ma pháp xoay 3D, (2) Hiệu ứng UnrealBloomPass HDR + bầu trời tinh vân GLSL SkyDome + sàn đá nứt dung nham/nhựa đường ướt phản chiếu, (3) Chùm tia năng lượng GLSL Plasma uốn lượn cho Săn Boss, Thành Lũy 4 tháp + khiên lục giác + quái vật cutout cho Bảo Vệ Thành MC, và Siêu xe F1 Cyber 3D đa khối + luồng tốc độ cao cho Đường Đua Thần Tốc."
 }
