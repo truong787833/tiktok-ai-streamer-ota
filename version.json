@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.43",
-  "build": 44,
+  "version": "1.0.44",
+  "build": 45,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.43/update_v1.0.43.zip",
-  "changelog": "Nâng cấp đồ họa AAA cho Bộ 3 Game 3D WebGL: (1) Tách nền trong suốt (transparent cutout) toàn bộ nhân vật Hero & 6 Boss trên bệ đá vòng tròn ma pháp xoay 3D, (2) Hiệu ứng UnrealBloomPass HDR + bầu trời tinh vân GLSL SkyDome + sàn đá nứt dung nham/nhựa đường ướt phản chiếu, (3) Chùm tia năng lượng GLSL Plasma uốn lượn cho Săn Boss, Thành Lũy 4 tháp + khiên lục giác + quái vật cutout cho Bảo Vệ Thành MC, và Siêu xe F1 Cyber 3D đa khối + luồng tốc độ cao cho Đường Đua Thần Tốc."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.44/update_v1.0.44.zip",
+  "changelog": "Thiết kế lại toàn diện Bộ 3 Game 3D WebGL chuẩn Game Live Full-Bleed 9:16: (1) 3 bức nền đấu trường sử thi 9:16 sắc nét (Lửa vs Sét, Bầu trời Cực quang Thành lũy, Thành phố Cyberpunk Neon), (2) Chuyển động chiến đấu thật (Chiến Thần lao chém, nhát kiếm khí 3D, Boss giật lùi & nháy đỏ khi trúng đòn, số sát thương -160 💥 bay nổi + Banner chiêu thức), (3) Bố cục HUD không đè mặt nhân vật (PiP Cam MC & Ủng hộ gọn góc trên, thanh Quà-Chiêu nằm gọn cạnh dưới), (4) Khiên Thành lũy trong suốt hiện rõ 4 tháp & siêu xe F1 Cyber trên đường đua Neon."
 }
