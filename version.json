@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.14",
-  "build": 15,
+  "version": "1.0.15",
+  "build": 16,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.14/update_v1.0.14.zip",
-  "changelog": "Hỗ trợ nạp 1 hoặc nhiều tệp .txt bộ câu hỏi Trắc Nghiệm A-B-C-D trực tiếp vào chế độ đang live — tự động lọc trùng tuyệt đối, phát hết tệp này tự động nối sang tệp tiếp theo và nối mượt về kho mặc định không bao giờ dừng giữa chừng."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.15/update_v1.0.15.zip",
+  "changelog": "Sửa triệt để lỗi AI đọc lộn sang câu hỏi cũ hoặc đọc lặp 2 lần trong chế độ Trắc Nghiệm A-B-C-D bằng cách làm mới sạch phiên Gemini Live giữa mỗi câu hỏi mới và khóa đọc nguyên văn đúng 1 lần."
 }
