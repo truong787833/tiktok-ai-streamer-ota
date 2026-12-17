@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.20",
-  "build": 21,
+  "version": "1.0.21",
+  "build": 22,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.20/update_v1.0.20.zip",
-  "changelog": "Sửa lỗi thiếu typing Optional trên API Tivi Maket (/api/stage/maket-select) và bật Tự động lưu mọi thay đổi cài đặt theo thời gian thực để tắt ứng dụng mở lại luôn ghi nhớ 100% cấu hình đã chọn."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.21/update_v1.0.21.zip",
+  "changelog": "Bật âm thanh cho Video phát trên Tivi Studio VTV (tự nhỏ lại nhẹ khi AI nói) + thêm thanh tăng giảm âm lượng (0–100%) kèm nút Tắt/Bật tiếng nhanh cho cả Video Tivi lẫn mục Âm thanh phòng Live."
 }
