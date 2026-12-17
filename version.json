@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.39",
-  "build": 40,
+  "version": "1.0.40",
+  "build": 41,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.39/update_v1.0.39.zip",
-  "changelog": "Thay thế toàn bộ icon/hình vẽ Boss cũ bằng 6 bức ảnh chân dung AI sắc nét chuẩn game AAA cho từng cấp Boss (Rồng Lửa Cổ Đại, Robot Khổng Lồ, Bạch Tuộc Biển Sâu, Đĩa Bay Hành Tinh Lạ, Phượng Hoàng Bất Tử, Chúa Tể Bóng Đêm) kèm hiệu ứng chém, rung lắc, KO và đếm ngược hồi sinh Boss mới."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.40/update_v1.0.40.zip",
+  "changelog": "Bổ sung Bảng Quà & Chiêu Thức rõ từng loại quà (Kiếm Hoa -20 HP, Bão Tuyết -45 HP, Thiết Chùy -80 HP, Lôi Đình -160 HP, Thiên Thạch -350 HP) + Thanh Chiêu Thức nổi theo màu đòn đánh trên đấu trường Boss; đồng thời chống ùn ứ giọng AI (gộp hàng đợi, giãn cách 7s & dọn thoại cũ quá 5s) để AI luôn theo kịp nhịp hạ Boss/qua màn."
 }
