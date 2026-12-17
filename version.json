@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.34",
-  "build": 35,
+  "version": "1.0.35",
+  "build": 36,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.34/update_v1.0.34.zip",
-  "changelog": "Tự động bật tách nền xanh Tivi (#00FF00) và đưa bảng Game AI chui lọt thẳng vào bên trong Tivi sau lưng MC hễ phát hiện cảnh có Tivi xanh hoặc chọn cảnh Tivi, kể cả khi chưa tick mục Bật tách nền trong Cảnh & Nhạc."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.35/update_v1.0.35.zip",
+  "changelog": "Sửa lỗi tryAutoDetectGreenScreen bị bỏ qua khi khung Tivi chưa bật (canvas.clientWidth=0) bằng cách lấy kích thước từ .stage-frame, giúp tự động dò chuẩn tọa độ Tivi xanh (7.5%..92.4% x 13%..40.7%) và đưa Game AI lọt khít 100% vào bên trong Tivi."
 }
