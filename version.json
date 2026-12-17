@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.6",
-  "build": 7,
+  "version": "1.0.7",
+  "build": 8,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.6/update_v1.0.6.zip",
-  "changelog": "Bổ sung chế độ Trắc Nghiệm A-B-C-D 20 giây (chấm % chuẩn 100%, mỗi người 1 phiếu, tự động cộng điểm BXH Top 1-10 + Top Quà 2 bên màn hình hiện đầy đủ tên), ngẫu nhiên hóa toàn bộ 713 câu thuần Việt chuẩn xác không trùng lặp, tối ưu MC dẫn tự nhiên, và sơ-vin quần âu ôm dáng kèm thắt lưng khóa bạc sắc nét cho nhân vật 3D."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.7/update_v1.0.7.zip",
+  "changelog": "Tối ưu đồng hồ Trắc Nghiệm A-B-C-D: nhận phiếu & tính % ngay khi câu hỏi vừa hiện, đồng hồ 15 giây chỉ bắt đầu chạy sau khi AI đọc xong câu hỏi — khắc phục hoàn toàn độ trễ TikTok LIVE để không sót phiếu khán giả."
 }
