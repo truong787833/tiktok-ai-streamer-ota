@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.28",
-  "build": 29,
+  "version": "1.0.29",
+  "build": 30,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.28/update_v1.0.28.zip",
-  "changelog": "Bảo toàn 100% Top Quà, Điểm BXH Trả lời đúng 1-10, Câu hỏi/Phiếu A-B-C-D đang chạy, Game AI & thống kê phiên LIVE khi bấm Cập nhật nóng Server hoặc Cài bản mới OTA (tự động lưu qua live_session_state.json và khôi phục ngay sau ~2 giây)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.29/update_v1.0.29.zip",
+  "changelog": "Bảo toàn trọn vẹn cả câu đang hỏi, 4 đáp án A-B-C-D, tỷ lệ % bình chọn dở, kết quả vừa công bố và câu/đáp án Game AI đang mở khi Cập nhật nóng Server — giữ nhịp chạy liên tục không nhảy bỏ câu hay reset đồng hồ."
 }
