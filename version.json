@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.30",
-  "build": 31,
+  "version": "1.0.31",
+  "build": 32,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.30/update_v1.0.30.zip",
-  "changelog": "Tối ưu trải nghiệm 1-Click cho tab 🎮 Game AI: khi bấm chọn Game tự động ẩn bảng Trắc nghiệm A-B-C-D tránh đè chữ, tự tạm nhường luồng AI, hỗ trợ kéo chỉnh vị trí Khung Game nổi (game_hud) khi dùng cảnh không có Tivi, và hiển thị hướng dẫn 3 bước ngay trong tab."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.31/update_v1.0.31.zip",
+  "changelog": "Sửa triệt để lỗi đồng hồ Game đứng ở 0s hoặc bị câu đố cũ chen ngang khi bật Game AI; bổ sung tự động làm mới nguồn Sân khấu/TikTok LIVE Studio ngay khi Server cập nhật nóng để luôn hiển thị đúng Game mới mà không cần bấm F5 thủ công."
 }
