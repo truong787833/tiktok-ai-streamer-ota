@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.48",
-  "build": 49,
+  "version": "1.0.49",
+  "build": 50,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.48/update_v1.0.48.zip",
-  "changelog": "Chống nhấp nháy tuyệt đối & nâng cấp ảnh 3D + ô chữ Đuổi Hình Bắt Chữ: (1) Chỉ cập nhật text đồng hồ đếm ngược mỗi giây thay vì vẽ lại toàn bộ bảng Game -> hết 100% nhấp nháy, (2) Thay emoji hệ thống 2D bằng ảnh Emoji 3D bóng đẹp chuẩn Apple (kèm fallback an toàn), (3) Làm lại bảng ô chữ vuông bo góc 3D sắc nét, không vỡ dòng giữa từ và thu gọn đẹp cho cả câu tục ngữ 6 tiếng."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.49/update_v1.0.49.zip",
+  "changelog": "Tối ưu hiệu năng & triệt tiêu giật khựng khung hình trên TikTok LIVE Studio: (1) Tắt 10 lớp backdrop-filter blur nặng GPU đè lên video 1080x1920, (2) Tối ưu WebGL Chroma Key Tivi (giới hạn 30fps khớp LIVE Studio, bỏ DPR=2 thừa và không upload texture video ẩn lên GPU mỗi khung hình)."
 }
