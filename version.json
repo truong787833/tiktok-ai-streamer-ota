@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.38",
-  "build": 39,
+  "version": "1.0.39",
+  "build": 40,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.38/update_v1.0.38.zip",
-  "changelog": "Nâng cấp toàn diện Game #6 🐉 Săn Boss Tiếp Sức thành Đấu Trường Chiến Đấu Hoạt Ảnh: Boss SVG thiết kế riêng 6 cấp độ có hào quang động, hiệu ứng chém sáng/rung lắc/nhảy số sát thương (-XX HP 💥) khi nhận Quà tặng & Tim/Comment, bảng chỉ số kỹ năng rõ ràng và tự đếm ngược triệu hồi Boss mới không bị đứng 0s."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.39/update_v1.0.39.zip",
+  "changelog": "Thay thế toàn bộ icon/hình vẽ Boss cũ bằng 6 bức ảnh chân dung AI sắc nét chuẩn game AAA cho từng cấp Boss (Rồng Lửa Cổ Đại, Robot Khổng Lồ, Bạch Tuộc Biển Sâu, Đĩa Bay Hành Tinh Lạ, Phượng Hoàng Bất Tử, Chúa Tể Bóng Đêm) kèm hiệu ứng chém, rung lắc, KO và đếm ngược hồi sinh Boss mới."
 }
