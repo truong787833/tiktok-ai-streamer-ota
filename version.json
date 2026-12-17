@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.24",
-  "build": 25,
+  "version": "1.0.25",
+  "build": 26,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.24/update_v1.0.24.zip",
-  "changelog": "Bổ sung Chế độ An toàn TikTok LIVE (Nhãn công khai AIGC kéo thả tùy ý, tự khử từ/chữ nhạy cảm TOP QUÀ -> ỦNG HỘ trong giao diện & lời nói AI, dải chuyển động vi mô chống bắt lặp khung hình) và sửa lỗi cắt chữ hai bên khung Đố vui khi kéo chỉnh."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.25/update_v1.0.25.zip",
+  "changelog": "Sửa lỗi không kéo chỉnh được Nhãn AIGC trong Kéo chỉnh bố cục (cho phép nắm kéo cả thanh tiêu đề xanh, nâng z-index lên trên cùng và chống trình duyệt cache HTML cũ)."
 }
