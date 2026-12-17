@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.46",
-  "build": 47,
+  "version": "1.0.47",
+  "build": 48,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.46/update_v1.0.46.zip",
-  "changelog": "Nâng cấp lối chơi & hiệu ứng riêng biệt chuẩn Studio cho cả 3 Game 3D (Swarm Overhaul): (1) Bảo Vệ Thành MC bỏ giới hạn thời gian thua (chỉ thua khi Thành hết 0 HP), quái vật nhỏ gọn có thanh HP 3D từng con, quà tặng tung chiêu riêng (Bão Tuyết đóng băng, Thiết Chùy đẩy lùi, Lôi Đình sét chuỗi, Thiên Thạch nổ toàn map), (2) Đường Đua Thần Tốc có 5 hạng xe (Street → GT → F1 → Hyper → Mech) chạy chuẩn 4 làn, bản đồ 4 chặng cảnh vật thay đổi động, và Spotlight chùm sáng vàng + zoom nhẹ vào xe người vừa tặng quà, (3) Săn Boss thêm cơ chế Boss Cuồng Nộ & Combo chiêu thức riêng từng quà."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.47/update_v1.0.47.zip",
+  "changelog": "Đại tu Bộ 5 Mini-Game Show tương tác (Đuổi Hình Bắt Chữ, Nối Từ Thần Tốc, Đấu Trường 2 Phe, Đoán Bí Mật, Mở Thẻ Thông Điệp): (1) Kho 65+ câu Đuổi Hình Bắt Chữ thuần Việt + lưu lịch sử chống lặp game_history.json + tự sinh câu hỏi vô hạn bằng Gemini, (2) Tích hợp Quà tặng thông minh cho cả 5 game (mở chữ gợi ý, cứu từ & +2 chuỗi, bơm lực kéo, mở mật mã, rút thẻ Gold VIP SSR/SR), (3) Nâng cấp giọng AI MC tự nhiên, hóm hỉnh như người live thật, (4) Giao diện foil 3D-bevel, thanh VS Clash rực sáng & thẻ Tarot Hologram."
 }
