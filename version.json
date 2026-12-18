@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.97",
-  "build": 98,
+  "version": "1.0.98",
+  "build": 99,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.97/update_v1.0.97.zip",
-  "changelog": "Thêm 10 giây đếm ngược 3-2-1 vào vạch xuất phát trước mỗi chặng Đường Đua 3D (xe xuất hiện tại 0% rồi hiện BẮT ĐẦU! BỨT TỐC!) và MC luôn hướng dẫn cách chơi khi vắng bình luận."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.98/update_v1.0.98.zip",
+  "changelog": "Nâng cấp đường đua Neon sáng rực (thêm vạch chia làn phát sáng + lan can đồng bộ màu từng chặng) và xoay vòng 3 cung đường mới (12 địa danh) qua mỗi vòng đua."
 }
