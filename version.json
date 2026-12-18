@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.87",
-  "build": 88,
+  "version": "1.0.88",
+  "build": 89,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.87/update_v1.0.87.zip",
-  "changelog": "Giữ nút mở khóa & thêm nút nổi Toàn màn hình 9:16 khi mở Sân khấu qua link web (Cloudflare/điện thoại) kể cả sau khi F5 làm mới trang."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.88/update_v1.0.88.zip",
+  "changelog": "Nâng cấp Đường Đua Thần Tốc 3D: sửa lỗi xe bot chạy lên xuống (nay chạy thẳng về phía trước + có vạch đích), thêm buff Follow (+12%), 5 chiêu vượt Top riêng biệt (Đóng băng đối thủ, Khiên phản lực, Siêu sét vượt Top, Tên lửa) và MC đọc bình luận đường đua."
 }
