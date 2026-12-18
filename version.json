@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.111",
-  "build": 111,
+  "version": "1.0.112",
+  "build": 112,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.111/update_v1.0.111.zip",
-  "changelog": "Làm lại bảng tên trên xe Đường Đua 3D: chỉ hiện tên người chơi rõ nét không đè nhau, gắn ô thứ hạng nhỏ (1, 2, 3...) trên đầu khung tên."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.112/update_v1.0.112.zip",
+  "changelog": "Nâng cấp Đường Đua sang phong cách Neon 3D toàn diện: 4 mẫu siêu xe 3D Neon khác biệt cho từng người chơi + khung cảnh lưới Synthwave Neon 3D ở cả 4 chặng."
 }
