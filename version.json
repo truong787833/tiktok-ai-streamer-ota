@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.57",
-  "build": 58,
+  "version": "1.0.58",
+  "build": 59,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.57/update_v1.0.57.zip",
-  "changelog": "Sửa triệt để lỗi giật lag khung hình & khựng tiếng khi xem live: chỉ cập nhật DOM câu hỏi/BXH khi dữ liệu thay đổi (ngừng vẽ lại 4 lần/giây) và cân bằng bộ đệm âm thanh PCM ở mức 0.60s ổn định."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.58/update_v1.0.58.zip",
+  "changelog": "Thêm ô hiển thị sẵn & nút Copy 1-Click Link Live PC chuẩn mượt nhất (127.0.0.1:8765/stage?studio=1&auto=1) và gắn sẵn ?studio=1&auto=1 cho Link Live 4G."
 }
