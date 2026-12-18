@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.79",
-  "build": 80,
+  "version": "1.0.80",
+  "build": 81,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.79/update_v1.0.79.zip",
-  "changelog": "Bổ sung đủ từ khóa cho cả 5 quà phe Boss (Thả tim -20, Cỏ 4 lá -45, Nước hoa -90, Hạc giấy -200, Đèn hiệu -350) trong BOSS_GIFT_TIERS để test và tặng quà thật trừ đúng máu."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.80/update_v1.0.80.zip",
+  "changelog": "Xóa thanh NỘ % khỏi giao diện đấu trường 3D cho gọn đẹp."
 }
