@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.73",
-  "build": 74,
+  "version": "1.0.74",
+  "build": 75,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.73/update_v1.0.73.zip",
-  "changelog": "Hiển thị đủ 2 bảng nút test 1-Click cho cả Phe Chiến Thần (đánh Boss) và Phe Boss (đánh Người) ngay trên Dashboard tab Game AI."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.74/update_v1.0.74.zip",
+  "changelog": "Đại tu Đấu Trường Solo 2 Phe: bỏ giới hạn thời gian & thay bằng chữ VS giữa 2 tên, thêm 4 Chiến Thần mới (5 Chiến Thần xoay vòng khi thua, đổi Boss mới máu cao hơn khi Boss thua, bên thắng hồi đầy máu cũ), hiển thị Win/Lose 2 bên, cho phép kéo thả chỉnh vị trí tất cả các khung trong Game 3D, bỏ chữ Nhắn 'boss' và cập nhật đủ nút test chiêu Boss + Chiến Thần khớp quà TikTok trên Dashboard."
 }
