@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.95",
-  "build": 96,
+  "version": "1.0.96",
+  "build": 97,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.95/update_v1.0.95.zip",
-  "changelog": "Tạo 4 khung cảnh 3D riêng biệt theo đúng 4 điểm đua: 1. Phố Neon, 2. Cầu Vượt Biển (mặt biển + tháp dây văng), 3. Đèo Hải Vân (núi non + đèn đèo), 4. Đích Quang Vinh (trụ vàng + đèn pha vinh quang)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.96/update_v1.0.96.zip",
+  "changelog": "Ngẫu nhiên tông nền & ánh sáng mới cho mỗi chặng Đường Đua 3D (Cyberpunk, Hoàng Hôn, Cực Quang, Hoàng Gia), làm mịn nét siêu xe + thêm đèn hậu LED đôi & ống xả 2 lớp."
 }
