@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.94",
-  "build": 95,
+  "version": "1.0.95",
+  "build": 96,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.94/update_v1.0.94.zip",
-  "changelog": "Làm gọn đẹp Đường Đua 3D: bỏ vật cản, bỏ thanh ngang khung sắt (chỉ giữ 2 bên Neon), giữ đường êm không liệng qua lại, xếp 5 quà vừa khít khung 9:16 và hiện bảng Top 1-2-3 khi về đích."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.95/update_v1.0.95.zip",
+  "changelog": "Tạo 4 khung cảnh 3D riêng biệt theo đúng 4 điểm đua: 1. Phố Neon, 2. Cầu Vượt Biển (mặt biển + tháp dây văng), 3. Đèo Hải Vân (núi non + đèn đèo), 4. Đích Quang Vinh (trụ vàng + đèn pha vinh quang)."
 }
