@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.114",
-  "build": 114,
+  "version": "1.0.115",
+  "build": 115,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.114/update_v1.0.114.zip",
-  "changelog": "Lọc gọn bỏ chữ trùng lặp #1 ở HUD trên Đường Đua 3D, rút gọn tên chặng hết cắt chữ '...' và thêm nút Ẩn/Hiện Camera góc nhỏ (📷 CAM GÓC NHỎ) trong Bố cục."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.115/update_v1.0.115.zip",
+  "changelog": "Sửa lỗi kẹt khung Tivi / clip cũ khi chuyển cảnh nhân vật, tự động đồng bộ lại khung Maket & Game ngay khi cảnh mới tải xong."
 }
