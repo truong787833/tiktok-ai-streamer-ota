@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.116",
-  "build": 116,
+  "version": "1.0.117",
+  "build": 117,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.116/update_v1.0.116.zip",
-  "changelog": "Triệt tiêu hiện tượng lóe khung mờ trắng khi chuyển clip nói/đứng của nhân vật (chờ giải mã xong khung đầu loadeddata mới hiện lớp video mới)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.117/update_v1.0.117.zip",
+  "changelog": "Tắt hẳn transition mờ đè & ẩn sạch lớp fallbackCenter khi phát video để dứt điểm lỗi nháy khung mờ trắng trên điện thoại."
 }
