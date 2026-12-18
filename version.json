@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.80",
-  "build": 81,
+  "version": "1.0.81",
+  "build": 82,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.80/update_v1.0.80.zip",
-  "changelog": "Xóa thanh NỘ % khỏi giao diện đấu trường 3D cho gọn đẹp."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.81/update_v1.0.81.zip",
+  "changelog": "Tách mục điều khiển riêng cho Săn Boss Đại Chiến 3D (ẩn Gợi ý/Đáp án thừa) và thêm nút Reset về LV.1 (500 HP) cho phiên live mới."
 }
