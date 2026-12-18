@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.50",
-  "build": 51,
+  "version": "1.0.51",
+  "build": 52,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.50/update_v1.0.50.zip",
-  "changelog": "Tự động tráo đều ngẫu nhiên 4 đáp án A-B-C-D cho mọi bộ câu hỏi .TXT nạp vào (giữ chuẩn xác 100% nội dung đáp án đúng, loại bỏ hoàn toàn tình trạng đáp án đúng bị dồn vào B hoặc C)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.51/update_v1.0.51.zip",
+  "changelog": "Nâng thời gian chọn đáp án Trắc nghiệm A-B-C-D từ 15s lên 20 giây (phù hợp độ trễ mạng khi live trên điện thoại) và ẩn hoàn toàn hàng thống kê Mắt/Tim/Bình luận/Quà (.gs-stats-row) trên Sân khấu /stage cho màn hình gọn thoáng."
 }
