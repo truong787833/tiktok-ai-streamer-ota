@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.64",
-  "build": 65,
+  "version": "1.0.65",
+  "build": 66,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.64/update_v1.0.64.zip",
-  "changelog": "Bổ sung Hiệu ứng Tuyệt Kỹ Toàn Màn Hình (#ultCinematicOverlay) khi nhận quà tặng giá trị cao (Thiết Chùy, Lôi Đình, Thiên Thạch): tự chạy Cut-in + 60fps Canvas FX toàn màn hình (hoặc phát video chiêu riêng trong avatars/skills/*.mp4 nếu có)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.65/update_v1.0.65.zip",
+  "changelog": "Tăng thời gian săn mỗi Boss lên 120s (Lv.1-2), 150s (Lv.3-4) và 180s (Lv.5+) để khán giả có đủ thời gian phối hợp hạ gục Boss."
 }
