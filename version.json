@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.53",
-  "build": 54,
+  "version": "1.0.54",
+  "build": 55,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.53/update_v1.0.53.zip",
-  "changelog": "Nâng bộ câu hỏi lên 20 câu/bộ; chấm điểm trực tiếp (+1 khi đúng, -1 khi sai hoặc đã tham gia bộ mà không trả lời, không âm, người mới vào tính từ câu trả lời đầu tiên); hiện BXH điểm trực tiếp Top 1-10 trong suốt bộ câu hỏi và ẩn khi kết thúc để bật bảng công khai đọc tên Top 1-10; sửa triệt để lỗi lưu nhầm tên tài khoản thành 'Em' hoặc 'bạn'."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.54/update_v1.0.54.zip",
+  "changelog": "Sửa lỗi mất nhạc nền trên Sân khấu 9:16 sau khi tự động reload hoặc nạp file nhạc dung lượng lớn (tự bỏ muted, tự phát lại khi canplay sẵn sàng và hiện nút kích hoạt nếu trình duyệt chặn autoplay)."
 }
