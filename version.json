@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.101",
-  "build": 101,
+  "version": "1.0.102",
+  "build": 102,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.101/update_v1.0.101.zip",
-  "changelog": "Sửa triệt để góc nhìn camera 9:16 Đường Đua Thần Tốc 3D: lùi camera 9.6 & gom 4 làn đường vào đúng khung hình để thấy rõ toàn bộ dàn siêu xe ngay từ 0% xuất phát, đồng thời giữ 3 xe AI Pace Bots chạy kèm để đường đua luôn sôi động."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.102/update_v1.0.102.zip",
+  "changelog": "Gỡ bỏ 3 xe AI Bot không tên ở Đường Đua Thần Tốc 3D: chỉ hiển thị đúng xe của các khán giả thật tham gia comment/thả tim/follow/tặng quà, vẫn giữ nguyên góc nhìn camera 9:16 chuẩn thấy rõ toàn bộ 4 làn đường."
 }
