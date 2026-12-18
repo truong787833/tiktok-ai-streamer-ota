@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.68",
-  "build": 69,
+  "version": "1.0.69",
+  "build": 70,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.68/update_v1.0.68.zip",
-  "changelog": "Nâng cấp Game Săn Boss 3D thành đối kháng 2 phe (Phe Người vs Phe Boss): người chơi có thể nhắn 'boss' hoặc tặng quà phe Boss (Cà phê phin, Cỏ 4 lá, Chú heo may mắn, Nước hoa, Hạc giấy) để hồi máu Boss & đánh ngược Chiến Thần; ánh xạ chuẩn tên & xu quà TikTok từ menu quà thật."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.69/update_v1.0.69.zip",
+  "changelog": "Hiển thị 2 bảng quà dọc 2 bên trái/phải theo nhân vật (Phe Đánh Boss vs Phe Đánh Người) và sửa lỗi hiển thị thẻ HTML ở badge MVP Chiến Thần."
 }
