@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.66",
-  "build": 67,
+  "version": "1.0.67",
+  "build": 68,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.66/update_v1.0.66.zip",
-  "changelog": "Tăng dần thời gian săn Boss theo từng vòng cấp độ (+45s mỗi vòng 6 Boss, tối đa 360s; ví dụ Lv.22 có 285 giây) để người chơi tập trung đánh hạ Boss."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.67/update_v1.0.67.zip",
+  "changelog": "Nâng cấp toàn diện Game Săn Boss 3D: gắn chuẩn tên & icon quà TikTok (Hoa Hồng, Kem, Gấu Bông, Vương Miện, Tên Lửa), Khắc hệ Boss x1.5, 15s cuối X2 sát thương, Thanh Nộ Hợp Kích 100%, Avatar Top 1 MVP trên Chiến Thần, thẻ Kết Liễu KO & hòa trộn video FX nền đen (mix-blend-mode: screen)."
 }
