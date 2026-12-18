@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.99",
-  "build": 100,
+  "version": "1.0.52",
+  "build": 53,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.99/update_v1.0.99.zip",
-  "changelog": "Giảm đồng hồ mỗi câu Trắc nghiệm A-B-C-D xuống 15s và sửa bảng tổng kết cuối bộ đọc chuẩn 'bao nhiêu điểm' thay vì nhầm thành 'câu đúng'."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.52/update_v1.0.52.zip",
+  "changelog": "Tự động làm mới bộ đếm phiên LIVE (Đang xem, Lượt tim, Bình luận, Quà tặng về 0) mỗi lần bấm Kết nối Live sang buổi live mới (giữ nguyên toàn bộ số liệu khi Cập nhật nóng Server)."
 }
