@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.78",
-  "build": 79,
+  "version": "1.0.79",
+  "build": 80,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.78/update_v1.0.78.zip",
-  "changelog": "Tách riêng hiệu ứng toàn màn hình cho từng quà phe Chiến Thần (sáng rực) và phe Boss (âm u, đen tối), sửa lỗi mọi chiêu lớn đều hiện cùng kiểu Lôi Đình."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.79/update_v1.0.79.zip",
+  "changelog": "Bổ sung đủ từ khóa cho cả 5 quà phe Boss (Thả tim -20, Cỏ 4 lá -45, Nước hoa -90, Hạc giấy -200, Đèn hiệu -350) trong BOSS_GIFT_TIERS để test và tặng quà thật trừ đúng máu."
 }
