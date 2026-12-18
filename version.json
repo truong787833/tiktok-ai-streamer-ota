@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.82",
-  "build": 83,
+  "version": "1.0.83",
+  "build": 84,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.82/update_v1.0.82.zip",
-  "changelog": "Gỡ bỏ hoàn toàn cơ chế hết giờ trong Săn Boss Đại Chiến 3D, nâng cấp hiệu ứng toàn màn hình Thiên Thạch khổng lồ rực cháy và cảnh báo rõ nếu bấm Reset LV.1 trước khi Cập nhật nóng Server."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.83/update_v1.0.83.zip",
+  "changelog": "Nhắn tin / thả tim phe Boss chỉ trừ máu Chiến Thần, KHÔNG hồi máu cho Boss (chỉ chiêu quà phe Boss mới hút huyết 1:1)."
 }
