@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.104",
-  "build": 104,
+  "version": "1.0.105",
+  "build": 105,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.104/update_v1.0.104.zip",
-  "changelog": "Tự động làm mới về 0 và đồng bộ chuẩn 1:1 số người xem, lượt tim, bình luận, quà tặng với phòng TikTok LIVE mỗi khi bật/kết nối phiên live mới (kể cả khi tự kết nối ngầm hoặc auto_connect_on_start; vẫn giữ nguyên số liệu khi Cập nhật nóng Server)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.105/update_v1.0.105.zip",
+  "changelog": "Trình Kéo chỉnh bố cục (?edit=1) thông minh theo ngữ cảnh: tự động nhận biết Chủ đề hoặc Game đang chọn để CHỈ hiển thị đúng các khung & chip ẨN/HIỆN thuộc về chế độ đó (không còn hiện lẫn lộn cả 10 khung cùng lúc)."
 }
