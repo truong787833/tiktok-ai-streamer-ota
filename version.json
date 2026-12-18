@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.96",
-  "build": 97,
+  "version": "1.0.97",
+  "build": 98,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.96/update_v1.0.96.zip",
-  "changelog": "Ngẫu nhiên tông nền & ánh sáng mới cho mỗi chặng Đường Đua 3D (Cyberpunk, Hoàng Hôn, Cực Quang, Hoàng Gia), làm mịn nét siêu xe + thêm đèn hậu LED đôi & ống xả 2 lớp."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.97/update_v1.0.97.zip",
+  "changelog": "Thêm 10 giây đếm ngược 3-2-1 vào vạch xuất phát trước mỗi chặng Đường Đua 3D (xe xuất hiện tại 0% rồi hiện BẮT ĐẦU! BỨT TỐC!) và MC luôn hướng dẫn cách chơi khi vắng bình luận."
 }
