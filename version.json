@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.112",
-  "build": 112,
+  "version": "1.0.113",
+  "build": 113,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.112/update_v1.0.112.zip",
-  "changelog": "Nâng cấp Đường Đua sang phong cách Neon 3D toàn diện: 4 mẫu siêu xe 3D Neon khác biệt cho từng người chơi + khung cảnh lưới Synthwave Neon 3D ở cả 4 chặng."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.113/update_v1.0.113.zip",
+  "changelog": "Khôi phục mẫu Siêu Xe AAA (car_cyber.webp) sắc nét, giữ nguyên khung cảnh Neon 3D + bảng tên có số hạng 1, 2, 3 và dời điểm xuất phát 0% lên thoáng phía trên khung đáy."
 }
