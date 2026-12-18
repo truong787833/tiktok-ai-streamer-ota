@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.77",
-  "build": 78,
+  "version": "1.0.78",
+  "build": 79,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.77/update_v1.0.77.zip",
-  "changelog": "Sửa chuẩn máu LV.1 = 500 & +50 mỗi LV (không giới hạn LV, mỗi bên giữ nguyên máu LV của mình), thêm 3 Chiến Thần mới (tổng 8 mẫu) và đặt khối tròn giao chiến ngay chính giữa mỗi trận."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.78/update_v1.0.78.zip",
+  "changelog": "Tách riêng hiệu ứng toàn màn hình cho từng quà phe Chiến Thần (sáng rực) và phe Boss (âm u, đen tối), sửa lỗi mọi chiêu lớn đều hiện cùng kiểu Lôi Đình."
 }
