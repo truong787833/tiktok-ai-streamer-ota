@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.105",
-  "build": 105,
+  "version": "1.0.106",
+  "build": 106,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.105/update_v1.0.105.zip",
-  "changelog": "Trình Kéo chỉnh bố cục (?edit=1) thông minh theo ngữ cảnh: tự động nhận biết Chủ đề hoặc Game đang chọn để CHỈ hiển thị đúng các khung & chip ẨN/HIỆN thuộc về chế độ đó (không còn hiện lẫn lộn cả 10 khung cùng lúc)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.106/update_v1.0.106.zip",
+  "changelog": "Sửa lỗi JS (escHtml is not defined) khiến trình Kéo chỉnh bố cục (?edit=1) bị dừng trước khi kết nối WebSocket và chưa lọc chip theo ngữ cảnh."
 }
