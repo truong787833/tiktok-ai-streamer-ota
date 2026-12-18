@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.125",
-  "build": 125,
+  "version": "1.0.51",
+  "build": 52,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.125/update_v1.0.125.zip",
-  "changelog": "Làm mượt tự nhiên toàn bộ chuyển cảnh MC: bỏ đóng băng video giữa câu, bỏ nhảy reset đầu/tay về frame 0, chuyển mượt 0.28s + cooldown clip cảm xúc 6.5s và chống trùng tiến trình Server."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.51/update_v1.0.51.zip",
+  "changelog": "Nâng thời gian chọn đáp án Trắc nghiệm A-B-C-D từ 15s lên 20 giây (phù hợp độ trễ mạng khi live trên điện thoại) và ẩn hoàn toàn hàng thống kê Mắt/Tim/Bình luận/Quà (.gs-stats-row) trên Sân khấu /stage cho màn hình gọn thoáng."
 }
