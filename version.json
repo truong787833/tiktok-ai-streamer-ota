@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.93",
-  "build": 94,
+  "version": "1.0.94",
+  "build": 95,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.93/update_v1.0.93.zip",
-  "changelog": "Thêm Bảng Win Đường Đua hiển thị tên và số lần Win của các tay đua ngay trên màn hình 9:16 và Dashboard."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.94/update_v1.0.94.zip",
+  "changelog": "Làm gọn đẹp Đường Đua 3D: bỏ vật cản, bỏ thanh ngang khung sắt (chỉ giữ 2 bên Neon), giữ đường êm không liệng qua lại, xếp 5 quà vừa khít khung 9:16 và hiện bảng Top 1-2-3 khi về đích."
 }
