@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.63",
-  "build": 64,
+  "version": "1.0.64",
+  "build": 65,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.63/update_v1.0.63.zip",
-  "changelog": "Sửa lỗi giao diện Game 3D: tự động tải lại ảnh Hero/Nền đấu trường khi mạng chậm, đưa Chiến Thần & Boss vào gọn khung 9:16 không bị cắt mép, dời nhãn AIGC lên góc trên không che chưởng và nới gọn thẻ tên Boss."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.64/update_v1.0.64.zip",
+  "changelog": "Bổ sung Hiệu ứng Tuyệt Kỹ Toàn Màn Hình (#ultCinematicOverlay) khi nhận quà tặng giá trị cao (Thiết Chùy, Lôi Đình, Thiên Thạch): tự chạy Cut-in + 60fps Canvas FX toàn màn hình (hoặc phát video chiêu riêng trong avatars/skills/*.mp4 nếu có)."
 }
