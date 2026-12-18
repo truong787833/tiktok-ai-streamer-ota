@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.72",
-  "build": 73,
+  "version": "1.0.73",
+  "build": 74,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.72/update_v1.0.72.zip",
-  "changelog": "Chuẩn hóa 100% tên, icon và giá xu quà TikTok trên 2 bảng Đấu Trường theo đúng menu quà thật (Hoa hồng 1🪙, Kem ốc quế 1🪙, Bánh vòng 30🪙, Năng lượng FEST 299🪙, Nước thần 1000🪙 vs Thả tim 1🪙, Cỏ 4 lá 10🪙, Heo may mắn 10🪙, Nước hoa 20🪙, Hạc giấy 99🪙) và cấm AI MC lặp từ 'bay màu' / 'giết boss'."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.73/update_v1.0.73.zip",
+  "changelog": "Hiển thị đủ 2 bảng nút test 1-Click cho cả Phe Chiến Thần (đánh Boss) và Phe Boss (đánh Người) ngay trên Dashboard tab Game AI."
 }
