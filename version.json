@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.109",
-  "build": 109,
+  "version": "1.0.110",
+  "build": 110,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.109/update_v1.0.109.zip",
-  "changelog": "Sửa lỗi xe bị khuất sau HUD ở mốc 50%+ & giữ camera toàn cảnh thấy rõ mọi xe từ 0% đến 100%, đồng thời tự động sửa vị trí khung Trên/Dưới nếu bị đè nhau."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.110/update_v1.0.110.zip",
+  "changelog": "Sửa lỗi khiến xe không hiện khi vào sân (spawnExplosion), xóa 2 thanh ngang vàng chắn đường đua, và tách khoảng cách chống chồng xe khi đông người."
 }
