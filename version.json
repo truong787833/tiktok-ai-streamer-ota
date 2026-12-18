@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.88",
-  "build": 89,
+  "version": "1.0.89",
+  "build": 90,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.88/update_v1.0.88.zip",
-  "changelog": "Nâng cấp Đường Đua Thần Tốc 3D: sửa lỗi xe bot chạy lên xuống (nay chạy thẳng về phía trước + có vạch đích), thêm buff Follow (+12%), 5 chiêu vượt Top riêng biệt (Đóng băng đối thủ, Khiên phản lực, Siêu sét vượt Top, Tên lửa) và MC đọc bình luận đường đua."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.89/update_v1.0.89.zip",
+  "changelog": "Gỡ bỏ hoàn toàn 3 xe bot tự chạy trên Đường Đua 3D (chỉ hiện xe người chơi thật) và MC đọc vinh danh đầy đủ Top 1, Top 2, Top 3 sau mỗi chặng đua."
 }
