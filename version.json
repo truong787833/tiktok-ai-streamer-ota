@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.62",
-  "build": 63,
+  "version": "1.0.63",
+  "build": 64,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.62/update_v1.0.62.zip",
-  "changelog": "Giữ hiển thị nút đỏ Kích hoạt Sân khấu khi mở link trên điện thoại để người dùng bấm phóng to toàn màn hình 9:16 và mở tiếng (PC TikTok LIVE Studio vẫn tự kích hoạt)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.63/update_v1.0.63.zip",
+  "changelog": "Sửa lỗi giao diện Game 3D: tự động tải lại ảnh Hero/Nền đấu trường khi mạng chậm, đưa Chiến Thần & Boss vào gọn khung 9:16 không bị cắt mép, dời nhãn AIGC lên góc trên không che chưởng và nới gọn thẻ tên Boss."
 }
