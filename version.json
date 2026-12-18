@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.58",
-  "build": 59,
+  "version": "1.0.59",
+  "build": 60,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.58/update_v1.0.58.zip",
-  "changelog": "Thêm ô hiển thị sẵn & nút Copy 1-Click Link Live PC chuẩn mượt nhất (127.0.0.1:8765/stage?studio=1&auto=1) và gắn sẵn ?studio=1&auto=1 cho Link Live 4G."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.59/update_v1.0.59.zip",
+  "changelog": "Đồng bộ khớp chuẩn 0ms giữa hình ảnh/video và âm thanh: bỏ seek lại đầu clip khi vừa phát tiếng và kích hoạt giải mã video trước 140ms so với nhịp phát PCM đầu tiên."
 }
