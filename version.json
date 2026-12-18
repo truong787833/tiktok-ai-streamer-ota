@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.124",
-  "build": 124,
+  "version": "1.0.125",
+  "build": 125,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.124/update_v1.0.124.zip",
-  "changelog": "Giảm 50% tải giải mã video 1080p cho TikTok LIVE Studio trên PC và tự dọn tiến trình cloudflared.exe trùng lặp để hết giật lag khung hình."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.125/update_v1.0.125.zip",
+  "changelog": "Làm mượt tự nhiên toàn bộ chuyển cảnh MC: bỏ đóng băng video giữa câu, bỏ nhảy reset đầu/tay về frame 0, chuyển mượt 0.28s + cooldown clip cảm xúc 6.5s và chống trùng tiến trình Server."
 }
