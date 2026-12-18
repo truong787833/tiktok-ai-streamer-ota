@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.69",
-  "build": 70,
+  "version": "1.0.70",
+  "build": 71,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.69/update_v1.0.69.zip",
-  "changelog": "Hiển thị 2 bảng quà dọc 2 bên trái/phải theo nhân vật (Phe Đánh Boss vs Phe Đánh Người) và sửa lỗi hiển thị thẻ HTML ở badge MVP Chiến Thần."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.70/update_v1.0.70.zip",
+  "changelog": "Tách riêng bộ chiêu thức & hiệu ứng phản kích 3D cho Boss (Hút Huyết, Độc Khí Hắc Ám, Địa Ngục Chấn, Hắc Lôi Diệt Thế, Hố Đen Thôn Phệ) lao từ phải sang trái đánh lùi Chiến Thần."
 }
