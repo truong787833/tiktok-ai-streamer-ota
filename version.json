@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.75",
-  "build": 76,
+  "version": "1.0.76",
+  "build": 77,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.75/update_v1.0.75.zip",
-  "changelog": "Sửa triệt để lỗi không kéo di chuyển & phóng to/thu nhỏ được 4 khung Game 3D (tách .g3d-inner để không ghi đè nút kéo/góc zoom, cố định vị trí khung dưới) và xóa hẳn nhãn 15s cuối."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.76/update_v1.0.76.zip",
+  "changelog": "Cân bằng 5 mốc quà -20/-45/-90/-200/-350 cho cả Phe Boss (thêm 🗼 Đèn hiệu -350 Hố Đen) tương đồng Phe Chiến Thần, và sửa chiêu Hút Huyết hồi đúng 1:1 bằng lượng máu trừ Chiến Thần."
 }
