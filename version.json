@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.61",
-  "build": 62,
+  "version": "1.0.62",
+  "build": 63,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.61/update_v1.0.61.zip",
-  "changelog": "Thêm chế độ Lớp Học Tiếng Anh Live (32 bài từ Cơ bản -> Nâng cao -> Thuần thục) kèm Thẻ Bài Học (/IPA/, ví dụ, mẹo nhớ) trên Sân khấu 9:16 và AI gia sư sửa lỗi bình luận."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.62/update_v1.0.62.zip",
+  "changelog": "Chống đè chữ HUD Đường Đua 3D (xếp gọn 2x2 chặng đua, cắt gọn 1 dòng callout, làm sạch tên xe) và thay 2 khối nón cứng bằng luồng lửa Nitro phát sáng mềm."
 }
