@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.84",
-  "build": 85,
+  "version": "1.0.85",
+  "build": 86,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.84/update_v1.0.84.zip",
-  "changelog": "Tự động làm mới sạch BXH Điểm, Top Ủng Hộ và vòng câu hỏi mỗi khi bắt đầu phiên Live mới (Kết nối Live hoặc mở lại app sau hơn 3 phút), tránh giữ nguyên bảng cũ khiến TikTok nhận nhầm là video quay lại."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.85/update_v1.0.85.zip",
+  "changelog": "1) Gắn Ngày + Giờ:Phút:Giây nhảy thời gian thực vào Nhãn 🤖 AI Agent; 2) Thêm Ô Camera thật thu nhỏ (#cameraPipBox) chọn Webcam / OBS Virtual Camera / Camera điện thoại ngay trong tab Cảnh & Nhạc kèm hướng dẫn kết nối TikTok; 3) Nâng cấp Kéo chỉnh bố cục cho phép kéo giãn 4 cạnh/góc tự do (dài dọc, ngang, vuông) và tự động sắp xếp lại nội dung bên trong."
 }
