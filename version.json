@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.72",
-  "build": 73,
+  "version": "1.0.73",
+  "build": 74,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.72/update_v1.0.72.zip",
-  "changelog": "Phóng to gấp đôi chữ đáp án A-B-C-D & BXH trong Ô Chủ Phòng (?hostbox=1) và thêm nút 📐 Chỉnh Ô Chủ Phòng (16:9) kéo thả/phóng to riêng không đụng bản 9:16."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.73/update_v1.0.73.zip",
+  "changelog": "Phóng to rõ nét toàn bộ Bảng Công Bố Đáp Án (#quizResultCard) và Bảng Xếp Hạng Bộ 20 Câu (#quizLeaderboardCard) trong chế độ Ô Chủ Phòng (?hostbox=1)."
 }
