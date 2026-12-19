@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.66",
-  "build": 67,
+  "version": "1.0.67",
+  "build": 68,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.66/update_v1.0.66.zip",
-  "changelog": "Mở khóa kéo thả tự do mọi vị trí (-25%..95% ngang, -15%..95% dọc) và tự nổi lên trên khi rê chuột cho toàn bộ bảng trong Kéo chỉnh bố cục."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.67/update_v1.0.67.zip",
+  "changelog": "Sửa lỗi tự nhảy về vị trí cũ khi kéo bảng (thêm english_hud vào whitelist /api/stage/layout, mở rộng biên server và chống snapshot cũ ghi đè trong 1.5s sau khi thả chuột)."
 }
