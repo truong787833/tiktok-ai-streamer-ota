@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.62",
-  "build": 63,
+  "version": "1.0.63",
+  "build": 64,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.62/update_v1.0.62.zip",
-  "changelog": "Chống đè chữ HUD Đường Đua 3D (xếp gọn 2x2 chặng đua, cắt gọn 1 dòng callout, làm sạch tên xe) và thay 2 khối nón cứng bằng luồng lửa Nitro phát sáng mềm."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.63/update_v1.0.63.zip",
+  "changelog": "Cân bằng công bằng 100% solo giữa phe Boss & phe Chiến Thần: tăng sát thương thả tim (8-18 HP) + Combo + tích Nộ 100% nổ Hắc Ám Bạo Kích & hiệu ứng Nộ cho cả phe Boss."
 }
