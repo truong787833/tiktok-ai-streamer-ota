@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.82",
-  "build": 83,
+  "version": "1.0.83",
+  "build": 84,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.82/update_v1.0.82.zip",
-  "changelog": "Sửa lỗi #floatingGameInner.tv-game-board (container-type: size & overflow: hidden) làm bóp chiều cao khung game 🚀 Chiến Hạm Vượt Thiên Hà còn 82px; hiển thị đầy đủ 100% sân đấu 60fps, 2 cột quà và BXH."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.83/update_v1.0.83.zip",
+  "changelog": "Gỡ bỏ game Chiến Hạm Vượt Thiên Hà theo yêu cầu, giữ lại toàn bộ các sửa lỗi ổn định về hiển thị Game/Sân khấu và 8 game sẵn có."
 }
