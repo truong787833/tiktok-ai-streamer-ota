@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.58",
-  "build": 59,
+  "version": "1.0.59",
+  "build": 60,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.58/update_v1.0.58.zip",
-  "changelog": "Khôi phục chuẩn 100% logic tính điểm +2 (đúng) / -1 (sai hoặc không trả lời, tối thiểu 0đ) của v1.0.99 cho BXH từng bộ câu hỏi."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.59/update_v1.0.59.zip",
+  "changelog": "Khôi phục trọn vẹn bản v1.0.99/100 (15s ABCD, +2/-1 điểm, BXH bộ 20 câu, 3 Game 3D, Tuyệt Kỹ, tự reset khi Kết nối Live) + tích hợp tự ẩn màn hình tối #stageUnlock, chuyển cảnh video mượt giảm 50% CPU và link localtest.me cho TikTok LIVE Studio."
 }
