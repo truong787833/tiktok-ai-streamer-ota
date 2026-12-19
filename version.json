@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.73",
-  "build": 74,
+  "version": "1.0.74",
+  "build": 75,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.73/update_v1.0.73.zip",
-  "changelog": "Phóng to rõ nét toàn bộ Bảng Công Bố Đáp Án (#quizResultCard) và Bảng Xếp Hạng Bộ 20 Câu (#quizLeaderboardCard) trong chế độ Ô Chủ Phòng (?hostbox=1)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.74/update_v1.0.74.zip",
+  "changelog": "Tự động chuyển công thức LaTeX Hóa học / Toán học ($CH_3COOH$, $H_2SO_4$, $O(0; 0)$, $Fe^{3+}$...) sang ký tự Unicode sạch đẹp (CH₃COOH, H₂SO₄, O(0; 0), Fe³⁺) trên cả Bảng Câu Hỏi, 4 Đáp Án, Gợi ý và Bảng Công Bố Đáp Án."
 }
