@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.57",
-  "build": 58,
+  "version": "1.0.58",
+  "build": 59,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.57/update_v1.0.57.zip",
-  "changelog": "Tích hợp chuẩn Trắc nghiệm A-B-C-D 15 giây + Bảng xếp hạng tổng kết từng bộ 20 câu (v1.0.99) lên nền mượt v1.0.56."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.58/update_v1.0.58.zip",
+  "changelog": "Khôi phục chuẩn 100% logic tính điểm +2 (đúng) / -1 (sai hoặc không trả lời, tối thiểu 0đ) của v1.0.99 cho BXH từng bộ câu hỏi."
 }
