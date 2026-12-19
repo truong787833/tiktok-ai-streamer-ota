@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.70",
-  "build": 71,
+  "version": "1.0.71",
+  "build": 72,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.70/update_v1.0.70.zip",
-  "changelog": "Thêm chủ đề 🎧 Chill Nghe Nhạc (chỉ chào hỏi, cảm ơn quà & trả lời bình luận vui vẻ — tự im lặng hoàn toàn để nghe nhạc khi phòng vắng)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.71/update_v1.0.71.zip",
+  "changelog": "Thêm chế độ Ô Chủ Phòng Đa Khách Mời (?hostbox=1): nền trong suốt 100%, chỉ hiện Bảng Câu Hỏi / Tiếng Anh + BXH Điểm vừa khít ô Chủ phòng phía trên (1280x720)."
 }
