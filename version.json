@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.60",
-  "build": 61,
+  "version": "1.0.61",
+  "build": 62,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.60/update_v1.0.60.zip",
-  "changelog": "Tích hợp Kho Tiếng Anh Live 5 phong cách (100 câu trong H:\\Projects\\English-Quiz-Live) chọn 1 chạm trên Dashboard."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.61/update_v1.0.61.zip",
+  "changelog": "Thêm chế độ Lớp Học Tiếng Anh Live (32 bài từ Cơ bản -> Nâng cao -> Thuần thục) kèm Thẻ Bài Học (/IPA/, ví dụ, mẹo nhớ) trên Sân khấu 9:16 và AI gia sư sửa lỗi bình luận."
 }
