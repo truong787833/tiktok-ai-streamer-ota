@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.94",
-  "build": 95,
+  "version": "1.0.95",
+  "build": 96,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.94/update_v1.0.94.zip",
-  "changelog": "Tăng mạnh cỡ chữ linh hoạt (clamp) cho câu hỏi 17–22px & đáp án 14.5–18px trên chế độ Sân khấu và loại bỏ khoảng trống thừa khi kéo giãn chiều cao thẻ."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.95/update_v1.0.95.zip",
+  "changelog": "Phóng to cỡ chữ theo tỷ lệ vw trên LIVE (720x1280 và 1080x1920: câu hỏi tới 48px, đáp án tới 38px) để trên màn hình LIVE to rõ nét y hệt trong trình căn chỉnh."
 }
