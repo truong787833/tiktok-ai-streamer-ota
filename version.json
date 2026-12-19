@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.88",
-  "build": 89,
+  "version": "1.0.90",
+  "build": 91,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.88/update_v1.0.88.zip",
-  "changelog": "Sửa gấp lỗi UnboundLocalError (_STOP_SUPERVISOR) trong launcher.py khiến không mở lại được ứng dụng sau khi tắt hẳn."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.90/update_v1.0.90.zip",
+  "changelog": "1) Đồng bộ 0ms chuyển Thẻ Bài Học Tiếng Anh & Bảng Câu Hỏi khớp đúng tích tắc AI bắt đầu phát tiếng; 2) Cấm tuyệt đối AI tự bịa tên khán giả ảo (chỉ gọi tên khi có người thật 100% trong phòng live)."
 }
