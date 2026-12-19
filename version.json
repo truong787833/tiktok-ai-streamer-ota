@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.76",
-  "build": 77,
+  "version": "1.0.77",
+  "build": 78,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.76/update_v1.0.76.zip",
-  "changelog": "Bổ sung quy tắc AI xử lý bình luận tiêu cực/cà khịa một cách bình tĩnh, duyên dáng, không đọc lại lời chê bai ác ý và không nuôi dưỡng drama trên LIVE."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.77/update_v1.0.77.zip",
+  "changelog": "Tự động lọc và ẩn tên tài khoản thô tục, nhạy cảm 18+, từ cấm TikTok hoặc gắn link/nền tảng ngoài (thay bằng 'Bạn khán giả') cả khi AI đọc tên lẫn trên BXH / Top Fan màn hình, vẫn trả lời bình luận hợp lệ bình thường."
 }
