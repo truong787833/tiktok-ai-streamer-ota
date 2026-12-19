@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.79",
-  "build": 80,
+  "version": "1.0.80",
+  "build": 81,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.79/update_v1.0.79.zip",
-  "changelog": "Ra mắt game mới '🚀 Chiến Hạm Vượt Thiên Hà' (phong cách Escort Push UP ➡ vs Troll ⬅ DOWN tới đích 100.000m, WIN 0/20, cột quy đổi quà 2 bên, đổi thời tiết/bầu trời toàn màn hình 60fps & hiệu ứng âm thanh WebAudio)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.80/update_v1.0.80.zip",
+  "changelog": "Tự động mở lại hiển thị 🎮 KHUNG GAME (game_hud) nếu trước đó bị ẩn trong Trình kéo chỉnh bố cục mỗi khi người dùng bấm bật một Game AI."
 }
