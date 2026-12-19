@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.77",
-  "build": 78,
+  "version": "1.0.78",
+  "build": 79,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.77/update_v1.0.77.zip",
-  "changelog": "Tự động lọc và ẩn tên tài khoản thô tục, nhạy cảm 18+, từ cấm TikTok hoặc gắn link/nền tảng ngoài (thay bằng 'Bạn khán giả') cả khi AI đọc tên lẫn trên BXH / Top Fan màn hình, vẫn trả lời bình luận hợp lệ bình thường."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.78/update_v1.0.78.zip",
+  "changelog": "Tách biệt 100% chế độ Game AI và chế độ Sân khấu/Chủ đề (bật Game ẩn sạch HUD/BXH/Shop/Tiếng Anh, tắt Game khôi phục ngay lập tức không chồng chéo); dọn hàng đợi cũ khi đổi chủ đề hoặc bật/tắt Game; đồng bộ lưu & nạp chính xác 100% toàn bộ cài đặt Studio khi mở lại app."
 }
