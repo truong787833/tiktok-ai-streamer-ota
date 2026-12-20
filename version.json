@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.52",
-  "build": 153,
+  "version": "1.1.53",
+  "build": 154,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.52/update_v1.1.52.zip",
-  "changelog": "Siết chặt quy tắc chống bịa chuyện khi phòng live chưa có người/bình luận: AI chỉ nói đúng thực tế trong live (giờ giấc, chủ đề/game đang bật) và mời gọi tự nhiên, tuyệt đối không bịa chuyện đời tư hay sự kiện ảo."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.53/update_v1.1.53.zip",
+  "changelog": "Sửa lỗi khung nhãn AIGC/ngày giờ bị khóa cứng vị trí trong Game Vẽ Tranh 3D (bỏ !important ở body.game-3d-active .ai-safe-badge để kéo thả & đặt ở bất kỳ đâu)."
 }
