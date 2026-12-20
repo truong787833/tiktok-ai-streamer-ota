@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.96",
-  "build": 97,
+  "version": "1.0.97",
+  "build": 98,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.96/update_v1.0.96.zip",
-  "changelog": "1) Mở rộng khung (92%, max 994px) và cỡ chữ 1080x1920 (câu hỏi 46px, đáp án 34px, tag 32px) cho TikTok LIVE Studio. 2) Chống khựng chuyển 4 video & khựng đồng hồ: thêm pool nạp sẵn video không gọi lại .load(), sửa lỗi getLivePcmEnergy 60fps và dừng quét pixel xanh 30fps khi cảnh không có Tivi."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.97/update_v1.0.97.zip",
+  "changelog": "Đồng bộ thời gian thực 100% cho AI: gắn nhãn [THỜI GIAN THỰC: HH:MM (buổi)] vào cả system_instruction lẫn mọi lượt nói/chào/trả lời, gỡ các gợi ý cứng nhắc nói 'buổi tối'/'tối nay' khi đang live ban ngày."
 }
