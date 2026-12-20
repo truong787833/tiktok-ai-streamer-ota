@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.09",
-  "build": 110,
+  "version": "1.1.10",
+  "build": 111,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.09/update_v1.1.09.zip",
-  "changelog": "1) Chống đè chữ & chồng khung trong Tivi Đuổi Hình Bắt Chữ (.tg-pic-hero 48cqh / 43cqh khi mở đáp án, ẩn gợi ý & chân trang thừa khi đã hiện Giải nghĩa). 2) Gỡ câu cắt ngắn 'Mài sắt nên kim' để 100% câu hỏi chuẩn thành ngữ/tục ngữ Việt Nam <= 6 từ."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.10/update_v1.1.10.zip",
+  "changelog": "Căn giữa cân đối các dòng chữ câu hỏi (.quiz-question: text-align: center; text-wrap: balance) hết bị thụt ra thụt vào + gộp cơ chế chấm đáp án Đuổi Hình Bắt Chữ chuẩn xác (hỗ trợ đánh không dấu)."
 }
