@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.34",
-  "build": 135,
+  "version": "1.1.35",
+  "build": 136,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.34/update_v1.1.34.zip",
-  "changelog": "Gộp v1.1.33 + v1.1.34: Giữ 4 game chủ lực, chữ ký bản quyền sắc nét không chạm khung, và 8 cấp khung viền tròn Avatar đẳng cấp theo từng mốc quà xu (từ khung chì 1🪙 đến Khung Đế Vương Vương Miện 299🪙)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.35/update_v1.1.35.zip",
+  "changelog": "Gộp v1.1.33-34-35: Giữ 4 game chủ lực, chữ ký bản quyền sắc nét, 8 cấp khung tròn đẳng cấp theo xu, và Chú Bộ Đội 3D chạy nhanh lên cầm bút vẽ hình khi có quà tặng rồi lùi về vẫy mừng!"
 }
