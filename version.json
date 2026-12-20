@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.43",
-  "build": 144,
+  "version": "1.1.44",
+  "build": 145,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.43/update_v1.1.43.zip",
-  "changelog": "Thêm nút '🧹 Xóa mới phiên Live (Về 0 từ đầu)' trong mục Game Live AI trên Dashboard để xóa sạch số bức đã vẽ (ĐÃ VẼ 0), hàng VỪA VẼ XONG, hàng đợi, Top Quà/Top Đúng và dữ liệu game về 0 như chưa live."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.44/update_v1.1.44.zip",
+  "changelog": "Sửa lỗi giọng đọc AI bị giật/khựng giữa câu: tăng bộ đệm âm thanh trước khi phát lên 0.90s, gộp các gói PCM nhỏ thành khối mượt >=180ms và giảm khoảng bù hụt từ 180ms xuống 30ms trên cả Stage và Dashboard."
 }
