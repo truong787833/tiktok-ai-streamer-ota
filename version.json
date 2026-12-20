@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.97",
-  "build": 98,
+  "version": "1.0.98",
+  "build": 99,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.97/update_v1.0.97.zip",
-  "changelog": "Đồng bộ thời gian thực 100% cho AI: gắn nhãn [THỜI GIAN THỰC: HH:MM (buổi)] vào cả system_instruction lẫn mọi lượt nói/chào/trả lời, gỡ các gợi ý cứng nhắc nói 'buổi tối'/'tối nay' khi đang live ban ngày."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.98/update_v1.0.98.zip",
+  "changelog": "Đồng bộ tỷ lệ chữ & khung trong Trình kéo chỉnh bố cục (?edit=1) dùng container query cqw theo khung 9:16, khớp 1:1 với TikTok LIVE Studio 1080x1920 dù cửa sổ Edge phóng to toàn màn hình."
 }
