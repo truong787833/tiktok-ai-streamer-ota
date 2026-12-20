@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.51",
-  "build": 152,
+  "version": "1.1.52",
+  "build": 153,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.51/update_v1.1.51.zip",
-  "changelog": "Gộp v1.1.48–v1.1.51: Sửa triệt để giật lag giọng AI & nhạc nền, chỉ giữ ngày giờ trên nhãn thời gian, và sửa lỗi chớp đen/mất hình MC khi video đang nạp hoặc đổi kích thước."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.52/update_v1.1.52.zip",
+  "changelog": "Siết chặt quy tắc chống bịa chuyện khi phòng live chưa có người/bình luận: AI chỉ nói đúng thực tế trong live (giờ giấc, chủ đề/game đang bật) và mời gọi tự nhiên, tuyệt đối không bịa chuyện đời tư hay sự kiện ảo."
 }
