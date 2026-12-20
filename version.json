@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.47",
-  "build": 148,
+  "version": "1.1.48",
+  "build": 149,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.47/update_v1.1.47.zip",
-  "changelog": "Hiển thị rõ gợi ý 'NHẤP 100 TIM / FOLLOW / QUÀ' ngay trên trang giấy 3D & thanh dưới cùng, đồng thời bổ sung kịch bản MC AI xoay vòng đa dạng tự nhiên (nhắc nhấp tay thả tim, gọi mời Follow, chia sẻ phiên live, hỏi han khán giả, không lặp lại 1 kiểu và không đọc tên khung)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.48/update_v1.1.48.zip",
+  "changelog": "Xóa chữ 'MC Tương tác trực tiếp' khỏi nhãn AIGC trên Sân khấu, giữ lại '🤖 AI-generated' và ngày giờ '🔴 DD/MM/YYYY HH:MM:SS' gần nhau với khoảng cách gọn."
 }
