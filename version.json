@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.15",
-  "build": 116,
+  "version": "1.1.16",
+  "build": 117,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.15/update_v1.1.15.zip",
-  "changelog": "Phóng to & làm nét căng chữ ô chữ cái (compact 28px), dòng gợi ý (text-wrap: balance), giải nghĩa, và BXH Top 10 Đuổi Hình Bắt Chữ (27–28px) để trên TikTok LIVE nhìn to rõ rực rỡ."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.16/update_v1.1.16.zip",
+  "changelog": "Đồng bộ 0ms tuyệt đối giữa âm thanh AI và hình ảnh/đáp án/gợi ý/khung game trên Tivi (chỉ nhảy hình đúng lúc loa phát tiếng, preload ảnh trước để không trễ khung)."
 }
