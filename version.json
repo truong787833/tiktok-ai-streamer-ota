@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.27",
-  "build": 128,
+  "version": "1.1.28",
+  "build": 129,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.27/update_v1.1.27.zip",
-  "changelog": "Tắt chế độ tự động cắt khi chưa có quà (chỉ cắt khi có quà tặng hoặc bấm nút test), và nâng cấp phông nền căn bếp 3D Pixar 9:16 (kitchen_bg.jpg) cực đẹp."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.28/update_v1.1.28.zip",
+  "changelog": "Phân biệt rõ rệt cả 8 mốc xu (1🪙 → 299🪙) từ độ nét thực tế, thời gian cắt (3.6s–6.8s), số nhát cắt (64–1,280), đến hiệu ứng pháo hoa VIP & bổ sung đủ 8 nút test trên Dashboard."
 }
