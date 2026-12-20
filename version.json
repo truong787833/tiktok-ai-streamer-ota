@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.37",
-  "build": 138,
+  "version": "1.1.38",
+  "build": 139,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.37/update_v1.1.37.zip",
-  "changelog": "Tích hợp trọn bộ 8 khung Avatar VIP thật (vip_dong → vip_toi_thuong) từ thư mục 111 vào cả trang giấy vẽ 3D lẫn hàng ★ VỪA VẼ XONG ★, khớp tròn khít chuẩn khung TikTok!"
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.38/update_v1.1.38.zip",
+  "changelog": "Xếp gọn bảng 8 quà thành 2 hàng × 4 thẻ to rõ (kèm đủ icon + tên quà TikTok + xu + độ nét), căn chuẩn 1:1 giữa trình chỉnh sửa & TikTok LIVE Studio không tràn khung!"
 }
