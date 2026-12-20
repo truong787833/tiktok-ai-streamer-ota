@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.16",
-  "build": 117,
+  "version": "1.1.17",
+  "build": 118,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.16/update_v1.1.16.zip",
-  "changelog": "Đồng bộ 0ms tuyệt đối giữa âm thanh AI và hình ảnh/đáp án/gợi ý/khung game trên Tivi (chỉ nhảy hình đúng lúc loa phát tiếng, preload ảnh trước để không trễ khung)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.17/update_v1.1.17.zip",
+  "changelog": "Thêm 40 ảnh Đuổi Hình Bắt Chữ mới từ Thư mục mới (4) (tổng 103 câu chuẩn <= 6 từ) và nâng cấp random không lặp, mỗi lần mở là một câu ngẫu nhiên mới."
 }
