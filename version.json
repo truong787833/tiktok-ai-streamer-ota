@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.53",
-  "build": 154,
+  "version": "1.1.55",
+  "build": 156,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.53/update_v1.1.53.zip",
-  "changelog": "Sửa lỗi khung nhãn AIGC/ngày giờ bị khóa cứng vị trí trong Game Vẽ Tranh 3D (bỏ !important ở body.game-3d-active .ai-safe-badge để kéo thả & đặt ở bất kỳ đâu)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.55/update_v1.1.55.zip",
+  "changelog": "Gộp v1.1.53–v1.1.55: Mở khóa kéo thả nhãn thời gian, sửa lỗi vẽ tranh 3D ra ảnh Chiến Thần (lấy đúng Avatar TikTok + proxy chống CORS), và gỡ toàn bộ câu kêu gọi nhấn thích/follow/bình luận lặp lại để tuân thủ tuyệt đối chính sách chống câu tương tác giả tạo của TikTok LIVE."
 }
