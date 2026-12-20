@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.40",
-  "build": 141,
+  "version": "1.1.41",
+  "build": 142,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.40/update_v1.1.40.zip",
-  "changelog": "Phóng to khung VIP lên 980px trên giấy vẽ 3D (chiếm gần trọn tờ giấy), căn tâm lỗ tròn chính xác tuyệt đối với bán kính vẽ Avatar & quỹ đạo ngòi bút để hình luôn khớp khít giữa khung, phóng to avatar thanh VỪA VẼ XONG và đưa camera Vẽ Tranh 3D lại gần hơn."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.41/update_v1.1.41.zip",
+  "changelog": "Xóa icon hộp quà khỏi 8 thẻ mốc xu của Vẽ Tranh 3D, tăng cỡ chữ & độ đậm cho số độ nét (32×32..320×320) và số xu (1..299 🪙) rõ nét trên mọi màn hình."
 }
