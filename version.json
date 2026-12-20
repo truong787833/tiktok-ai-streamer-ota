@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.14",
-  "build": 115,
+  "version": "1.1.15",
+  "build": 116,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.14/update_v1.1.14.zip",
-  "changelog": "1) Giữ bí mật tên người đúng trong suốt 60s Đuổi Hình Bắt Chữ. 2) Giữ nguyên hình + đáp án + BXH Top 10 cho tới khi MC AI đọc xong hết câu công bố mới chuyển câu mới khớp tiếng với hình. 3) Sửa chuẩn cách gọi '4 từ / 5 từ / 6 từ' (thay cho 'tiếng')."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.15/update_v1.1.15.zip",
+  "changelog": "Phóng to & làm nét căng chữ ô chữ cái (compact 28px), dòng gợi ý (text-wrap: balance), giải nghĩa, và BXH Top 10 Đuổi Hình Bắt Chữ (27–28px) để trên TikTok LIVE nhìn to rõ rực rỡ."
 }
