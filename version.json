@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.55",
-  "build": 156,
+  "version": "1.1.56",
+  "build": 157,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.55/update_v1.1.55.zip",
-  "changelog": "Gộp v1.1.53–v1.1.55: Mở khóa kéo thả nhãn thời gian, sửa lỗi vẽ tranh 3D ra ảnh Chiến Thần (lấy đúng Avatar TikTok + proxy chống CORS), và gỡ toàn bộ câu kêu gọi nhấn thích/follow/bình luận lặp lại để tuân thủ tuyệt đối chính sách chống câu tương tác giả tạo của TikTok LIVE."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.56/update_v1.1.56.zip",
+  "changelog": "Làm sạch triệt để Vẽ Tranh 3D theo cảnh báo TikTok LIVE: gỡ bỏ cơ chế/lời nói đổi lượt thích & Follow lấy tranh, và đổi chữ 'CHỜ QUÀ TẶNG / TẶNG QUÀ ĐỂ BẮT ĐẦU VẼ' thành nhãn nghệ thuật trung tính."
 }
