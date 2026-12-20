@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.19",
-  "build": 120,
+  "version": "1.1.20",
+  "build": 121,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.19/update_v1.1.19.zip",
-  "changelog": "Bỏ hoàn toàn gợi ý chữ cái và ý nghĩa ở đầu mỗi câu Đuổi Hình Bắt Chữ; chỉ hiển thị và đọc gợi ý khi đến đúng mốc thời gian gợi ý."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.20/update_v1.1.20.zip",
+  "changelog": "Khóa cứng thuật toán random không lặp 100% toàn bộ kho Đuổi Hình Bắt Chữ (chỉ xáo trộn vòng mới sau khi đã đi hết sạch đủ 103 câu)."
 }
