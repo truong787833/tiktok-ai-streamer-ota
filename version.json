@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.42",
-  "build": 143,
+  "version": "1.1.43",
+  "build": 144,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.42/update_v1.1.42.zip",
-  "changelog": "Gộp v1.1.41 + v1.1.42: Xóa icon hộp quà ở 8 thẻ mốc xu, tăng cỡ chữ số độ nét & xu, và phóng to avatar + khung VIP + tên người chơi ở hàng VỪA VẼ XONG cho rõ nét hơn."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.43/update_v1.1.43.zip",
+  "changelog": "Thêm nút '🧹 Xóa mới phiên Live (Về 0 từ đầu)' trong mục Game Live AI trên Dashboard để xóa sạch số bức đã vẽ (ĐÃ VẼ 0), hàng VỪA VẼ XONG, hàng đợi, Top Quà/Top Đúng và dữ liệu game về 0 như chưa live."
 }
