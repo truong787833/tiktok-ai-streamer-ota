@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.01",
-  "build": 102,
+  "version": "1.1.02",
+  "build": 103,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.01/update_v1.1.01.zip",
-  "changelog": "Tự động lọc & lưu bố cục riêng cho từng chủ đề/game (Đố vui, Đuổi hình/Game 2D, Săn Boss 3D, Tiếng Anh, Giao lưu/Radio): mở Kéo chỉnh hay chuyển chủ đề chỉ hiện đúng các khung của chế độ đó, không bị chồng 13 ô tràn lan."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.02/update_v1.1.02.zip",
+  "changelog": "Nâng cấp Đuổi Hình Bắt Chữ thành Tranh 3D lồng Khung Bảng 3D tuyệt đẹp: 15 câu thành ngữ/tục ngữ có tranh minh họa 3D nét căng (kèm khung bảng riêng, gợi ý số tiếng + chữ cái đầu, giải nghĩa chi tiết khi công bố đáp án) + tối ưu applyHudLayout không vẽ lại CSS dư thừa."
 }
