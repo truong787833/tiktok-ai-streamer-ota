@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.31",
-  "build": 132,
+  "version": "1.1.32",
+  "build": 133,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.31/update_v1.1.31.zip",
-  "changelog": "Chuyển chủ đề sang 🎨 Vẽ Tranh Avatar 3D: thay dao thành Ngòi Bút Lông Vẽ 3D lướt mềm mại, thay nền bếp thành Bàn Học Vẽ Pixar 9:16 (art_desk_bg.jpg), và thay Đầu Bếp thành Chú Bộ Đội 3D đội mũ cối sao vàng mặc quân phục xanh!"
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.32/update_v1.1.32.zip",
+  "changelog": "Trang giấy trắng mỹ thuật + vẽ theo từng nét bút (bút đi tới đâu chân dung tròn hiện ra tới đó), khung viền avatar tròn 2 lớp và chữ ký bản quyền chuẩn 'Chữ ký: ꧁༺ℭɦú βộ Độ¡༻꧂' ở góc dưới bên ngoài viền tròn."
 }
