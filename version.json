@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.35",
-  "build": 136,
+  "version": "1.1.36",
+  "build": 137,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.35/update_v1.1.35.zip",
-  "changelog": "Gộp v1.1.33-34-35: Giữ 4 game chủ lực, chữ ký bản quyền sắc nét, 8 cấp khung tròn đẳng cấp theo xu, và Chú Bộ Đội 3D chạy nhanh lên cầm bút vẽ hình khi có quà tặng rồi lùi về vẫy mừng!"
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.36/update_v1.1.36.zip",
+  "changelog": "Gộp trọn v1.1.33-36: Thêm tiếng bút lông vẽ xột xoạt trên giấy + chuông ăn mừng khi hoàn thành (Web Audio), và bộ nội dung MC AI chuyên biệt 100% xoay quanh Vẽ Tranh 3D & Chú Bộ Đội (không nhảy sang đố vui)."
 }
