@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.0.98",
-  "build": 99,
+  "version": "1.0.99",
+  "build": 100,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.98/update_v1.0.98.zip",
-  "changelog": "Đồng bộ tỷ lệ chữ & khung trong Trình kéo chỉnh bố cục (?edit=1) dùng container query cqw theo khung 9:16, khớp 1:1 với TikTok LIVE Studio 1080x1920 dù cửa sổ Edge phóng to toàn màn hình."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.0.99/update_v1.0.99.zip",
+  "changelog": "Sửa lỗi các video cử chỉ trong pool (.stage-video) che mất Tivi tách nền xanh khi AI nói (ẩn toàn bộ .stage-video khi tv-maket-active) và chỉ đánh dấu đã quét Tivi xanh khi khung hình đã giải mã xong (nonBlack > 50) để Game Show / Maket hiển thị chuẩn trong Tivi."
 }
