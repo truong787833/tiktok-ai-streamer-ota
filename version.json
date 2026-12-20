@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.26",
-  "build": 127,
+  "version": "1.1.27",
+  "build": 128,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.26/update_v1.1.26.zip",
-  "changelog": "Làm đẹp căng ảnh trên thớt Pixel Slice 3D (tô nền sáng bỏ vùng đen PNG, bỏ lưới rối ở 32x32+, mở full 320x320 sắc nét khi cắt xong và nổi bật nhãn ★ VỪA LÊN THỚT ★)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.27/update_v1.1.27.zip",
+  "changelog": "Tắt chế độ tự động cắt khi chưa có quà (chỉ cắt khi có quà tặng hoặc bấm nút test), và nâng cấp phông nền căn bếp 3D Pixar 9:16 (kitchen_bg.jpg) cực đẹp."
 }
