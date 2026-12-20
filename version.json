@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.05",
-  "build": 106,
+  "version": "1.1.06",
+  "build": 107,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.05/update_v1.1.05.zip",
-  "changelog": "Phóng to tranh 3D Đuổi Hình Bắt Chữ lên gấp ~4 lần (.tg-pic-hero rộng 96%, cao 56% Tivi, viền sáng nét căng, bỏ khung lồng nhỏ) để trên TikTok LIVE nhìn rõ từng chi tiết tranh và chữ cái."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.06/update_v1.1.06.zip",
+  "changelog": "1) Phóng to tranh 3D Đuổi Hình Bắt Chữ gấp ~4 lần trên Tivi (.tg-pic-hero 96% x 56cqh). 2) Khóa chặt MC AI không nói lộ bất kỳ từ nào trong đáp án thành ngữ/tục ngữ và không đọc vẹt icon thô."
 }
