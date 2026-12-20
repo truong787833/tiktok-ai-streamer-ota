@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.02",
-  "build": 103,
+  "version": "1.1.03",
+  "build": 104,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.02/update_v1.1.02.zip",
-  "changelog": "Nâng cấp Đuổi Hình Bắt Chữ thành Tranh 3D lồng Khung Bảng 3D tuyệt đẹp: 15 câu thành ngữ/tục ngữ có tranh minh họa 3D nét căng (kèm khung bảng riêng, gợi ý số tiếng + chữ cái đầu, giải nghĩa chi tiết khi công bố đáp án) + tối ưu applyHudLayout không vẽ lại CSS dư thừa."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.03/update_v1.1.03.zip",
+  "changelog": "Đuổi Hình Bắt Chữ Tranh 3D lồng Khung Bảng 3D (15 tranh 3D + giải nghĩa) VÀ bộ so khớp thông minh (_is_pictionary_match): chấp nhận gõ không dấu, thiếu từ nối ('kien tha lau day to'), gõ cụm chính (>=65% từ khóa) hoặc sai nhẹ 1-2 phím trên điện thoại."
 }
