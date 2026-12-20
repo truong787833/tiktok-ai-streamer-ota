@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.41",
-  "build": 142,
+  "version": "1.1.42",
+  "build": 143,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.41/update_v1.1.41.zip",
-  "changelog": "Xóa icon hộp quà khỏi 8 thẻ mốc xu của Vẽ Tranh 3D, tăng cỡ chữ & độ đậm cho số độ nét (32×32..320×320) và số xu (1..299 🪙) rõ nét trên mọi màn hình."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.42/update_v1.1.42.zip",
+  "changelog": "Gộp v1.1.41 + v1.1.42: Xóa icon hộp quà ở 8 thẻ mốc xu, tăng cỡ chữ số độ nét & xu, và phóng to avatar + khung VIP + tên người chơi ở hàng VỪA VẼ XONG cho rõ nét hơn."
 }
