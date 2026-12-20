@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.10",
-  "build": 111,
+  "version": "1.1.11",
+  "build": 112,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.10/update_v1.1.10.zip",
-  "changelog": "Căn giữa cân đối các dòng chữ câu hỏi (.quiz-question: text-align: center; text-wrap: balance) hết bị thụt ra thụt vào + gộp cơ chế chấm đáp án Đuổi Hình Bắt Chữ chuẩn xác (hỗ trợ đánh không dấu)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.11/update_v1.1.11.zip",
+  "changelog": "Nạp hoàn chỉnh bộ 63 câu Đuổi Hình Bắt Chữ có tranh minh họa 3D/storybook siêu nét (gồm 56 tranh mới từ bộ ảnh của anh + 7 tranh 3D bổ sung), đầy đủ gợi ý, giải nghĩa và chuẩn 100% <= 6 từ."
 }
