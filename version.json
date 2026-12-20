@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.39",
-  "build": 140,
+  "version": "1.1.40",
+  "build": 141,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.39/update_v1.1.39.zip",
-  "changelog": "Gộp trọn v1.1.38 + v1.1.39: Sửa màu sắc nhạt bạc bằng THREE.SRGBColorSpace, nâng canvas giấy vẽ lên 1024×1024 nét căng, tăng độ đậm tương phản khung VIP & ảnh Avatar ở mọi cấp, và bảng 2×4 thẻ quà TikTok chuẩn 1:1."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.40/update_v1.1.40.zip",
+  "changelog": "Phóng to khung VIP lên 980px trên giấy vẽ 3D (chiếm gần trọn tờ giấy), căn tâm lỗ tròn chính xác tuyệt đối với bán kính vẽ Avatar & quỹ đạo ngòi bút để hình luôn khớp khít giữa khung, phóng to avatar thanh VỪA VẼ XONG và đưa camera Vẽ Tranh 3D lại gần hơn."
 }
