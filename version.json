@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.30",
-  "build": 131,
+  "version": "1.1.31",
+  "build": 132,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.30/update_v1.1.30.zip",
-  "changelog": "Nâng cấp độ nét & thẩm mỹ Pixel Slice 3D vượt bản gốc: canvas ảnh 768×768 sắc nét + khử răng cưa anisotropy, thớt vân gỗ sồi 3D, viền khung phát sáng đổi màu theo mốc xu (vàng kim VIP cho 199–299🪙)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.31/update_v1.1.31.zip",
+  "changelog": "Chuyển chủ đề sang 🎨 Vẽ Tranh Avatar 3D: thay dao thành Ngòi Bút Lông Vẽ 3D lướt mềm mại, thay nền bếp thành Bàn Học Vẽ Pixar 9:16 (art_desk_bg.jpg), và thay Đầu Bếp thành Chú Bộ Đội 3D đội mũ cối sao vàng mặc quân phục xanh!"
 }
