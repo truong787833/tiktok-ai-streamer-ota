@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.32",
-  "build": 133,
+  "version": "1.1.33",
+  "build": 134,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.32/update_v1.1.32.zip",
-  "changelog": "Trang giấy trắng mỹ thuật + vẽ theo từng nét bút (bút đi tới đâu chân dung tròn hiện ra tới đó), khung viền avatar tròn 2 lớp và chữ ký bản quyền chuẩn 'Chữ ký: ꧁༺ℭɦú βộ Độ¡༻꧂' ở góc dưới bên ngoài viền tròn."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.33/update_v1.1.33.zip",
+  "changelog": "Gộp v1.1.32 + v1.1.33: Xóa sạch 5 game thừa (chỉ giữ 4 game chủ lực), căn gọn chữ ký bản quyền '© Chữ ký bản quyền ꧁༺ℭɦú βộ Độ¡༻꧂' không chạm khung với màu sắc sắc nét, và trang giấy trắng vẽ từng nét khung tròn chuẩn."
 }
