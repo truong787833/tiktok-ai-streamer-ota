@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.11",
-  "build": 112,
+  "version": "1.1.12",
+  "build": 113,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.11/update_v1.1.11.zip",
-  "changelog": "Nạp hoàn chỉnh bộ 63 câu Đuổi Hình Bắt Chữ có tranh minh họa 3D/storybook siêu nét (gồm 56 tranh mới từ bộ ảnh của anh + 7 tranh 3D bổ sung), đầy đủ gợi ý, giải nghĩa và chuẩn 100% <= 6 từ."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.12/update_v1.1.12.zip",
+  "changelog": "Đuổi Hình Bắt Chữ 60s/câu: giữ vòng 60s cho nhiều người cùng đoán, tự động gợi ý sát nút ở 15s cuối (mở chữ cái đầu mỗi tiếng + gợi ý dễ hiểu nhưng không đọc nguyên câu), và công bố BXH Top 10 người đoán đúng kèm thời gian chuẩn từng người."
 }
