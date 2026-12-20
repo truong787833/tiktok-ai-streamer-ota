@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.07",
-  "build": 108,
+  "version": "1.1.08",
+  "build": 109,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.07/update_v1.1.07.zip",
-  "changelog": "Xóa toàn bộ câu Đuổi Hình Bắt Chữ kiểu emoji cũ; chỉ giữ lại 100% bộ câu hỏi Tranh 3D nét căng (tối đa 6 từ, kèm giải nghĩa và MC không lộ từ khóa)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.08/update_v1.1.08.zip",
+  "changelog": "Chống đè chữ & chồng khung trong Tivi Đuổi Hình Bắt Chữ: chỉnh .tg-pic-hero 48cqh (43cqh khi mở đáp án), ẩn dòng gợi ý & chân trang thừa khi đã hiện Giải nghĩa, và cố định .tg-body overflow:hidden để không bao giờ đẩy che tiêu đề hoặc chồng chữ."
 }
