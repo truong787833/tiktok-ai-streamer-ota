@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.22",
-  "build": 123,
+  "version": "1.1.23",
+  "build": 124,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.22/update_v1.1.22.zip",
-  "changelog": "Sửa hiển thị đầy đủ 2 khung HUD trên/dưới cho Game 3D Pixel Slice (★ Vừa lên thớt ★, AI đây ta?, bộ đếm nhát cắt, 8 mốc xu) và căn góc camera bếp 3D thoáng đẹp hơn."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.23/update_v1.1.23.zip",
+  "changelog": "Gộp v1.1.22 + v1.1.23: Sửa biến topCenter và cập nhật bộ đếm nhát cắt 8fps theo thời gian thực để hiện trọn vẹn 2 khung HUD trên/dưới cho Pixel Slice 3D."
 }
