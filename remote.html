@@ -100,18 +100,17 @@
 
   <div class="card">
     <h3><span>🎙️ Nói trực tiếp phát sang máy đang LIVE</span><span id="recDur" style="color:#f87171"></span></h3>
-    <button id="pttBtn" class="ptt"
-      onpointerdown="startPtt(event)"
-      onpointerup="stopPtt(event)"
-      onpointercancel="stopPtt(event)"
-      onpointerleave="stopPtt(event)">
-      🎙️ NHẤN GIỮ ĐỂ NÓI (phát giọng thật ngay)
-    </button>
+    <div class="row">
+      <button id="pttBtn" class="ptt" style="flex:1" onclick="togglePtt()">
+        🎙️ BẤM ĐỂ NÓI (phát giọng thật ngay)
+      </button>
+      <button id="pttCancelBtn" class="dark hide" style="padding:15px 12px" onclick="cancelPtt()">✖ Hủy</button>
+    </div>
     <div class="row" style="margin-top:8px">
       <button class="dark" style="flex:1" onclick="dictateToAi()">🗣️ Nói → AI đọc lại bằng giọng Gemini</button>
     </div>
     <div id="pttStatus" class="ok"></div>
-    <p class="note">Không chiếm Micro TikTok bên máy LIVE — âm thanh đi qua đường phát đa phương tiện nên sạch tiếng, không bị báo lỗi mất mic.</p>
+    <p class="note">Bấm 1 lần để bắt đầu nói, bấm lại 1 lần để gửi sang máy LIVE (không cần giữ tay). Không chiếm Micro TikTok bên máy LIVE.</p>
   </div>
 
   <div class="card">
@@ -211,7 +210,7 @@ let cfg = JSON.parse(localStorage.getItem(LS) || '{}');
 if (QP.get('room')) cfg.room = QP.get('room');
 
 let ws = null, ref = 1, hbTimer = null, speakMode = true, lastSettings = {};
-let mediaRec = null, recChunks = [], recTimer = null, recStart = 0, pttStream = null;
+let mediaRec = null, recChunks = [], recTimer = null, recStart = 0, pttStream = null, pttCancelled = false;
 let connectedToPhone = false;
 
 const TGL_DEFS = [
@@ -432,10 +431,13 @@ function renderState(d){
   }
 }
 
-async function startPtt(ev){
-  ev.preventDefault();
-  if (mediaRec && mediaRec.state === 'recording') return;
+async function togglePtt(){
+  if (mediaRec && mediaRec.state === 'recording') {
+    stopPtt();
+    return;
+  }
   const statusEl = document.getElementById('pttStatus');
+  pttCancelled = false;
   try {
     if (!pttStream) {
       pttStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation:true, noiseSuppression:true, autoGainControl:true } });
@@ -451,9 +453,16 @@ async function startPtt(ev){
       clearInterval(recTimer);
       document.getElementById('recDur').textContent = '';
       document.getElementById('pttBtn').className = 'ptt';
-      document.getElementById('pttBtn').textContent = '🎙️ NHẤN GIỮ ĐỂ NÓI (phát giọng thật ngay)';
+      document.getElementById('pttBtn').textContent = '🎙️ BẤM ĐỂ NÓI (phát giọng thật ngay)';
+      document.getElementById('pttCancelBtn').classList.add('hide');
+      if (pttCancelled) {
+        pttCancelled = false;
+        statusEl.textContent = 'Đã hủy ghi âm.';
+        setTimeout(()=>{ statusEl.textContent=''; }, 1800);
+        return;
+      }
       const blob = new Blob(recChunks, { type: mediaRec.mimeType || 'audio/webm' });
-      if (blob.size < 400) { statusEl.textContent = 'Nói hơi ngắn, giữ lâu hơn chút nhé!'; return; }
+      if (blob.size < 400) { statusEl.textContent = 'Nói hơi ngắn, thử nói dài hơn chút nhé!'; return; }
       const ext = (blob.type.includes('mp4') || blob.type.includes('m4a')) ? 'm4a' : (blob.type.includes('ogg') ? 'ogg' : 'webm');
       statusEl.textContent = '⏳ Đang gửi giọng nói sang máy LIVE...';
       const reader = new FileReader();
@@ -476,26 +485,31 @@ async function startPtt(ev){
     mediaRec.start();
     recStart = Date.now();
     document.getElementById('pttBtn').className = 'ptt rec';
-    document.getElementById('pttBtn').textContent = '🔴 ĐANG THU... THẢ TAY ĐỂ PHÁT!';
+    document.getElementById('pttBtn').textContent = '🔴 ĐANG THU... BẤM LẠI ĐỂ GỬI!';
+    document.getElementById('pttCancelBtn').classList.remove('hide');
+    statusEl.textContent = 'Đang thu giọng nói (tối đa 45s)...';
     recTimer = setInterval(()=>{
       const s = Math.floor((Date.now()-recStart)/1000);
       document.getElementById('recDur').textContent = '● ' + s + 's';
-      if (s >= 25) stopPtt();
+      if (s >= 45) stopPtt();
     }, 250);
   } catch (e) {
     statusEl.textContent = '❌ Chưa cấp quyền Micro trên trình duyệt!';
   }
 }
-function stopPtt(ev){
-  if (ev) ev.preventDefault();
+function stopPtt(){
   if (mediaRec && mediaRec.state === 'recording') {
     try { mediaRec.stop(); } catch(_){}
   }
 }
+function cancelPtt(){
+  pttCancelled = true;
+  stopPtt();
+}
 function dictateToAi(){
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   const st = document.getElementById('pttStatus');
-  if (!SR) { st.textContent = '⚠️ Trình duyệt này không hỗ trợ nhận giọng tiếng Việt — dùng nút NHẤN GIỮ ĐỂ NÓI nhé!'; return; }
+  if (!SR) { st.textContent = '⚠️ Trình duyệt này không hỗ trợ nhận giọng tiếng Việt — dùng nút BẤM ĐỂ NÓI nhé!'; return; }
   const r = new SR();
   r.lang = 'vi-VN';
   r.interimResults = false;
