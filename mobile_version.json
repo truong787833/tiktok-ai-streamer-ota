@@ -1,7 +1,7 @@
 {
     "app_name":  "Vẽ Tranh 3D Live AI (Android)",
-    "version":  "1.0.10",
-    "build":  10,
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.10/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "Sửa lỗi AI trả lời lặp câu mẫu (chuyển sang gemini-3.5-flash-lite Interactions API + giải mã UTF-8 chuẩn) và thêm chế độ \u0027🎙️ AI đọc nguyên văn\u0027 ngay trong bảng Luồng Live để gõ câu nào AI đọc đúng câu đó thay cho Micro."
+    "version":  "1.0.11",
+    "build":  11,
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.11/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Tích hợp Bảng điều khiển Web nội bộ (Cách A): bật trong tab LIVE, mở http://IP:8787 (bảo vệ bằng mã PIN) trên điện thoại phụ/PC chung Wi-Fi để xem luồng Live thời gian thực, gõ câu AI đọc nguyên văn, đổi giọng \u0026 bật/tắt mọi công tắc mà máy đang LIVE luôn sạch 100%."
 }
