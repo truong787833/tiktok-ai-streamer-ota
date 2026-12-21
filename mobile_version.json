@@ -1,7 +1,7 @@
 {
     "app_name":  "Vẽ Tranh 3D Live AI (Android)",
-    "version":  "1.0.5",
-    "build":  5,
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.5/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "Mặc định tắt chiếm Micro kèm cảnh báo rõ để TikTok không mất tiếng/ồ/vang, thêm thanh chỉnh Âm lượng giọng AI (mặc định 80% chống rè), và làm mượt giảm âm lượng nhạc nền."
+    "version":  "1.0.6",
+    "build":  6,
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.6/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Thêm bộ giọng Gemini Cảm xúc giống PC (Aoede/Kore/Leda/Puck/Charon) + nút nghe thử, chế độ làm đẹp sáng mịn \u0026 5 bộ lọc/3 hình dáng/5 khung viền/4 nền cho Camera PiP, và tối ưu heartbeat kết nối LIVE."
 }
