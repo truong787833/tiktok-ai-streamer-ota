@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.58",
-  "build": 159,
+  "version": "1.1.59",
+  "build": 160,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.58/update_v1.1.58.zip",
-  "changelog": "Gộp v1.1.56–v1.1.58: Tự động và âm thầm vẽ khung đồng (32×32) sau mỗi 100 tim, và khi có người Follow thì AI cảm ơn tự nhiên + tự động chạy lên vẽ chân dung 3D."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.59/update_v1.1.59.zip",
+  "changelog": "Thêm công tắc bật/tắt Trả lời bình luận, Chào khách vào, AI tự nói khi vắng và Chế độ đọc chuẩn Vẽ 3D (chào ghé live, cảm ơn đúng tên quà + số lượng, đọc khi vẽ xong và giữ tranh 2.2s)."
 }
