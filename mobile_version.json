@@ -1,8 +1,8 @@
 {
-    "build":  19,
-    "version":  "1.0.19",
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.19/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.19: Tách nền TRONG camera PiP (cả AI ML Kit tự xóa nền + Xóa phông xanh siêu mượt lọc cả xanh lá \u0026 xanh ngọc + tự chọn ảnh nền từ máy); đồng bộ remote.html v1.0.19 chống cache (tab Bố cục 9:16 kéo thả trực tiếp).",
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.19/TikTok-AI-Streamer-Standalone.apk",
-    "updated_at":  "2026-12-21T14:05:14Z"
+    "build":  20,
+    "version":  "1.0.20",
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.20/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.20: Sửa lỗi đen màn khi dùng AI tự xóa nền (ByteOrder.nativeOrder + UI-thread getBitmap + giữ camera gốc tới khi có frame đầu); thêm phông Tối sạch; thiết kế lại web Live 3D từ xa chuẩn Studio siêu đẹp \u0026 mượt.",
+    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.20/TikTok-AI-Streamer-Standalone.apk",
+    "updated_at":  "2026-12-21T14:24:56Z"
 }
