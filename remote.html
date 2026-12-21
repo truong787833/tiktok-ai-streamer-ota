@@ -99,8 +99,10 @@
   .sbox.sel { border:2px solid #38bdf8; box-shadow:0 0 0 3px rgba(56,189,248,.28); z-index:20; }
   .sbox.hidden-box { opacity:.26; border-style:dotted; border-color:#f87171; }
   .sbox-lbl { position:absolute; top:-16px; left:0; background:linear-gradient(135deg,#0284c7,#4f46e5); color:#fff; font-size:8.2px; padding:1px 6px; border-radius:5px; white-space:nowrap; pointer-events:none; box-shadow:0 2px 6px rgba(0,0,0,.4); }
-  .sbox-board { width:92%; background:rgba(255,255,255,.96); color:#0f172a; border:2.5px solid #fb923c; border-radius:11px; padding:8px 6px; text-align:center; min-height:116px; display:flex; flex-direction:column; justify-content:center; gap:3px; box-shadow:0 8px 18px rgba(0,0,0,.28); }
-  .sbox-board.quiz { background:rgba(11,22,44,.94); color:#e2e8f0; border-color:#38bdf8; min-height:142px; }
+  .sbox-board { width:100%; background:rgba(255,255,255,.96); color:#0f172a; border:2px solid #fb923c; border-radius:11px; padding:8px 7px; text-align:center; min-height:112px; display:flex; flex-direction:column; justify-content:center; gap:3px; box-shadow:0 8px 18px rgba(0,0,0,.28); }
+  .sbox-board.quiz { background:rgba(11,22,44,.95); color:#e2e8f0; border-color:#38bdf8; min-height:142px; text-align:left; }
+  .q-opt { font-size:7.6px; padding:2px 5px; border-radius:4px; background:rgba(30,41,59,.88); border:1px solid rgba(148,163,184,.2); color:#e2e8f0; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .q-opt.ok { background:rgba(21,128,61,.92); border-color:#4ade80; color:#dcfce7; font-weight:800; }
   .sbox-cam { width:26%; aspect-ratio:1/1; background:radial-gradient(circle at 35% 30%,#38bdf8,#1e293b 70%); border:2px solid #38bdf8; display:flex; align-items:center; justify-content:center; font-size:9.5px; box-shadow:0 6px 14px rgba(0,0,0,.4); }
   .sbox-cam.circle { border-radius:50%; }
   .sbox-cam.pill { border-radius:999px; aspect-ratio:3/4; }
@@ -295,7 +297,7 @@
 <!-- TAB 4: LIVE 9:16 STAGE MIRROR & DIRECT LAYOUT EDITOR -->
 <div id="tab4" class="hide">
   <div class="card">
-    <h3><span>📐 Xem trước 9:16 & Chỉnh khung LIVE</span><span id="layBadge" style="color:#4ade80;font-size:11px">Kéo thả trực tiếp</span></h3>
+    <h3><span>📐 Xem trước 9:16 & Chỉnh khung LIVE</span><button class="teal" style="padding:4px 9px;font-size:10.5px" onclick="openTikTokLive()">📺 Xem LIVE TikTok</button></h3>
     <p class="note" style="margin-bottom:6px">Chạm & kéo bất kỳ khung nào bên dưới — <b>máy đang LIVE sẽ dịch chuyển theo thời gian thực</b>. Khung Camera PiP giữ dạng ô đại diện (camera thật chạy thẳng trên máy LIVE để không giật lag).</p>
     <div class="stage-wrap">
       <div id="stage916" class="stage916"></div>
@@ -695,6 +697,11 @@ if (cfg.url && cfg.key) {
   openWs();
 }
 
+function openTikTokLive(){
+  const raw = ((lastState && lastState.settings && lastState.settings.tiktokUsername) || document.getElementById('ttUser').value || '').trim().replace(/^@+/, '');
+  const url = raw ? `https://www.tiktok.com/@${encodeURIComponent(raw)}/live` : 'https://www.tiktok.com/live';
+  window.open(url, '_blank', 'noopener');
+}
 function getBoxData(key){
   const src = (curLayout && curLayout[key]) || DEFAULT_LAYOUT[key] || {xFrac:0.1,yFrac:0.1,scale:1,visible:true};
   return { xFrac:Number(src.xFrac??0.1), yFrac:Number(src.yFrac??0.1), scale:Number(src.scale??1), visible:src.visible!==false };
@@ -765,17 +772,24 @@ function renderStageMirror(){
     else if (k === 'cameraPip') inner = `<div class="sbox-cam ${camShape}" style="width:62px">📷 LIVE</div>`;
     else if (k === 'board') {
       if (isQuiz && q) {
-        const qTxt = esc((q.question || '').slice(0, 72)) + ((q.question||'').length>72?'...':'');
-        inner = `<div class="sbox-board quiz"><div style="font-size:8px;color:#38bdf8">BỘ #${q.setNumber||1} · CÂU ${q.questionInSet||1}/${q.setSize||20} · ${q.revealed?'✅':q.timeLeft+'s'}</div><div style="font-size:9px;font-weight:700">${qTxt}</div><div style="font-size:7.5px;color:#94a3b8">A · B · C · D</div></div>`;
+        const qTxt = esc((q.question || '').slice(0, 88)) + ((q.question||'').length>88?'...':'');
+        const opts = Array.isArray(q.options) ? q.options : [];
+        const lets = ['A','B','C','D'];
+        const optsHtml = opts.slice(0,4).map((t,i)=>`<div class="q-opt ${(q.revealed && i===q.correctIndex)?'ok':''}"><b>${lets[i]}.</b> ${esc(t)}</div>`).join('');
+        inner = `<div class="sbox-board quiz"><div style="font-size:7.8px;color:#38bdf8;text-align:center;font-weight:800">BỘ #${q.setNumber||1} · CÂU ${q.questionInSet||1}/${q.setSize||20} · ${q.revealed?'✅':(q.timeLeft??15)+'s'}</div><div style="font-size:8.6px;font-weight:800;text-align:center;line-height:1.25;margin-bottom:2px">${qTxt}</div>${optsHtml}</div>`;
       } else if (isQuiz) {
-        inner = `<div class="sbox-board quiz"><div>❓ HỎI ABCD</div><div style="font-size:8px;color:#94a3b8">12 bộ đề · 600 câu</div></div>`;
+        inner = `<div class="sbox-board quiz" style="text-align:center"><div>❓ HỎI ABCD</div><div style="font-size:8px;color:#94a3b8">12 bộ đề · 600 câu</div></div>`;
       } else {
         const pct = Math.round((p.progress||0)*100);
         inner = `<div class="sbox-board"><div>${p.drawing ? `🖌️ ${esc(p.username)} (${pct}%)` : '🎨 CHÂN DUNG 3D'}</div><div style="font-size:7.5px;color:#64748b">Chú Bộ Đội Họa Sĩ</div></div>`;
       }
     }
     const labelHtml = selBox === k ? `<span class="sbox-lbl">${lbl}</span>` : '';
-    const extraCls = (k === 'board' || k === 'cameraPip') ? 'style="padding:0;background:transparent;border-color:'+(selBox===k?'#38bdf8':'transparent')+';' + style + '"' : `style="${style}"`;
+    const extraCls = k === 'board'
+      ? `style="width:92%;padding:0;background:transparent;border:none;box-shadow:none;${style}"`
+      : (k === 'cameraPip'
+          ? `style="padding:0;background:transparent;border:none;box-shadow:none;${style}"`
+          : `style="${style}"`);
     html.push(`<div class="${cls}" data-box="${k}" ${extraCls}>${labelHtml}${inner}</div>`);
   }
   stage.innerHTML = html.join('');
