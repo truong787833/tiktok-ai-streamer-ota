@@ -1,7 +1,7 @@
 {
     "app_name":  "Vẽ Tranh 3D Live AI (Android)",
-    "version":  "1.0.13",
-    "build":  13,
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.13/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "Bổ sung khiên lọc an toàn cứng TikTok LIVE giống PC (TikTokSafety): tự ẩn tên nick vi phạm thành \u0027Bạn khán giả\u0027, lọc tên quà, bỏ qua bình luận chứa từ cấm/18+/cờ bạc/link ngoài/SĐT, và quét chặn từ nhạy cảm + câu kéo tương tác trước khi phát giọng AI."
+    "version":  "1.0.14",
+    "build":  14,
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.14/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Thêm nút Ẩn / Hiện từng khung trong trình chỉnh sửa bố cục (📐) và tích hợp game Hỏi ABCD (1.360 câu hỏi thật từ PC, trộn không lặp cả phiên live, gợi ý 15s cuối, BXH Top 10 có thời gian chuẩn, nút chuyển chế độ trong tab LIVE \u0026 điều khiển từ xa)."
 }
