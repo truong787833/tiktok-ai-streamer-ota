@@ -1,8 +1,8 @@
 {
-    "build":  22,
-    "version":  "1.0.22",
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.22/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.22: Hỏi ABCD xếp lưới 2x2 gọn đẹp (đáp án dài tự xếp dọc); khi công bố chỉ hiện ô đáp án đúng + Top 1–10 trả lời đúng nhanh nhất; đồng bộ remote.html v1.0.22.",
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.22/TikTok-AI-Streamer-Standalone.apk",
-    "updated_at":  "2026-12-21T15:15:36Z"
+    "build":  23,
+    "version":  "1.0.23",
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.23/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.23: Hỏi ABCD 2x2 + công bố chỉ hiện đáp án đúng \u0026 Top 1-10 + thanh % trực tiếp từng đáp án A/B/C/D; AI đọc nguyên văn gắn đúng @username LIVE và hiện lại câu vừa gửi trên remote.html.",
+    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.23/TikTok-AI-Streamer-Standalone.apk",
+    "updated_at":  "2026-12-21T15:19:49Z"
 }
