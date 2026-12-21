@@ -37,8 +37,21 @@
   .chips { display:flex; gap:6px; flex-wrap:wrap; }
   .chip { padding:5px 10px; border-radius:999px; font-size:11.2px; font-weight:700; background:#1e293b; border:1px solid var(--line); color:var(--muted); cursor:pointer; }
   .chip.on { background:#0284c7; border-color:#38bdf8; color:#fff; }
-  .tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:4px; background:#141e30; border:1px solid var(--line); border-radius:12px; padding:3px; margin-bottom:10px; position:sticky; top:6px; z-index:10; }
-  .tab { background:transparent; color:var(--muted); padding:8px 4px; border-radius:9px; font-size:11.5px; font-weight:800; text-align:center; }
+  .tabs { display:grid; grid-template-columns:repeat(5,1fr); gap:3px; background:#141e30; border:1px solid var(--line); border-radius:12px; padding:3px; margin-bottom:10px; position:sticky; top:6px; z-index:10; }
+  .tab { background:transparent; color:var(--muted); padding:8px 2px; border-radius:9px; font-size:10.5px; font-weight:800; text-align:center; }
+  .stage-wrap { display:flex; justify-content:center; margin:6px 0 10px; }
+  .stage916 { position:relative; width:100%; max-width:300px; aspect-ratio:9/16; border-radius:16px; overflow:hidden; background:linear-gradient(180deg,#5c4028 0%,#7b5636 45%,#3f2a19 100%); border:2px solid #38bdf866; touch-action:none; user-select:none; box-shadow:0 12px 30px #00000088; }
+  .stage916.quiz-bg { background:linear-gradient(180deg,#0c1933 0%,#15284c 55%,#0a1224 100%); }
+  .sbox { position:absolute; transform-origin:top left; cursor:grab; border:1.5px dashed rgba(255,255,255,.35); border-radius:8px; padding:3px 6px; font-size:9px; font-weight:800; color:#fff; background:rgba(15,23,42,.82); backdrop-filter:blur(2px); transition:border-color .12s, box-shadow .12s; }
+  .sbox.sel { border:2px solid #38bdf8; box-shadow:0 0 0 2px #38bdf844; z-index:20; }
+  .sbox.hidden-box { opacity:.28; border-style:dotted; border-color:#f87171; }
+  .sbox-lbl { position:absolute; top:-14px; left:0; background:#0284c7; color:#fff; font-size:8px; padding:1px 4px; border-radius:4px; white-space:nowrap; pointer-events:none; }
+  .sbox-board { width:92%; background:rgba(255,255,255,.94); color:#0f172a; border:2px solid #fb923c; border-radius:10px; padding:8px 6px; text-align:center; min-height:112px; display:flex; flex-direction:column; justify-content:center; gap:3px; }
+  .sbox-board.quiz { background:rgba(15,23,42,.93); color:#e2e8f0; border-color:#38bdf8; min-height:140px; }
+  .sbox-cam { width:26%; aspect-ratio:1/1; background:radial-gradient(circle at 35% 30%,#38bdf8,#1e293b 70%); border:2px solid #38bdf8; display:flex; align-items:center; justify-content:center; font-size:10px; }
+  .sbox-cam.circle { border-radius:50%; }
+  .sbox-cam.pill { border-radius:999px; aspect-ratio:3/4; }
+  .sbox-cam.rounded { border-radius:12px; }
   .tab.on { background:#0284c7; color:#fff; }
   .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
   .tgl { display:flex; align-items:center; justify-content:space-between; background:#0f172a; border:1px solid var(--line); border-radius:10px; padding:8px 10px; font-size:11.8px; gap:6px; cursor:pointer; }
@@ -84,6 +97,7 @@
   <button class="tab" onclick="setTab(1)">💬 Live</button>
   <button class="tab" onclick="setTab(2)">📷 Camera</button>
   <button class="tab" onclick="setTab(3)">⚙️ Cài đặt</button>
+  <button class="tab" onclick="setTab(4)">📐 Bố cục</button>
 </div>
 
 <!-- TAB 0: PUSH TO TALK + AI VERBATIM -->
@@ -211,7 +225,32 @@
       <button class="dark" onclick="sendAction('test_gift1')">🎁 Quà 1 xu</button>
       <button class="dark" onclick="sendAction('test_gift299')">👑 Quà 299</button>
       <button class="dark" onclick="sendAction('test_follow')">⭐ Follow</button>
+      <button class="dark" onclick="sendAction('mute_ai')">🔇 Tắt tiếng AI ngay</button>
       <button class="red" onclick="if(confirm('Xóa mới phiên Live về 0?'))sendAction('reset')">🧹 Reset 0</button>
+    </div>
+  </div>
+</div>
+
+<!-- TAB 4: LIVE 9:16 STAGE MIRROR & DIRECT LAYOUT EDITOR -->
+<div id="tab4" class="hide">
+  <div class="card">
+    <h3><span>📐 Xem trước 9:16 & Chỉnh khung LIVE</span><span id="layBadge" style="color:#4ade80;font-size:11px">Kéo thả trực tiếp</span></h3>
+    <p class="note" style="margin-bottom:6px">Chạm & kéo bất kỳ khung nào bên dưới — <b>máy đang LIVE sẽ dịch chuyển theo thời gian thực</b>. Khung Camera PiP giữ dạng ô đại diện (camera thật chạy thẳng trên máy LIVE để không giật lag).</p>
+    <div class="stage-wrap">
+      <div id="stage916" class="stage916"></div>
+    </div>
+    <div class="chips" id="boxChips" style="margin-bottom:8px"></div>
+    <div style="background:#0f172a;border:1px solid var(--line);border-radius:10px;padding:10px">
+      <div class="row" style="justify-content:space-between;margin-bottom:4px">
+        <b id="selBoxName" style="font-size:12px;color:#38bdf8">Bảng chính</b>
+        <div class="row">
+          <button id="btnBoxVis" class="dark" style="padding:5px 9px;font-size:11px" onclick="toggleSelectedBoxVis()">👁️ Đang hiện</button>
+          <button class="dark" style="padding:5px 9px;font-size:11px" onclick="if(confirm('Đặt lại vị trí 7 khung về mặc định?'))sendAction('layout_reset')">↩ Mặc định</button>
+        </div>
+      </div>
+      <label class="lbl"><span>Tỉ lệ khung (Scale)</span><b id="vBoxScale">100%</b></label>
+      <input id="sBoxScale" type="range" min="55" max="165" value="100" oninput="onScaleInput(this.value)" onchange="onScaleCommit(this.value)" />
+      <div id="layCoords" class="note" style="margin-top:2px">X: 0% · Y: 0%</div>
     </div>
   </div>
 </div>
@@ -225,13 +264,34 @@ if (QP.get('room')) cfg.room = QP.get('room');
 let ws = null, ref = 1, hbTimer = null, speakMode = true, lastSettings = {};
 let mediaRec = null, recTimer = null, recStart = 0, pttStream = null, liveMicOn = false, segTimer = null;
 let connectedToPhone = false;
+let lastState = null, curLayout = null, selBox = 'board', draggingBox = null, dragStart = null, lastDragSend = 0;
+
+const BOX_META = [
+  ['clockBadge','Đồng hồ'],
+  ['topStats','Thống kê'],
+  ['recentBar','Vừa vẽ'],
+  ['statusBadge','Xưởng vẽ'],
+  ['board','Bảng chính'],
+  ['bottomHud','Bảng giá xu'],
+  ['cameraPip','Camera PiP'],
+];
+const PAINTER_ONLY_BOXES = new Set(['topStats','recentBar','statusBadge','bottomHud']);
+const DEFAULT_LAYOUT = {
+  topStats: {xFrac:0.025, yFrac:0.092, scale:1.0, visible:true},
+  recentBar: {xFrac:0.025, yFrac:0.132, scale:1.0, visible:true},
+  statusBadge: {xFrac:0.18, yFrac:0.242, scale:1.0, visible:true},
+  board: {xFrac:0.04, yFrac:0.295, scale:1.0, visible:true},
+  bottomHud: {xFrac:0.025, yFrac:0.745, scale:1.0, visible:true},
+  clockBadge: {xFrac:0.03, yFrac:0.042, scale:0.92, visible:true},
+  cameraPip: {xFrac:0.67, yFrac:0.56, scale:1.0, visible:true},
+};
 
 const TGL_DEFS = [
   ['welcomeJoinEnabled','👋 Chào khách'],
   ['giftThankEnabled','🎁 Cảm ơn quà'],
   ['drawFinishSpeakEnabled','🎨 Đọc vẽ xong'],
   ['commentReplyEnabled','💬 AI trả lời cmt'],
-  ['silent100LikeEnabled','❤️ 100 tim (ầm)'],
+  ['silent100LikeEnabled','❤️ 100 tim (âm thầm)'],
   ['followAutoDrawEnabled','⭐ Follow tự vẽ'],
   ['bgmEnabled','🎵 Nhạc nền'],
   ['aiDuckEnabled','🔉 Hạ nhạc khi nói'],
@@ -250,7 +310,8 @@ const BACKDROPS = [['none','Không nền'],['studio','Studio'],['aurora','Aurora
 function esc(s){ return String(s||'').replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function setTab(idx){
   document.querySelectorAll('.tab').forEach((b,i)=>b.className='tab'+(i===idx?' on':''));
-  for(let i=0;i<4;i++) document.getElementById('tab'+i).className = (i===idx?'':'hide');
+  for(let i=0;i<5;i++) document.getElementById('tab'+i).className = (i===idx?'':'hide');
+  if (idx === 4) renderStageMirror();
 }
 function setMode(m){
   speakMode = m;
@@ -396,7 +457,14 @@ function renderState(d){
   document.getElementById('sQ').textContent = d.queueLength || 0;
 
   const s = d.settings || {};
+  lastState = d;
   lastSettings = s;
+  if (d.layout && !draggingBox) {
+    curLayout = d.layout;
+  }
+  if (!document.getElementById('tab4').classList.contains('hide') && !draggingBox) {
+    renderStageMirror();
+  }
   if (document.activeElement !== document.getElementById('ttUser') && s.tiktokUsername) {
     document.getElementById('ttUser').value = s.tiktokUsername;
   }
@@ -556,6 +624,133 @@ if (cfg.url && cfg.key) {
   document.getElementById('gate').classList.add('hide');
   openWs();
 }
+
+function getBoxData(key){
+  const src = (curLayout && curLayout[key]) || DEFAULT_LAYOUT[key] || {xFrac:0.1,yFrac:0.1,scale:1,visible:true};
+  return { xFrac:Number(src.xFrac??0.1), yFrac:Number(src.yFrac??0.1), scale:Number(src.scale??1), visible:src.visible!==false };
+}
+function selectBox(key){
+  selBox = key;
+  renderStageMirror();
+}
+function onScaleInput(val){
+  const v = Number(val);
+  document.getElementById('vBoxScale').textContent = v + '%';
+  if (!curLayout) curLayout = JSON.parse(JSON.stringify(DEFAULT_LAYOUT));
+  curLayout[selBox] = { ...getBoxData(selBox), scale: v/100 };
+  renderStageMirror();
+}
+function onScaleCommit(val){
+  const v = Number(val);
+  sendAction('layout_update', { box: selBox, scale: v/100 });
+}
+function toggleSelectedBoxVis(){
+  const b = getBoxData(selBox);
+  const nv = !b.visible;
+  if (!curLayout) curLayout = JSON.parse(JSON.stringify(DEFAULT_LAYOUT));
+  curLayout[selBox] = { ...b, visible: nv };
+  renderStageMirror();
+  sendAction('layout_update', { box: selBox, visible: nv });
+}
+function renderStageMirror(){
+  const stage = document.getElementById('stage916');
+  if (!stage) return;
+  const s = (lastState && lastState.settings) || {};
+  const isQuiz = s.gameMode === 'quiz_abcd';
+  stage.className = 'stage916' + (isQuiz ? ' quiz-bg' : '');
+
+  const chipsEl = document.getElementById('boxChips');
+  chipsEl.innerHTML = BOX_META.filter(([k]) => !(isQuiz && PAINTER_ONLY_BOXES.has(k))).map(([k,lbl]) => {
+    const b = getBoxData(k);
+    return `<button class="chip ${selBox===k?'on':''}" onclick="selectBox('${k}')">${b.visible?'':'🚫 '}${lbl}</button>`;
+  }).join('');
+
+  if (isQuiz && PAINTER_ONLY_BOXES.has(selBox)) selBox = 'board';
+  const cur = getBoxData(selBox);
+  const meta = BOX_META.find(([k]) => k === selBox) || ['board','Bảng chính'];
+  document.getElementById('selBoxName').textContent = meta[1];
+  document.getElementById('btnBoxVis').textContent = cur.visible ? '👁️ Đang hiện' : '🚫 Đã ẩn';
+  document.getElementById('sBoxScale').value = Math.round(cur.scale * 100);
+  document.getElementById('vBoxScale').textContent = Math.round(cur.scale * 100) + '%';
+  document.getElementById('layCoords').textContent = `X: ${Math.round(cur.xFrac*100)}% · Y: ${Math.round(cur.yFrac*100)}%`;
+
+  const p = (lastState && lastState.painter) || {};
+  const q = (lastState && lastState.quiz) || null;
+  const nowStr = new Date().toLocaleTimeString('vi-VN', {hour12:false});
+  const camShape = s.cameraShape || 'rounded';
+
+  const html = [];
+  for (const [k, lbl] of BOX_META) {
+    if (isQuiz && PAINTER_ONLY_BOXES.has(k)) continue;
+    if (k === 'cameraPip' && !s.cameraPipEnabled) continue;
+    const b = getBoxData(k);
+    const cls = ['sbox', selBox===k?'sel':'', b.visible?'':'hidden-box'].join(' ').trim();
+    const style = `left:${(b.xFrac*100).toFixed(2)}%;top:${(b.yFrac*100).toFixed(2)}%;transform:scale(${b.scale.toFixed(2)});`;
+    let inner = '';
+    if (k === 'clockBadge') inner = `🟢 ${nowStr}`;
+    else if (k === 'topStats') inner = `🎨 Đã vẽ ${(lastState&&lastState.totalDrawn)||0} · Chờ ${(lastState&&lastState.queueLength)||0}`;
+    else if (k === 'recentBar') inner = `★ VỪA VẼ XONG`;
+    else if (k === 'statusBadge') inner = p.drawing ? `🖌️ Đang vẽ ${esc(p.username)} (${p.res||32}px)` : `🎨 XƯỞNG VẼ 3D`;
+    else if (k === 'bottomHud') inner = `1xu · 5xu · 10xu · 30xu · 100xu · 299xu`;
+    else if (k === 'cameraPip') inner = `<div class="sbox-cam ${camShape}" style="width:62px">📷 LIVE</div>`;
+    else if (k === 'board') {
+      if (isQuiz && q) {
+        const qTxt = esc((q.question || '').slice(0, 72)) + ((q.question||'').length>72?'...':'');
+        inner = `<div class="sbox-board quiz"><div style="font-size:8px;color:#38bdf8">BỘ #${q.setNumber||1} · CÂU ${q.questionInSet||1}/${q.setSize||20} · ${q.revealed?'✅':q.timeLeft+'s'}</div><div style="font-size:9px;font-weight:700">${qTxt}</div><div style="font-size:7.5px;color:#94a3b8">A · B · C · D</div></div>`;
+      } else if (isQuiz) {
+        inner = `<div class="sbox-board quiz"><div>❓ HỎI ABCD</div><div style="font-size:8px;color:#94a3b8">12 bộ đề · 600 câu</div></div>`;
+      } else {
+        const pct = Math.round((p.progress||0)*100);
+        inner = `<div class="sbox-board"><div>${p.drawing ? `🖌️ ${esc(p.username)} (${pct}%)` : '🎨 CHÂN DUNG 3D'}</div><div style="font-size:7.5px;color:#64748b">Chú Bộ Đội Họa Sĩ</div></div>`;
+      }
+    }
+    const labelHtml = selBox === k ? `<span class="sbox-lbl">${lbl}</span>` : '';
+    const extraCls = (k === 'board' || k === 'cameraPip') ? 'style="padding:0;background:transparent;border-color:'+(selBox===k?'#38bdf8':'transparent')+';' + style + '"' : `style="${style}"`;
+    html.push(`<div class="${cls}" data-box="${k}" ${extraCls}>${labelHtml}${inner}</div>`);
+  }
+  stage.innerHTML = html.join('');
+  stage.querySelectorAll('.sbox').forEach(el => {
+    el.addEventListener('pointerdown', onBoxPointerDown);
+  });
+}
+
+function onBoxPointerDown(e){
+  e.preventDefault();
+  const key = e.currentTarget.dataset.box;
+  if (!key) return;
+  selBox = key;
+  draggingBox = key;
+  if (!curLayout) curLayout = JSON.parse(JSON.stringify(DEFAULT_LAYOUT));
+  const b = getBoxData(key);
+  const rect = document.getElementById('stage916').getBoundingClientRect();
+  dragStart = { x: e.clientX, y: e.clientY, xFrac: b.xFrac, yFrac: b.yFrac, w: rect.width, h: rect.height };
+  e.currentTarget.setPointerCapture?.(e.pointerId);
+  renderStageMirror();
+}
+window.addEventListener('pointermove', (e) => {
+  if (!draggingBox || !dragStart) return;
+  const nx = Math.max(0, Math.min(0.9, dragStart.xFrac + (e.clientX - dragStart.x) / dragStart.w));
+  const ny = Math.max(0, Math.min(0.94, dragStart.yFrac + (e.clientY - dragStart.y) / dragStart.h));
+  curLayout[draggingBox] = { ...getBoxData(draggingBox), xFrac: nx, yFrac: ny };
+  const el = document.querySelector(`.sbox[data-box="${draggingBox}"]`);
+  if (el) {
+    el.style.left = (nx*100).toFixed(2) + '%';
+    el.style.top = (ny*100).toFixed(2) + '%';
+  }
+  document.getElementById('layCoords').textContent = `X: ${Math.round(nx*100)}% · Y: ${Math.round(ny*100)}%`;
+  const now = Date.now();
+  if (now - lastDragSend > 120) {
+    lastDragSend = now;
+    sendAction('layout_update', { box: draggingBox, xFrac: nx, yFrac: ny });
+  }
+});
+window.addEventListener('pointerup', () => {
+  if (!draggingBox) return;
+  const b = getBoxData(draggingBox);
+  sendAction('layout_update', { box: draggingBox, xFrac: b.xFrac, yFrac: b.yFrac });
+  draggingBox = null;
+  dragStart = null;
+});
 </script>
 </body>
 </html>
