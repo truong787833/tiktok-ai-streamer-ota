@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.20</title>
+<title>Live 3D từ xa · v1.0.21</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -140,7 +140,7 @@
     <div class="brand-ic">🎛️</div>
     <div>
       <div class="title">Live 3D từ xa</div>
-      <span class="ver">Cloud Studio · v1.0.20</span>
+      <span class="ver">Cloud Studio · v1.0.21</span>
     </div>
   </div>
   <div class="row">
@@ -275,6 +275,18 @@
     <input id="sDuck" type="range" min="0" max="70" value="15" oninput="document.getElementById('vDuck').textContent=this.value+'%'" onchange="sendSetting('duckRatio',this.value/100)" />
     <label class="lbl"><span>Giãn cách AI trả lời bình luận</span><b id="vCooldown">6s</b></label>
     <input id="sCooldown" type="range" min="2" max="30" value="6" oninput="document.getElementById('vCooldown').textContent=this.value+'s'" onchange="sendSetting('aiReplyCooldownSec',Number(this.value))" />
+  </div>
+
+  <div class="card col">
+    <h3><span>🎵 Nhạc nền máy LIVE (đổi bài từ xa)</span></h3>
+    <div id="bgmCurName" class="note" style="color:#bae6fd;font-weight:700">Chưa chọn bài nhạc</div>
+    <div class="row">
+      <button class="dark" style="flex:1" onclick="sendAction('bgm_prev')">⏮️ Bài trước</button>
+      <button id="bgmPlayBtn" class="teal" style="flex:1" onclick="sendSetting('bgmEnabled', !(lastSettings.bgmEnabled))">⏯️ Phát / Dừng</button>
+      <button class="dark" style="flex:1" onclick="sendAction('bgm_next')">⏭️ Bài tiếp</button>
+    </div>
+    <div id="bgmList" class="col" style="max-height:150px;overflow-y:auto;gap:5px"></div>
+    <div class="note">Mỗi bài anh chọn trong tab <b>Nhạc</b> trên máy chính sẽ tự thêm vào danh sách này để đổi bài trực tiếp từ xa.</div>
   </div>
 
   <div class="card">
@@ -553,6 +565,22 @@ function renderState(d){
     const c = Math.max(2, Math.min(30, Math.round(s.aiReplyCooldownSec)));
     document.getElementById('sCooldown').value = c;
     document.getElementById('vCooldown').textContent = c+'s';
+  }
+  const bgmNameEl = document.getElementById('bgmCurName');
+  const bgmListEl = document.getElementById('bgmList');
+  const bgmPlayBtn = document.getElementById('bgmPlayBtn');
+  if (bgmNameEl && bgmListEl && bgmPlayBtn) {
+    bgmNameEl.textContent = s.bgmName ? ((s.bgmEnabled?'▶️ Đang phát: ':'⏸️ Tạm dừng: ') + s.bgmName) : 'Chưa chọn bài nhạc trên máy chính';
+    bgmPlayBtn.textContent = s.bgmEnabled ? '⏸️ Tạm dừng' : '▶️ Phát nhạc';
+    const pl = Array.isArray(s.bgmPlaylist) ? s.bgmPlaylist : [];
+    if (!pl.length) {
+      bgmListEl.innerHTML = '';
+    } else {
+      bgmListEl.innerHTML = pl.map(it => {
+        const active = it.uri === s.bgmUri;
+        return `<button class="${active?'chip on':'chip'}" style="width:100%;text-align:left;border-radius:10px;padding:7px 10px" onclick='sendAction("bgm_select",{uri:${JSON.stringify(it.uri||"")}})'>${active?'🔊 ':'♪ '}${esc(it.name||'Nhạc nền')}</button>`;
+      }).join('');
+    }
   }
   const isQuiz = s.gameMode === 'quiz_abcd';
   document.getElementById('gmPainter').className = 'chip' + (!isQuiz ? ' on' : '');
