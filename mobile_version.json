@@ -1,7 +1,7 @@
 {
     "app_name":  "Vẽ Tranh 3D Live AI (Android)",
-    "version":  "1.0.14",
-    "build":  14,
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.14/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "Thêm nút Ẩn / Hiện từng khung trong trình chỉnh sửa bố cục (📐) và tích hợp game Hỏi ABCD (1.360 câu hỏi thật từ PC, trộn không lặp cả phiên live, gợi ý 15s cuối, BXH Top 10 có thời gian chuẩn, nút chuyển chế độ trong tab LIVE \u0026 điều khiển từ xa)."
+    "version":  "1.0.15",
+    "build":  15,
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.15/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Nâng cấp mô hình Chú Bộ Đội Họa Sĩ 3D mặc đúng quân phục rằn ri xanh + mũ cối + giày bộ đội + cầm cọ vẽ theo 4 ảnh mẫu của anh (PNG trong suốt sắc nét), kèm chuyển động đứng chờ, vẽ tranh và ăn mừng mượt mà."
 }
