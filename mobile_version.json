@@ -1,7 +1,7 @@
 {
     "app_name":  "Vẽ Tranh 3D Live AI (Android)",
-    "version":  "1.0.7",
-    "build":  7,
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.7/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "Sửa lỗi đọc JSON REST Gemini TTS (giọng thật Aoede/Kore/Leda/Puck/Charon giống hệt PC) và sửa Camera PiP phủ kín 100% khung tròn bằng cắt viền phần cứng Android (hết ô vuông \u0026 viền đen)."
+    "version":  "1.0.8",
+    "build":  8,
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.8/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Thêm nút nhỏ trong suốt mở nhanh bảng Luồng sự kiện TikTok Live ngay ngoài màn hình full 9:16 (kéo trượt dọc được, có công tắc bật/tắt cả trong bảng lẫn Cài đặt), thống kê Đang xem/Khách vào/Bình luận/Quà tặng + Top Fan và gửi Cmt giả lập."
 }
