@@ -1,0 +1,7 @@
+{
+    "app_name":  "Vẽ Tranh 3D Live AI (Android)",
+    "version":  "1.0.4",
+    "build":  4,
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.4/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Sửa lỗi chồng chữ ký bản quyền, tách cả 7 khung HUD kéo thả \u0026 phóng thu độc lập (gồm Xưởng Vẽ 3D), xử lý giới hạn 429 EulerStream + hỗ trợ API Key miễn phí, và tích hợp cập nhật OTA nhanh trong app."
+}
