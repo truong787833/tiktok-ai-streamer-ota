@@ -99,18 +99,29 @@
   </div>
 
   <div class="card">
-    <h3><span>🎙️ Nói trực tiếp phát sang máy đang LIVE</span><span id="recDur" style="color:#f87171"></span></h3>
+    <h3><span>🎙️ Micro trực tiếp sang máy LIVE</span><span id="recDur" style="color:#f87171"></span></h3>
     <div class="row">
       <button id="pttBtn" class="ptt" style="flex:1" onclick="togglePtt()">
-        🎙️ BẤM ĐỂ NÓI (phát giọng thật ngay)
+        🎙️ BẬT MICRO NÓI TRỰC TIẾP
       </button>
-      <button id="pttCancelBtn" class="dark hide" style="padding:15px 12px" onclick="cancelPtt()">✖ Hủy</button>
     </div>
     <div class="row" style="margin-top:8px">
       <button class="dark" style="flex:1" onclick="dictateToAi()">🗣️ Nói → AI đọc lại bằng giọng Gemini</button>
     </div>
     <div id="pttStatus" class="ok"></div>
-    <p class="note">Bấm 1 lần để bắt đầu nói, bấm lại 1 lần để gửi sang máy LIVE (không cần giữ tay). Không chiếm Micro TikTok bên máy LIVE.</p>
+    <p class="note">Khi BẬT, giọng nói tự truyền thẳng sang máy LIVE từng đoạn ngắn ~1.6s (không cần chờ tắt mới gửi). Bấm lại để TẮT micro. Không chiếm Mic TikTok bên máy LIVE.</p>
+  </div>
+
+  <div class="card">
+    <h3><span>🎮 Chế độ chơi trên LIVE</span></h3>
+    <div class="chips">
+      <button id="gmPainter" class="chip on" onclick="sendSetting('gameMode','painter')">🎨 Vẽ Tranh 3D</button>
+      <button id="gmQuiz" class="chip" onclick="sendSetting('gameMode','quiz_abcd')">❓ Hỏi ABCD (Bộ 20 · 15s)</button>
+    </div>
+    <div id="quizActions" class="row hide">
+      <button class="dark" style="flex:1" onclick="sendAction('quiz_reveal')">👁️ Mở đáp án ngay</button>
+      <button class="green" style="flex:1" onclick="sendAction('quiz_next')">⏭️ Câu tiếp theo</button>
+    </div>
   </div>
 
   <div class="card">
@@ -185,6 +196,8 @@
     <input id="sBgmVol" type="range" min="0" max="100" value="35" oninput="document.getElementById('vBgmVol').textContent=this.value+'%'" onchange="sendSetting('bgmVolume',this.value/100)" />
     <label class="lbl"><span>Hạ nhạc còn khi nói</span><b id="vDuck">15%</b></label>
     <input id="sDuck" type="range" min="0" max="70" value="15" oninput="document.getElementById('vDuck').textContent=this.value+'%'" onchange="sendSetting('duckRatio',this.value/100)" />
+    <label class="lbl"><span>Giãn cách AI trả lời bình luận</span><b id="vCooldown">6s</b></label>
+    <input id="sCooldown" type="range" min="2" max="30" value="6" oninput="document.getElementById('vCooldown').textContent=this.value+'s'" onchange="sendSetting('aiReplyCooldownSec',Number(this.value))" />
   </div>
 
   <div class="card">
@@ -210,7 +223,7 @@ let cfg = JSON.parse(localStorage.getItem(LS) || '{}');
 if (QP.get('room')) cfg.room = QP.get('room');
 
 let ws = null, ref = 1, hbTimer = null, speakMode = true, lastSettings = {};
-let mediaRec = null, recChunks = [], recTimer = null, recStart = 0, pttStream = null, pttCancelled = false;
+let mediaRec = null, recTimer = null, recStart = 0, pttStream = null, liveMicOn = false, segTimer = null;
 let connectedToPhone = false;
 
 const TGL_DEFS = [
@@ -403,6 +416,15 @@ function renderState(d){
     document.getElementById('sDuck').value = v;
     document.getElementById('vDuck').textContent = v+'%';
   }
+  if (typeof s.aiReplyCooldownSec === 'number') {
+    const c = Math.max(2, Math.min(30, Math.round(s.aiReplyCooldownSec)));
+    document.getElementById('sCooldown').value = c;
+    document.getElementById('vCooldown').textContent = c+'s';
+  }
+  const isQuiz = s.gameMode === 'quiz_abcd';
+  document.getElementById('gmPainter').className = 'chip' + (!isQuiz ? ' on' : '');
+  document.getElementById('gmQuiz').className = 'chip' + (isQuiz ? ' on' : '');
+  document.getElementById('quizActions').className = isQuiz ? 'row' : 'row hide';
   if (typeof s.cameraBeauty === 'number') {
     const v = Math.round(s.cameraBeauty*100);
     document.getElementById('sBeauty').value = v;
@@ -431,80 +453,87 @@ function renderState(d){
   }
 }
 
+function _sendAudioBlob(blob) {
+  if (!blob || blob.size < 450) return;
+  const ext = (blob.type.includes('mp4') || blob.type.includes('m4a')) ? 'm4a' : (blob.type.includes('ogg') ? 'ogg' : 'webm');
+  const reader = new FileReader();
+  reader.onloadend = () => {
+    const res = String(reader.result || '');
+    const b64 = res.includes(',') ? res.split(',')[1] : res;
+    if (b64.length <= 160000) {
+      sendCmd({ kind:'voice_clip', ext, audio: b64 });
+    } else {
+      const id = 'v' + Date.now();
+      const size = 140000;
+      const total = Math.ceil(b64.length / size);
+      for (let i = 0; i < total; i++) {
+        sendCmd({ kind:'voice_chunk', id, idx:i, total, ext, data: b64.slice(i*size, (i+1)*size) });
+      }
+    }
+  };
+  reader.readAsDataURL(blob);
+}
+
+function _recordOneLiveSegment() {
+  if (!liveMicOn || !pttStream) return;
+  const mime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
+    ? 'audio/webm;codecs=opus'
+    : (MediaRecorder.isTypeSupported('audio/mp4') ? 'audio/mp4' : '');
+  const opts = mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : { audioBitsPerSecond: 24000 };
+  const chunks = [];
+  const rec = new MediaRecorder(pttStream, opts);
+  mediaRec = rec;
+  rec.ondataavailable = (e) => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+  rec.onstop = () => {
+    const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
+    _sendAudioBlob(blob);
+    if (liveMicOn) {
+      _recordOneLiveSegment();
+    }
+  };
+  rec.start();
+  clearTimeout(segTimer);
+  segTimer = setTimeout(() => {
+    if (rec.state === 'recording') {
+      try { rec.stop(); } catch(_){}
+    }
+  }, 1600);
+}
+
 async function togglePtt(){
-  if (mediaRec && mediaRec.state === 'recording') {
-    stopPtt();
+  const statusEl = document.getElementById('pttStatus');
+  if (liveMicOn) {
+    liveMicOn = false;
+    clearTimeout(segTimer);
+    clearInterval(recTimer);
+    if (mediaRec && mediaRec.state === 'recording') {
+      try { mediaRec.stop(); } catch(_){}
+    }
+    document.getElementById('recDur').textContent = '';
+    document.getElementById('pttBtn').className = 'ptt';
+    document.getElementById('pttBtn').textContent = '🎙️ BẬT MICRO NÓI TRỰC TIẾP';
+    statusEl.textContent = 'Đã tắt Micro trực tiếp.';
+    setTimeout(() => { if (!liveMicOn) statusEl.textContent = ''; }, 1800);
     return;
   }
-  const statusEl = document.getElementById('pttStatus');
-  pttCancelled = false;
   try {
     if (!pttStream) {
       pttStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation:true, noiseSuppression:true, autoGainControl:true } });
     }
-    const mime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
-      ? 'audio/webm;codecs=opus'
-      : (MediaRecorder.isTypeSupported('audio/mp4') ? 'audio/mp4' : '');
-    const opts = mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : { audioBitsPerSecond: 24000 };
-    recChunks = [];
-    mediaRec = new MediaRecorder(pttStream, opts);
-    mediaRec.ondataavailable = (e) => { if (e.data && e.data.size > 0) recChunks.push(e.data); };
-    mediaRec.onstop = async () => {
-      clearInterval(recTimer);
-      document.getElementById('recDur').textContent = '';
-      document.getElementById('pttBtn').className = 'ptt';
-      document.getElementById('pttBtn').textContent = '🎙️ BẤM ĐỂ NÓI (phát giọng thật ngay)';
-      document.getElementById('pttCancelBtn').classList.add('hide');
-      if (pttCancelled) {
-        pttCancelled = false;
-        statusEl.textContent = 'Đã hủy ghi âm.';
-        setTimeout(()=>{ statusEl.textContent=''; }, 1800);
-        return;
-      }
-      const blob = new Blob(recChunks, { type: mediaRec.mimeType || 'audio/webm' });
-      if (blob.size < 400) { statusEl.textContent = 'Nói hơi ngắn, thử nói dài hơn chút nhé!'; return; }
-      const ext = (blob.type.includes('mp4') || blob.type.includes('m4a')) ? 'm4a' : (blob.type.includes('ogg') ? 'ogg' : 'webm');
-      statusEl.textContent = '⏳ Đang gửi giọng nói sang máy LIVE...';
-      const reader = new FileReader();
-      reader.onloadend = () => {
-        const res = String(reader.result || '');
-        const b64 = res.includes(',') ? res.split(',')[1] : res;
-        if (b64.length <= 160000) {
-          sendCmd({ kind:'voice_clip', ext, audio: b64 });
-        } else {
-          const id = 'v' + Date.now();
-          const size = 140000;
-          const total = Math.ceil(b64.length / size);
-          for (let i = 0; i < total; i++) {
-            sendCmd({ kind:'voice_chunk', id, idx:i, total, ext, data: b64.slice(i*size, (i+1)*size) });
-          }
-        }
-      };
-      reader.readAsDataURL(blob);
-    };
-    mediaRec.start();
+    liveMicOn = true;
     recStart = Date.now();
     document.getElementById('pttBtn').className = 'ptt rec';
-    document.getElementById('pttBtn').textContent = '🔴 ĐANG THU... BẤM LẠI ĐỂ GỬI!';
-    document.getElementById('pttCancelBtn').classList.remove('hide');
-    statusEl.textContent = 'Đang thu giọng nói (tối đa 45s)...';
-    recTimer = setInterval(()=>{
-      const s = Math.floor((Date.now()-recStart)/1000);
+    document.getElementById('pttBtn').textContent = '🔴 ĐANG PHÁT TRỰC TIẾP — BẤM ĐỂ TẮT';
+    statusEl.textContent = '🎙️ Đang truyền thẳng giọng nói sang máy LIVE (~1.6s/đoạn)...';
+    recTimer = setInterval(() => {
+      const s = Math.floor((Date.now() - recStart) / 1000);
       document.getElementById('recDur').textContent = '● ' + s + 's';
-      if (s >= 45) stopPtt();
-    }, 250);
+    }, 500);
+    _recordOneLiveSegment();
   } catch (e) {
+    liveMicOn = false;
     statusEl.textContent = '❌ Chưa cấp quyền Micro trên trình duyệt!';
   }
-}
-function stopPtt(){
-  if (mediaRec && mediaRec.state === 'recording') {
-    try { mediaRec.stop(); } catch(_){}
-  }
-}
-function cancelPtt(){
-  pttCancelled = true;
-  stopPtt();
 }
 function dictateToAi(){
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
