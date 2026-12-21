@@ -1,8 +1,8 @@
 {
-    "build":  21,
-    "version":  "1.0.21",
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.21/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.21: Sửa chọn/đổi ảnh nền riêng trong Camera PiP (hiện nút ngay, tự bật AI, reload ngay bằng timestamp); thêm playlist nhạc nền \u0026 đổi bài trực tiếp từ xa (Bài trước/Phát-Dừng/Bài tiếp + chọn bài).",
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.21/TikTok-AI-Streamer-Standalone.apk",
-    "updated_at":  "2026-12-21T14:55:08Z"
+    "build":  22,
+    "version":  "1.0.22",
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.22/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.22: Hỏi ABCD xếp lưới 2x2 gọn đẹp (đáp án dài tự xếp dọc); khi công bố chỉ hiện ô đáp án đúng + Top 1–10 trả lời đúng nhanh nhất; đồng bộ remote.html v1.0.22.",
+    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.22/TikTok-AI-Streamer-Standalone.apk",
+    "updated_at":  "2026-12-21T15:15:36Z"
 }
