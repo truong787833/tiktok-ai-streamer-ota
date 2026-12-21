@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.21</title>
+<title>Live 3D từ xa · v1.0.22</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -140,7 +140,7 @@
     <div class="brand-ic">🎛️</div>
     <div>
       <div class="title">Live 3D từ xa</div>
-      <span class="ver">Cloud Studio · v1.0.21</span>
+      <span class="ver">Cloud Studio · v1.0.22</span>
     </div>
   </div>
   <div class="row">
@@ -803,8 +803,16 @@ function renderStageMirror(){
         const qTxt = esc((q.question || '').slice(0, 88)) + ((q.question||'').length>88?'...':'');
         const opts = Array.isArray(q.options) ? q.options : [];
         const lets = ['A','B','C','D'];
-        const optsHtml = opts.slice(0,4).map((t,i)=>`<div class="q-opt ${(q.revealed && i===q.correctIndex)?'ok':''}"><b>${lets[i]}.</b> ${esc(t)}</div>`).join('');
-        inner = `<div class="sbox-board quiz"><div style="font-size:7.8px;color:#38bdf8;text-align:center;font-weight:800">BỘ #${q.setNumber||1} · CÂU ${q.questionInSet||1}/${q.setSize||20} · ${q.revealed?'✅':(q.timeLeft??15)+'s'}</div><div style="font-size:8.6px;font-weight:800;text-align:center;line-height:1.25;margin-bottom:2px">${qTxt}</div>${optsHtml}</div>`;
+        let bodyHtml = '';
+        if (q.revealed) {
+          const ci = Math.max(0, Math.min(3, q.correctIndex||0));
+          bodyHtml = `<div class="q-opt ok"><b>✅ ${lets[ci]}.</b> ${esc(opts[ci]||'')}</div><div style="font-size:7.2px;color:#fde047;text-align:center;margin-top:2px">🏆 Top 1–10 trả lời đúng nhanh nhất</div>`;
+        } else if (opts.length >= 4 && opts.slice(0,4).every(t => String(t||'').trim().length <= 22)) {
+          bodyHtml = `<div style="display:grid;grid-template-columns:1fr 1fr;gap:3px">${opts.slice(0,4).map((t,i)=>`<div class="q-opt"><b>${lets[i]}.</b> ${esc(t)}</div>`).join('')}</div>`;
+        } else {
+          bodyHtml = opts.slice(0,4).map((t,i)=>`<div class="q-opt"><b>${lets[i]}.</b> ${esc(t)}</div>`).join('');
+        }
+        inner = `<div class="sbox-board quiz"><div style="font-size:7.8px;color:#38bdf8;text-align:center;font-weight:800">BỘ #${q.setNumber||1} · CÂU ${q.questionInSet||1}/${q.setSize||20} · ${q.revealed?'✅':(q.timeLeft??15)+'s'}</div><div style="font-size:8.6px;font-weight:800;text-align:center;line-height:1.25;margin-bottom:2px">${qTxt}</div>${bodyHtml}</div>`;
       } else if (isQuiz) {
         inner = `<div class="sbox-board quiz" style="text-align:center"><div>❓ HỎI ABCD</div><div style="font-size:8px;color:#94a3b8">12 bộ đề · 600 câu</div></div>`;
       } else {
