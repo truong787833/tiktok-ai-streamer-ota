@@ -1,7 +1,7 @@
 {
     "app_name":  "Vẽ Tranh 3D Live AI (Android)",
-    "version":  "1.0.9",
-    "build":  9,
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.9/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "Thiết kế lại toàn bộ giao diện Cài đặt thành 5 tab gọn gàng (LIVE, Giọng AI, Camera, Nhạc, Hệ thống) theo từng thẻ rõ ràng, sắp xếp lại đúng vị trí từng mục và giữ nguyên 100% tính năng."
+    "version":  "1.0.10",
+    "build":  10,
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.10/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Sửa lỗi AI trả lời lặp câu mẫu (chuyển sang gemini-3.5-flash-lite Interactions API + giải mã UTF-8 chuẩn) và thêm chế độ \u0027🎙️ AI đọc nguyên văn\u0027 ngay trong bảng Luồng Live để gõ câu nào AI đọc đúng câu đó thay cho Micro."
 }
