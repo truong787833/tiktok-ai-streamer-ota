@@ -1,7 +1,7 @@
 {
     "app_name":  "Vẽ Tranh 3D Live AI (Android)",
-    "version":  "1.0.16",
-    "build":  16,
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.16/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "Xóa sạch viền trắng \u0026 khe hở trên sprite 3D, thêm tư thế quay mặt chính diện khi chờ (quay lưng chạy vẽ khi có quà/tim), bỏ cọ xanh to \u0026 căn chuẩn đầu cọ nhỏ của chú bộ đội vẽ đúng nét Avatar, tự ẩn khung vẽ khi qua Hỏi ABCD (giữ Camera \u0026 Giờ), thêm BXH Điểm Tích Lũy và đúng vai MC AI theo từng game."
+    "version":  "1.0.17",
+    "build":  17,
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.17/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Nạp đúng 12 bộ đề ABCD thật của anh từ PC (600 câu có sẵn 4 đáp án A/B/C/D chuẩn), chạy đúng luật bộ đề 20 câu / 15s không gợi ý + BXH Tổng kết Top 10 cuối bộ đề, thêm thanh chỉnh giây giãn cách AI trả lời (2–30s) và nâng cấp trí nhớ ngữ cảnh 6 lượt cho AI trả lời như người thật."
 }
