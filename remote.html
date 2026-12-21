@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<title>Điều khiển Live 3D từ xa (HTTPS + Bộ đàm)</title>
+<style>
+  :root { --bg:#0b1220; --card:#141e30; --line:#24324a; --txt:#e2e8f0; --muted:#94a3b8; --blue:#38bdf8; --green:#4ade80; --amber:#fbbf24; --pink:#f472b6; --purple:#7c3aed; --red:#ef4444; }
+  * { box-sizing:border-box; margin:0; padding:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; -webkit-tap-highlight-color:transparent; }
+  body { background:var(--bg); color:var(--txt); padding:12px 12px 36px; max-width:680px; margin:0 auto; }
+  .top { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; }
+  .title { font-size:16px; font-weight:800; }
+  .pill { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:999px; background:#1e293b; border:1px solid var(--line); font-size:11.5px; font-weight:700; }
+  .dot { width:8px; height:8px; border-radius:50%; background:#64748b; }
+  .dot.on { background:var(--green); box-shadow:0 0 8px var(--green); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; margin-bottom:10px; }
+  .card h3 { font-size:12.5px; font-weight:800; color:var(--blue); margin-bottom:8px; display:flex; align-items:center; justify-content:space-between; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+  .stat { background:#0f172a; border:1px solid var(--line); border-radius:10px; padding:8px 4px; text-align:center; }
+  .stat b { display:block; font-size:18px; line-height:1.1; }
+  .stat span { font-size:10px; color:var(--muted); }
+  .topfan { margin-top:8px; background:#0f172a; border:1px solid var(--line); border-radius:8px; padding:6px 10px; font-size:12px; color:#fde047; font-weight:700; }
+  .row { display:flex; gap:6px; align-items:center; }
+  .col { display:flex; flex-direction:column; gap:7px; }
+  input, select { width:100%; background:#0f172a; color:#fff; border:1px solid var(--line); border-radius:10px; padding:9px 10px; font-size:13px; outline:none; }
+  input:focus { border-color:var(--blue); }
+  label.lbl { font-size:11px; color:var(--muted); font-weight:700; display:flex; justify-content:space-between; margin-top:4px; }
+  input[type=range] { padding:0; accent-color:var(--blue); height:22px; background:transparent; border:none; }
+  button { border:none; border-radius:10px; padding:9px 12px; font-size:12.5px; font-weight:800; color:#fff; cursor:pointer; background:#0284c7; white-space:nowrap; }
+  button.purple { background:var(--purple); }
+  button.teal { background:#0d9488; }
+  button.green { background:#16a34a; }
+  button.red { background:#dc2626; }
+  button.dark { background:#1e293b; border:1px solid var(--line); color:var(--txt); }
+  .ptt { width:100%; padding:15px; border-radius:14px; font-size:14.5px; background:linear-gradient(135deg,#0284c7,#7c3aed); box-shadow:0 6px 18px #7c3aed55; user-select:none; touch-action:none; }
+  .ptt.rec { background:linear-gradient(135deg,#dc2626,#ea580c); box-shadow:0 0 22px #ef4444aa; transform:scale(0.985); }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { padding:5px 10px; border-radius:999px; font-size:11.2px; font-weight:700; background:#1e293b; border:1px solid var(--line); color:var(--muted); cursor:pointer; }
+  .chip.on { background:#0284c7; border-color:#38bdf8; color:#fff; }
+  .tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:4px; background:#141e30; border:1px solid var(--line); border-radius:12px; padding:3px; margin-bottom:10px; position:sticky; top:6px; z-index:10; }
+  .tab { background:transparent; color:var(--muted); padding:8px 4px; border-radius:9px; font-size:11.5px; font-weight:800; text-align:center; }
+  .tab.on { background:#0284c7; color:#fff; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .tgl { display:flex; align-items:center; justify-content:space-between; background:#0f172a; border:1px solid var(--line); border-radius:10px; padding:8px 10px; font-size:11.8px; gap:6px; cursor:pointer; }
+  .tgl.on { border-color:#22c55e88; background:#14532d33; }
+  .feed { max-height:300px; overflow-y:auto; display:flex; flex-direction:column; gap:6px; }
+  .ev { background:#0f172a; border:1px solid var(--line); border-radius:10px; padding:7px 10px; font-size:12px; }
+  .ev.gift { border-color:#fbbf2466; }
+  .ev-h { display:flex; justify-content:space-between; font-weight:800; margin-bottom:2px; font-size:11.5px; }
+  .t-join { color:var(--green); } .t-comment { color:#60a5fa; } .t-gift { color:var(--amber); } .t-follow { color:var(--pink); } .t-mc { color:#a78bfa; } .t-system { color:var(--muted); }
+  .gate { position:fixed; inset:0; background:#0b1220f5; display:flex; align-items:center; justify-content:center; padding:16px; z-index:50; overflow-y:auto; }
+  .gate .inner { width:100%; max-width:360px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; }
+  .hide { display:none !important; }
+  .note { font-size:11px; color:var(--muted); line-height:1.4; }
+  .ok { color:var(--green); font-size:11.5px; min-height:16px; margin-top:4px; }
+  .err { color:#f87171; font-size:11.5px; min-height:16px; margin-top:4px; }
+</style>
+</head>
+<body>
+
+<div id="gate" class="gate">
+  <div class="inner col">
+    <h2 style="font-size:17px">☁️ Kết nối Điều khiển từ xa</h2>
+    <p class="note">Nhập thông tin Supabase Cloud <b>1 lần duy nhất</b> (trùng với tab <b>LIVE</b> trên máy đang phát). Trình duyệt sẽ tự nhớ.</p>
+    <input id="gUrl" placeholder="Supabase URL (https://xxx.supabase.co)" />
+    <input id="gKey" type="password" placeholder="Supabase Anon Key" />
+    <input id="gRoom" placeholder="Tên phòng (vd: chubodoi)" value="chubodoi" />
+    <input id="gPin" type="password" inputmode="numeric" placeholder="Mã PIN (mặc định: 1994)" value="1994" />
+    <button class="green" onclick="connectCloud()">🚀 Kết nối ngay</button>
+    <div id="gErr" class="err"></div>
+  </div>
+</div>
+
+<div class="top">
+  <div class="title">🎛️ Live 3D từ xa</div>
+  <div class="row">
+    <div class="pill"><span id="connDot" class="dot"></span><span id="connText">Đang nối...</span></div>
+    <button class="dark" style="padding:5px 8px;font-size:11px" onclick="openGate()">🔑</button>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="tab on" onclick="setTab(0)">🎙️ Bộ đàm</button>
+  <button class="tab" onclick="setTab(1)">💬 Live</button>
+  <button class="tab" onclick="setTab(2)">📷 Camera</button>
+  <button class="tab" onclick="setTab(3)">⚙️ Cài đặt</button>
+</div>
+
+<!-- TAB 0: PUSH TO TALK + AI VERBATIM -->
+<div id="tab0">
+  <div class="card">
+    <div class="stats">
+      <div class="stat"><b id="sView" style="color:#22d3ee">0</b><span>Đang xem</span></div>
+      <div class="stat"><b id="sJoin" style="color:#4ade80">0</b><span>Khách vào</span></div>
+      <div class="stat"><b id="sCmt" style="color:#60a5fa">0</b><span>Bình luận</span></div>
+      <div class="stat"><b id="sGift" style="color:#fbbf24">0</b><span>Quà tặng</span></div>
+    </div>
+    <div class="topfan">🏆 Top Fan: <span id="sTop">Chưa có dữ liệu</span> · Đã vẽ: <span id="sDrawn">0</span> · Hàng đợi: <span id="sQ">0</span></div>
+  </div>
+
+  <div class="card">
+    <h3><span>🎙️ Nói trực tiếp phát sang máy đang LIVE</span><span id="recDur" style="color:#f87171"></span></h3>
+    <button id="pttBtn" class="ptt"
+      onpointerdown="startPtt(event)"
+      onpointerup="stopPtt(event)"
+      onpointercancel="stopPtt(event)"
+      onpointerleave="stopPtt(event)">
+      🎙️ NHẤN GIỮ ĐỂ NÓI (phát giọng thật ngay)
+    </button>
+    <div class="row" style="margin-top:8px">
+      <button class="dark" style="flex:1" onclick="dictateToAi()">🗣️ Nói → AI đọc lại bằng giọng Gemini</button>
+    </div>
+    <div id="pttStatus" class="ok"></div>
+    <p class="note">Không chiếm Micro TikTok bên máy LIVE — âm thanh đi qua đường phát đa phương tiện nên sạch tiếng, không bị báo lỗi mất mic.</p>
+  </div>
+
+  <div class="card">
+    <h3><span>⌨️ Gõ cho AI đọc nguyên văn / Giả lập Cmt</span></h3>
+    <div class="chips" style="margin-bottom:8px">
+      <button id="mSpeak" class="chip on" onclick="setMode(true)">🎙️ AI đọc nguyên văn</button>
+      <button id="mCmt" class="chip" onclick="setMode(false)">🧪 Giả lập Cmt</button>
+    </div>
+    <div class="row">
+      <input id="simName" class="hide" value="Minh Anh" placeholder="Tên" style="max-width:110px" />
+      <input id="msgInput" placeholder="Gõ câu cần AI đọc ngay..." onkeydown="if(event.key==='Enter')sendMsg()" />
+      <button id="sendBtn" class="purple" onclick="sendMsg()">Đọc ngay</button>
+    </div>
+    <div id="sendOk" class="ok"></div>
+  </div>
+</div>
+
+<!-- TAB 1: LIVE FEED & TIKTOK CONNECT -->
+<div id="tab1" class="hide">
+  <div class="card">
+    <h3><span>🔗 Kết nối kênh TikTok trên máy LIVE</span></h3>
+    <div class="row" style="margin-bottom:6px">
+      <input id="ttUser" placeholder="@username kênh TikTok đang LIVE" />
+      <button class="green" onclick="sendAction('connect_live',{username:document.getElementById('ttUser').value.trim()})">Kết nối</button>
+      <button class="red" onclick="sendAction('disconnect_live')">Ngắt</button>
+    </div>
+    <div id="ttStatus" class="note">Trạng thái: chưa rõ</div>
+  </div>
+
+  <div class="card">
+    <h3><span>💬 Luồng sự kiện TikTok Live</span><span class="note">Thời gian thực</span></h3>
+    <div id="feed" class="feed"><div class="ev note">Chưa có sự kiện nào...</div></div>
+  </div>
+</div>
+
+<!-- TAB 2: CAMERA PIP -->
+<div id="tab2" class="hide">
+  <div class="card col">
+    <h3><span>📷 Camera PiP (chỉnh từ xa)</span></h3>
+    <div class="grid2" id="camToggles"></div>
+    <label class="lbl"><span>Làm đẹp sáng mịn</span><b id="vBeauty">35%</b></label>
+    <input id="sBeauty" type="range" min="0" max="100" value="35" oninput="document.getElementById('vBeauty').textContent=this.value+'%'" onchange="sendSetting('cameraBeauty',this.value/100)" />
+    <label class="lbl"><span>Bộ lọc màu</span></label>
+    <div class="chips" id="cFilter"></div>
+    <label class="lbl"><span>Hình dáng</span></label>
+    <div class="chips" id="cShape"></div>
+    <label class="lbl"><span>Khung viền</span></label>
+    <div class="chips" id="cFrame"></div>
+    <label class="lbl"><span>Nền sau Camera</span></label>
+    <div class="chips" id="cBackdrop"></div>
+  </div>
+</div>
+
+<!-- TAB 3: VOICE, MUSIC, SWITCHES -->
+<div id="tab3" class="hide">
+  <div class="card col">
+    <h3><span>🔊 Giọng AI & Âm lượng</span></h3>
+    <div class="row">
+      <select id="voiceSel" onchange="sendSetting('ttsVoice',this.value)">
+        <option value="gemini-tts-Aoede">★ Gemini Aoede (Nữ trẻ)</option>
+        <option value="gemini-tts-Kore">★ Gemini Kore (Nữ trong)</option>
+        <option value="gemini-tts-Leda">★ Gemini Leda (Nữ dịu)</option>
+        <option value="gemini-tts-Puck">★ Gemini Puck (Nam vui)</option>
+        <option value="gemini-tts-Charon">★ Gemini Charon (Nam trầm)</option>
+        <option value="android-tts">Android TTS (Offline nhanh)</option>
+      </select>
+      <button class="dark" onclick="sendAction('test_voice')">🔊 Thử</button>
+    </div>
+    <label class="lbl"><span>Âm lượng giọng AI</span><b id="vAiVol">80%</b></label>
+    <input id="sAiVol" type="range" min="10" max="100" value="80" oninput="document.getElementById('vAiVol').textContent=this.value+'%'" onchange="sendSetting('aiVolume',this.value/100)" />
+    <label class="lbl"><span>Âm lượng nhạc nền</span><b id="vBgmVol">35%</b></label>
+    <input id="sBgmVol" type="range" min="0" max="100" value="35" oninput="document.getElementById('vBgmVol').textContent=this.value+'%'" onchange="sendSetting('bgmVolume',this.value/100)" />
+    <label class="lbl"><span>Hạ nhạc còn khi nói</span><b id="vDuck">15%</b></label>
+    <input id="sDuck" type="range" min="0" max="70" value="15" oninput="document.getElementById('vDuck').textContent=this.value+'%'" onchange="sendSetting('duckRatio',this.value/100)" />
+  </div>
+
+  <div class="card">
+    <h3><span>⚙️ Công tắc tự động</span></h3>
+    <div id="tglGrid" class="grid2"></div>
+  </div>
+
+  <div class="card">
+    <h3><span>🧪 Thử nhanh & Quản lý</span></h3>
+    <div class="row" style="flex-wrap:wrap">
+      <button class="dark" onclick="sendAction('test_gift1')">🎁 Quà 1 xu</button>
+      <button class="dark" onclick="sendAction('test_gift299')">👑 Quà 299</button>
+      <button class="dark" onclick="sendAction('test_follow')">⭐ Follow</button>
+      <button class="red" onclick="if(confirm('Xóa mới phiên Live về 0?'))sendAction('reset')">🧹 Reset 0</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const LS = 'cloud_live_remote_v1';
+const QP = new URLSearchParams(location.search);
+let cfg = JSON.parse(localStorage.getItem(LS) || '{}');
+if (QP.get('room')) cfg.room = QP.get('room');
+
+let ws = null, ref = 1, hbTimer = null, speakMode = true, lastSettings = {};
+let mediaRec = null, recChunks = [], recTimer = null, recStart = 0, pttStream = null;
+let connectedToPhone = false;
+
+const TGL_DEFS = [
+  ['welcomeJoinEnabled','👋 Chào khách'],
+  ['giftThankEnabled','🎁 Cảm ơn quà'],
+  ['drawFinishSpeakEnabled','🎨 Đọc vẽ xong'],
+  ['commentReplyEnabled','💬 AI trả lời cmt'],
+  ['silent100LikeEnabled','❤️ 100 tim (ầm)'],
+  ['followAutoDrawEnabled','⭐ Follow tự vẽ'],
+  ['bgmEnabled','🎵 Nhạc nền'],
+  ['aiDuckEnabled','🔉 Hạ nhạc khi nói'],
+  ['showFeedButton','👁️ Nút trên máy'],
+];
+const CAM_TGLS = [
+  ['cameraPipEnabled','📷 Bật Camera PiP'],
+  ['cameraFront','🤳 Cam trước'],
+  ['cameraMirror','🪞 Lật gương'],
+];
+const FILTERS = [['none','Tự nhiên'],['soft','Sáng mịn'],['rosy','Trắng hồng'],['warm','Ấm áp'],['cinema','Rực nét']];
+const SHAPES = [['rounded','Bo góc'],['circle','Tròn'],['pill','Viên thuốc']];
+const FRAMES = [['neon','Neon'],['gold','Vàng'],['sakura','Sakura'],['rgb','Sắc màu'],['clean','Tối giản']];
+const BACKDROPS = [['none','Không nền'],['studio','Studio'],['aurora','Aurora'],['bokeh','Bokeh']];
+
+function esc(s){ return String(s||'').replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function setTab(idx){
+  document.querySelectorAll('.tab').forEach((b,i)=>b.className='tab'+(i===idx?' on':''));
+  for(let i=0;i<4;i++) document.getElementById('tab'+i).className = (i===idx?'':'hide');
+}
+function setMode(m){
+  speakMode = m;
+  document.getElementById('mSpeak').className = 'chip'+(m?' on':'');
+  document.getElementById('mCmt').className = 'chip'+(!m?' on':'');
+  document.getElementById('simName').className = m?'hide':'';
+  document.getElementById('msgInput').placeholder = m?'Gõ câu cần AI đọc ngay...':'Nội dung bình luận giả lập...';
+  const b = document.getElementById('sendBtn');
+  b.textContent = m?'Đọc ngay':'Gửi Cmt';
+  b.className = m?'purple':'teal';
+}
+function openGate(){
+  document.getElementById('gUrl').value = cfg.url || '';
+  document.getElementById('gKey').value = cfg.key || '';
+  document.getElementById('gRoom').value = cfg.room || 'chubodoi';
+  document.getElementById('gPin').value = cfg.pin || '1994';
+  document.getElementById('gErr').textContent = '';
+  document.getElementById('gate').classList.remove('hide');
+}
+function toWsUrl(url, key){
+  let b = url.trim().replace(/\/+$/,'');
+  if (b.startsWith('https://')) b = 'wss://' + b.slice(8);
+  else if (b.startsWith('http://')) b = 'ws://' + b.slice(7);
+  else if (!b.startsWith('wss://') && !b.startsWith('ws://')) b = 'wss://' + b;
+  return `${b}/realtime/v1/websocket?apikey=${encodeURIComponent(key)}&vsn=1.0.0`;
+}
+function connectCloud(){
+  const url = document.getElementById('gUrl').value.trim();
+  const key = document.getElementById('gKey').value.trim();
+  const room = (document.getElementById('gRoom').value.trim() || 'chubodoi').toLowerCase().replace(/[^a-z0-9_-]/g,'');
+  const pin = document.getElementById('gPin').value.trim() || '1994';
+  if(!url || !key){
+    document.getElementById('gErr').textContent = 'Vui lòng nhập đầy đủ Supabase URL và Anon Key!';
+    return;
+  }
+  cfg = {url, key, room, pin};
+  localStorage.setItem(LS, JSON.stringify(cfg));
+  document.getElementById('gate').classList.add('hide');
+  openWs();
+}
+function openWs(){
+  if (ws) { try { ws.close(); } catch(_){} ws = null; }
+  clearInterval(hbTimer);
+  connectedToPhone = false;
+  document.getElementById('connDot').className = 'dot';
+  document.getElementById('connText').textContent = 'Đang nối Cloud...';
+  const topic = 'realtime:live-remote-' + cfg.room;
+  try {
+    ws = new WebSocket(toWsUrl(cfg.url, cfg.key));
+  } catch (e) {
+    document.getElementById('gErr').textContent = 'URL Supabase không hợp lệ!';
+    openGate();
+    return;
+  }
+  ws.onopen = () => {
+    ws.send(JSON.stringify({
+      topic, event:'phx_join',
+      payload:{ config:{ broadcast:{ self:false, ack:false } } },
+      ref: String(ref++)
+    }));
+    hbTimer = setInterval(()=>{
+      if (ws && ws.readyState === 1) ws.send(JSON.stringify({topic:'phoenix',event:'heartbeat',payload:{},ref:String(ref++)}));
+    }, 25000);
+  };
+  ws.onmessage = (ev) => {
+    try {
+      const m = JSON.parse(ev.data);
+      if (m.event === 'phx_reply' && m.topic === topic) {
+        if (m.payload && m.payload.status === 'ok') {
+          document.getElementById('connText').textContent = 'Chờ máy LIVE...';
+          sendCmd({kind:'auth'});
+        } else {
+          document.getElementById('gErr').textContent = 'Không vào được Supabase — kiểm tra Anon Key!';
+          openGate();
+        }
+        return;
+      }
+      if (m.event === 'broadcast' && m.payload) {
+        const be = m.payload.event, bd = m.payload.payload;
+        if (be === 'auth_err') {
+          document.getElementById('gErr').textContent = (bd && bd.error) || 'Sai mã PIN!';
+          openGate();
+        } else if (be === 'state' && bd) {
+          connectedToPhone = true;
+          renderState(bd);
+        } else if (be === 'ack' && bd && bd.kind === 'voice_clip') {
+          document.getElementById('pttStatus').textContent = bd.ok ? '✅ Máy LIVE đã phát giọng nói!' : '⚠️ Không phát được file âm thanh';
+          setTimeout(()=>{ document.getElementById('pttStatus').textContent=''; }, 2500);
+        }
+      }
+    } catch(_){}
+  };
+  ws.onclose = () => {
+    clearInterval(hbTimer);
+    document.getElementById('connDot').className = 'dot';
+    document.getElementById('connText').textContent = 'Mất kết nối, đang nối lại...';
+    setTimeout(()=>{ if(cfg.url && cfg.key) openWs(); }, 4000);
+  };
+}
+function sendCmd(obj){
+  if (!ws || ws.readyState !== 1) return false;
+  const topic = 'realtime:live-remote-' + cfg.room;
+  ws.send(JSON.stringify({
+    topic, event:'broadcast',
+    payload:{ type:'broadcast', event:'cmd', payload:{ pin: cfg.pin, ...obj } },
+    ref: String(ref++)
+  }));
+  return true;
+}
+function sendMsg(){
+  const inp = document.getElementById('msgInput');
+  const txt = inp.value.trim();
+  if(!txt) return;
+  inp.value = '';
+  const ok = speakMode
+    ? sendCmd({kind:'speak', text:txt})
+    : sendCmd({kind:'comment', username:document.getElementById('simName').value.trim()||'Minh Anh', text:txt});
+  const el = document.getElementById('sendOk');
+  el.textContent = ok ? (speakMode?'✅ Đã gửi cho AI đọc!':'✅ Đã gửi Cmt giả lập!') : '❌ Chưa kết nối Cloud';
+  setTimeout(()=>{ el.textContent=''; }, 2200);
+}
+function sendSetting(key, value){
+  sendCmd({kind:'setting', key, value});
+}
+function sendAction(action, extra={}){
+  sendCmd({kind:'action', action, ...extra});
+}
+function renderChips(id, list, cur, key){
+  document.getElementById(id).innerHTML = list.map(([v,lbl])=>
+    `<button class="chip ${cur===v?'on':''}" onclick="sendSetting('${key}','${v}')">${lbl}</button>`
+  ).join('');
+}
+function renderState(d){
+  document.getElementById('connDot').className = 'dot' + (d.connected?' on':'');
+  document.getElementById('connText').textContent = d.connected ? 'Đang LIVE thật' : 'Đã nối máy LIVE';
+  document.getElementById('ttStatus').textContent = 'Trạng thái: ' + (d.status || 'Sẵn sàng');
+  document.getElementById('sView').textContent = d.viewers || 0;
+  document.getElementById('sJoin').textContent = d.joinCount || 0;
+  document.getElementById('sCmt').textContent = d.commentCount || 0;
+  document.getElementById('sGift').textContent = d.giftCount || 0;
+  document.getElementById('sTop').textContent = d.topFan || 'Chưa có dữ liệu';
+  document.getElementById('sDrawn').textContent = d.totalDrawn || 0;
+  document.getElementById('sQ').textContent = d.queueLength || 0;
+
+  const s = d.settings || {};
+  lastSettings = s;
+  if (document.activeElement !== document.getElementById('ttUser') && s.tiktokUsername) {
+    document.getElementById('ttUser').value = s.tiktokUsername;
+  }
+  if (s.ttsVoice) document.getElementById('voiceSel').value = s.ttsVoice;
+  if (typeof s.aiVolume === 'number') {
+    const v = Math.round(s.aiVolume*100);
+    document.getElementById('sAiVol').value = v;
+    document.getElementById('vAiVol').textContent = v+'%';
+  }
+  if (typeof s.bgmVolume === 'number') {
+    const v = Math.round(s.bgmVolume*100);
+    document.getElementById('sBgmVol').value = v;
+    document.getElementById('vBgmVol').textContent = v+'%';
+  }
+  if (typeof s.duckRatio === 'number') {
+    const v = Math.round(s.duckRatio*100);
+    document.getElementById('sDuck').value = v;
+    document.getElementById('vDuck').textContent = v+'%';
+  }
+  if (typeof s.cameraBeauty === 'number') {
+    const v = Math.round(s.cameraBeauty*100);
+    document.getElementById('sBeauty').value = v;
+    document.getElementById('vBeauty').textContent = v+'%';
+  }
+  document.getElementById('tglGrid').innerHTML = TGL_DEFS.map(([k,lbl])=>{
+    const on = !!s[k];
+    return `<div class="tgl ${on?'on':''}" onclick="sendSetting('${k}',${!on})"><span>${lbl}</span><b>${on?'BẬT':'TẮT'}</b></div>`;
+  }).join('');
+  document.getElementById('camToggles').innerHTML = CAM_TGLS.map(([k,lbl])=>{
+    const on = !!s[k];
+    return `<div class="tgl ${on?'on':''}" onclick="sendSetting('${k}',${!on})"><span>${lbl}</span><b>${on?'BẬT':'TẮT'}</b></div>`;
+  }).join('');
+  renderChips('cFilter', FILTERS, s.cameraFilter||'rosy', 'cameraFilter');
+  renderChips('cShape', SHAPES, s.cameraShape||'rounded', 'cameraShape');
+  renderChips('cFrame', FRAMES, s.cameraFrameStyle||'neon', 'cameraFrameStyle');
+  renderChips('cBackdrop', BACKDROPS, s.cameraBackdrop||'none', 'cameraBackdrop');
+
+  const f = document.getElementById('feed');
+  const list = d.feed || [];
+  if (!list.length) {
+    f.innerHTML = '<div class="ev note">Chưa có sự kiện nào trong phiên này...</div>';
+  } else {
+    const icons = {join:'👋',comment:'💬',gift:'🎁',follow:'⭐',mc:'🎙️',system:'•'};
+    f.innerHTML = list.map(e=>`<div class="ev ${e.type==='gift'?'gift':''}"><div class="ev-h"><span class="t-${esc(e.type)}">${icons[e.type]||'•'} ${esc(e.username)}</span><span style="color:#64748b;font-weight:500">${esc(e.time)}</span></div><div>${esc(e.message)}</div></div>`).join('');
+  }
+}
+
+async function startPtt(ev){
+  ev.preventDefault();
+  if (mediaRec && mediaRec.state === 'recording') return;
+  const statusEl = document.getElementById('pttStatus');
+  try {
+    if (!pttStream) {
+      pttStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation:true, noiseSuppression:true, autoGainControl:true } });
+    }
+    const mime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
+      ? 'audio/webm;codecs=opus'
+      : (MediaRecorder.isTypeSupported('audio/mp4') ? 'audio/mp4' : '');
+    const opts = mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : { audioBitsPerSecond: 24000 };
+    recChunks = [];
+    mediaRec = new MediaRecorder(pttStream, opts);
+    mediaRec.ondataavailable = (e) => { if (e.data && e.data.size > 0) recChunks.push(e.data); };
+    mediaRec.onstop = async () => {
+      clearInterval(recTimer);
+      document.getElementById('recDur').textContent = '';
+      document.getElementById('pttBtn').className = 'ptt';
+      document.getElementById('pttBtn').textContent = '🎙️ NHẤN GIỮ ĐỂ NÓI (phát giọng thật ngay)';
+      const blob = new Blob(recChunks, { type: mediaRec.mimeType || 'audio/webm' });
+      if (blob.size < 400) { statusEl.textContent = 'Nói hơi ngắn, giữ lâu hơn chút nhé!'; return; }
+      const ext = (blob.type.includes('mp4') || blob.type.includes('m4a')) ? 'm4a' : (blob.type.includes('ogg') ? 'ogg' : 'webm');
+      statusEl.textContent = '⏳ Đang gửi giọng nói sang máy LIVE...';
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        const res = String(reader.result || '');
+        const b64 = res.includes(',') ? res.split(',')[1] : res;
+        if (b64.length <= 160000) {
+          sendCmd({ kind:'voice_clip', ext, audio: b64 });
+        } else {
+          const id = 'v' + Date.now();
+          const size = 140000;
+          const total = Math.ceil(b64.length / size);
+          for (let i = 0; i < total; i++) {
+            sendCmd({ kind:'voice_chunk', id, idx:i, total, ext, data: b64.slice(i*size, (i+1)*size) });
+          }
+        }
+      };
+      reader.readAsDataURL(blob);
+    };
+    mediaRec.start();
+    recStart = Date.now();
+    document.getElementById('pttBtn').className = 'ptt rec';
+    document.getElementById('pttBtn').textContent = '🔴 ĐANG THU... THẢ TAY ĐỂ PHÁT!';
+    recTimer = setInterval(()=>{
+      const s = Math.floor((Date.now()-recStart)/1000);
+      document.getElementById('recDur').textContent = '● ' + s + 's';
+      if (s >= 25) stopPtt();
+    }, 250);
+  } catch (e) {
+    statusEl.textContent = '❌ Chưa cấp quyền Micro trên trình duyệt!';
+  }
+}
+function stopPtt(ev){
+  if (ev) ev.preventDefault();
+  if (mediaRec && mediaRec.state === 'recording') {
+    try { mediaRec.stop(); } catch(_){}
+  }
+}
+function dictateToAi(){
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const st = document.getElementById('pttStatus');
+  if (!SR) { st.textContent = '⚠️ Trình duyệt này không hỗ trợ nhận giọng tiếng Việt — dùng nút NHẤN GIỮ ĐỂ NÓI nhé!'; return; }
+  const r = new SR();
+  r.lang = 'vi-VN';
+  r.interimResults = false;
+  st.textContent = '🎧 Đang nghe bạn nói...';
+  r.onresult = (e) => {
+    const txt = e.results[0][0].transcript;
+    st.textContent = '✅ AI đang đọc: "' + txt + '"';
+    sendCmd({ kind:'speak', text:txt });
+  };
+  r.onerror = () => { st.textContent = '❌ Không nghe rõ, thử lại nhé!'; };
+  r.start();
+}
+
+if (cfg.url && cfg.key) {
+  document.getElementById('gate').classList.add('hide');
+  openWs();
+}
+</script>
+</body>
+</html>
