@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.59",
-  "build": 160,
+  "version": "1.1.60",
+  "build": 161,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.59/update_v1.1.59.zip",
-  "changelog": "Thêm công tắc bật/tắt Trả lời bình luận, Chào khách vào, AI tự nói khi vắng và Chế độ đọc chuẩn Vẽ 3D (chào ghé live, cảm ơn đúng tên quà + số lượng, đọc khi vẽ xong và giữ tranh 2.2s)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.60/update_v1.1.60.zip",
+  "changelog": "Thêm tính năng Kiểm tra an toàn trước khi LIVE (Chuẩn TikTok 2026.12) trong tab Hệ thống: tự quét Windows 64-bit, RAM, GPU NVENC, khiên TikTokSafety, checklist tài khoản và bộ đếm 30 ngày sạch phạt."
 }
