@@ -1,8 +1,8 @@
 {
-    "build":  24,
-    "version":  "1.0.24",
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.24/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.24: Chuẩn PC 100% (+2 đúng / -1 sai hoặc không trả lời, không âm); khóa đáp án đầu tiên; % tức thì (tổng 100%); nhận đáp án ngay khi vào câu và chỉ đếm ngược 15s sau khi AI đọc xong câu hỏi; nâng cấp AI lắt léo, thông minh.",
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.24/TikTok-AI-Streamer-Standalone.apk",
-    "updated_at":  "2026-12-21T16:25:31Z"
+    "build":  25,
+    "version":  "1.0.25",
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.25/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.25: Thêm Kiểm tra an toàn trước khi LIVE (Chuẩn TikTok 2026.12) trong tab Hệ thống: tự quét Camera PiP, Micro, TikTokSafety, checklist tài khoản và bộ đếm 30 ngày sạch phạt; đồng bộ sang remote.html.",
+    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.25/TikTok-AI-Streamer-Standalone.apk",
+    "updated_at":  "2026-12-22T04:41:09Z"
 }
