@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.26</title>
+<title>Live 3D từ xa · v1.0.27</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -87,6 +87,11 @@
     border:2.5px solid rgba(56,189,248,.55); touch-action:none; user-select:none;
     box-shadow:0 16px 40px rgba(0,0,0,.65), inset 0 0 0 1px rgba(255,255,255,.12);
   }
+  .stage916.fw-bg {
+    background:
+      radial-gradient(circle at 78% 16%, rgba(254,243,199,.85) 0%, rgba(253,230,138,.22) 10%, transparent 26%),
+      linear-gradient(180deg,#160b24 0%,#2b1338 35%,#3e183d 65%,#0c091b 100%);
+  }
   .stage916.quiz-bg {
     background:
       linear-gradient(rgba(56,189,248,.05) 1px, transparent 1px),
@@ -140,7 +145,7 @@
     <div class="brand-ic">🎛️</div>
     <div>
       <div class="title">Live 3D từ xa</div>
-      <span class="ver">Cloud Studio · v1.0.26</span>
+      <span class="ver">Cloud Studio · v1.0.27</span>
     </div>
   </div>
   <div class="row">
@@ -188,10 +193,18 @@
     <div class="chips">
       <button id="gmPainter" class="chip on" onclick="sendSetting('gameMode','painter')">🎨 Vẽ Tranh 3D</button>
       <button id="gmQuiz" class="chip" onclick="sendSetting('gameMode','quiz_abcd')">❓ Hỏi ABCD (Bộ 20 · 15s)</button>
+      <button id="gmFw" class="chip" onclick="sendSetting('gameMode','fireworks')">🎆 Pháo Hoa Avatar</button>
     </div>
-    <div id="quizActions" class="row hide">
+    <div id="quizActions" class="row hide" style="margin-top:8px">
       <button class="dark" style="flex:1" onclick="sendAction('quiz_reveal')">👁️ Mở đáp án ngay</button>
       <button class="green" style="flex:1" onclick="sendAction('quiz_next')">⏭️ Câu tiếp theo</button>
+    </div>
+    <div id="fwActions" class="chips hide" style="margin-top:8px">
+      <button class="chip" onclick="sendAction('fw_test_burst',{coins:1})">🌹 1</button>
+      <button class="chip" onclick="sendAction('fw_test_burst',{coins:5})">🫶 2</button>
+      <button class="chip" onclick="sendAction('fw_test_burst',{coins:10})">🍩 3</button>
+      <button class="chip" onclick="sendAction('fw_test_burst',{coins:30})">💎 4</button>
+      <button class="chip" onclick="sendAction('fw_test_burst',{coins:100})">🎆 5</button>
     </div>
   </div>
 
@@ -600,10 +613,14 @@ function renderState(d){
       }).join('');
     }
   }
-  const isQuiz = s.gameMode === 'quiz_abcd';
-  document.getElementById('gmPainter').className = 'chip' + (!isQuiz ? ' on' : '');
+  const gm = s.gameMode || 'painter';
+  const isQuiz = gm === 'quiz_abcd';
+  const isFw = gm === 'fireworks';
+  document.getElementById('gmPainter').className = 'chip' + (gm === 'painter' ? ' on' : '');
   document.getElementById('gmQuiz').className = 'chip' + (isQuiz ? ' on' : '');
+  document.getElementById('gmFw').className = 'chip' + (isFw ? ' on' : '');
   document.getElementById('quizActions').className = isQuiz ? 'row' : 'row hide';
+  document.getElementById('fwActions').className = isFw ? 'chips' : 'chips hide';
   if (typeof s.cameraBeauty === 'number') {
     const v = Math.round(s.cameraBeauty*100);
     document.getElementById('sBeauty').value = v;
@@ -779,16 +796,23 @@ function renderStageMirror(){
   const stage = document.getElementById('stage916');
   if (!stage) return;
   const s = (lastState && lastState.settings) || {};
-  const isQuiz = s.gameMode === 'quiz_abcd';
-  stage.className = 'stage916' + (isQuiz ? ' quiz-bg' : '');
+  const gm = s.gameMode || 'painter';
+  const isQuiz = gm === 'quiz_abcd';
+  const isFw = gm === 'fireworks';
+  stage.className = 'stage916' + (isQuiz ? ' quiz-bg' : (isFw ? ' fw-bg' : ''));
 
   const chipsEl = document.getElementById('boxChips');
-  chipsEl.innerHTML = BOX_META.filter(([k]) => !(isQuiz && PAINTER_ONLY_BOXES.has(k))).map(([k,lbl]) => {
+  chipsEl.innerHTML = BOX_META.filter(([k]) => {
+    if (isQuiz && PAINTER_ONLY_BOXES.has(k)) return false;
+    if (isFw && (PAINTER_ONLY_BOXES.has(k) || k === 'board')) return false;
+    return true;
+  }).map(([k,lbl]) => {
     const b = getBoxData(k);
     return `<button class="chip ${selBox===k?'on':''}" onclick="selectBox('${k}')">${b.visible?'':'🚫 '}${lbl}</button>`;
   }).join('');
 
   if (isQuiz && PAINTER_ONLY_BOXES.has(selBox)) selBox = 'board';
+  if (isFw && (PAINTER_ONLY_BOXES.has(selBox) || selBox === 'board')) selBox = 'cameraPip';
   const cur = getBoxData(selBox);
   const meta = BOX_META.find(([k]) => k === selBox) || ['board','Bảng chính'];
   document.getElementById('selBoxName').textContent = meta[1];
@@ -805,6 +829,7 @@ function renderStageMirror(){
   const html = [];
   for (const [k, lbl] of BOX_META) {
     if (isQuiz && PAINTER_ONLY_BOXES.has(k)) continue;
+    if (isFw && (PAINTER_ONLY_BOXES.has(k) || k === 'board')) continue;
     if (k === 'cameraPip' && !s.cameraPipEnabled) continue;
     const b = getBoxData(k);
     const cls = ['sbox', selBox===k?'sel':'', b.visible?'':'hidden-box'].join(' ').trim();
