@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.34/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.34: Khoi phuc vien phao hoa roi lap lanh tan bien (105-170 tia, duoi 9 diem, hat bui sang roi cham, giu 60 FPS) + rai ngau nhien toan bau troi toi da 18 Avatar dong thoi khong chong de (chi qua VIP Cap 4-5 chieu solo)",
-    "build":  34,
-    "version":  "1.0.34"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.36/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.36: Doi Nen vao Cai dat, xoa hat bay qua ve, thanh xu gon 1x-100x keo tha/an hien trong Chinh khung + Am thanh phao hoa 44.1kHz da bien the (3 tieng rit, 5 tieng no) + Video Intro .mp4 rieng theo tung muc qua (FIFO + nut Bo qua)",
+    "build":  36,
+    "version":  "1.0.36"
 }
