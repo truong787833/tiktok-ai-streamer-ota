@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.38/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.38: Tich hop 6 am thanh phao hoa THAT tach tu 4 video 1080p anh gui (2 tieng rit phong + 4 tieng no that gom ca no kep sao bang), nap thang vao SoundPool 0ms tre",
-    "build":  38,
-    "version":  "1.0.38"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.39/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.39: Xoa icon hoa/banh/kim cuong tren bang xu (chi giu vang kim 10 xu, 20 xu), tu them/sua/xoa moc xu + gan Intro .mp4 rieng cho tung moc xu va 4 su kien (Vao phong, Tha tim, Follow, Tim doi)",
+    "build":  39,
+    "version":  "1.0.39"
 }
