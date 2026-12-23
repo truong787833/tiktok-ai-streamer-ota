@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.32/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.32: Hieu ung dac quyen Thanh vien Doi (Tim cam / Tim doi / Heart Me): phao hoa hinh TRAI TIM cam-vang-hong, vong hao quang kep, nhan THANH VIEN DOI, luu nhan dien _fwTeamMembers cho moi lan tha qua \u0026 tuong tac",
-    "build":  32,
-    "version":  "1.0.32"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.33/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.33: Them muc Tai video nen lap (.mp4) chay native Android TextureView + MediaPlayer (tat tieng, tu lap, giai ma GPU muot 60 FPS), song song voi Tai anh nen rieng",
+    "build":  33,
+    "version":  "1.0.33"
 }
