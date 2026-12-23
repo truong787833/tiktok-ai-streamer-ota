@@ -1,8 +1,8 @@
 {
-    "build":  26,
-    "version":  "1.0.26",
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.26/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.26: Sửa dứt điểm tắt nhạc \u0026 chỉnh âm lượng nhạc ăn ngay 100%; tự hạ nhạc nền khi anh nói (cả Micro tai nghe lẫn Bộ đàm từ xa); ưu tiên tuyệt đối giọng anh trên giọng AI.",
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.26/TikTok-AI-Streamer-Standalone.apk",
-    "updated_at":  "2026-12-22T04:58:42Z"
+    "build":  27,
+    "version":  "1.0.27",
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.27/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.27: Thêm game mới 🎆 Pháo Hoa Avatar 3D (kết nối TikTok thật: quà/tim/comment/join/follow bắn pháo hoa nổ ra Avatar + tên phát sáng, 5 cấp hiệu ứng đẹp mắt); đồng bộ remote.html v1.0.27.",
+    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.27/TikTok-AI-Streamer-Standalone.apk",
+    "updated_at":  "2026-12-23T11:51:45Z"
 }
