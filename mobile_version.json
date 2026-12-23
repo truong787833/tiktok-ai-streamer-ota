@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.36/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.36: Doi Nen vao Cai dat, xoa hat bay qua ve, thanh xu gon 1x-100x keo tha/an hien trong Chinh khung + Am thanh phao hoa 44.1kHz da bien the (3 tieng rit, 5 tieng no) + Video Intro .mp4 rieng theo tung muc qua (FIFO + nut Bo qua)",
-    "build":  36,
-    "version":  "1.0.36"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.37/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.37: Tu dong xoa nen den Video Intro (PorterDuff.Mode.SCREEN GPU native, trong suot thay ro phao hoa/Avatar/nen phia sau, fit-center khong cat nhan vat) + cong tac bat/tat trong Cai dat",
+    "build":  37,
+    "version":  "1.0.37"
 }
