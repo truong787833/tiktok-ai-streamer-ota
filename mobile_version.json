@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.49/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.49: Fix dut diem treo video Intro (RENDERMODE_CONTINUOUSLY + dung thoi luong ready.duration+400ms) + thanh Hien sau X.Xs (0-5s) cho Avatar bat ra dung luc vong tron mo",
-    "build":  49,
-    "version":  "1.0.49"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.50/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.50: Fix triet de video Intro dung khung dau (synchronized updateTexImage lien tuc) + sua cat chu 100 xu/150 xu/200 xu (FittedBox) + them tieu de Hieu ung intro sieu dep",
+    "build":  50,
+    "version":  "1.0.50"
 }
