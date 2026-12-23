@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.50</title>
+<title>Live 3D từ xa · v1.0.51</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -199,17 +199,24 @@
       <button class="dark" style="flex:1" onclick="sendAction('quiz_reveal')">👁️ Mở đáp án ngay</button>
       <button class="green" style="flex:1" onclick="sendAction('quiz_next')">⏭️ Câu tiếp theo</button>
     </div>
-    <div id="fwActions" class="chips hide" style="margin-top:8px">
-      <button class="chip" onclick="sendAction('fw_test_burst',{coins:1})">🌹 1</button>
-      <button class="chip" onclick="sendAction('fw_test_burst',{coins:5})">🫶 2</button>
-      <button class="chip" onclick="sendAction('fw_test_burst',{coins:10})">🍩 3</button>
-      <button class="chip" onclick="sendAction('fw_test_burst',{coins:30})">💎 4</button>
-      <button class="chip" onclick="sendAction('fw_test_burst',{coins:100})">🎆 5</button>
-      <button id="fwSfxBtn" class="chip on" onclick="sendAction('fw_toggle_sfx')">🔊 Tiếng pháo</button>
-      <button class="chip" onclick="sendAction('fw_set_theme',{theme:'noel'})">❄️ Noel</button>
-      <button class="chip" onclick="sendAction('fw_set_theme',{theme:'newyear2027'})">🎆 2027</button>
-      <button class="chip" onclick="sendAction('fw_set_theme',{theme:'tet'})">🏮 Tết</button>
-      <button class="chip" onclick="sendAction('fw_set_theme',{theme:'lighthouse'})">🌊 Hải đăng</button>
+    <div id="fwActions" class="col hide" style="margin-top:8px">
+      <div class="chips">
+        <button id="fwSfxBtn" class="chip on" onclick="sendAction('fw_toggle_sfx')">🔊 Tiếng pháo</button>
+        <button id="fwBlackBtn" class="chip on" onclick="sendAction('fw_toggle_remove_black')">🖤 Xóa nền đen Intro</button>
+        <button class="chip" onclick="sendAction('fw_test_team_heart')">🧡 Test Tim đội</button>
+        <button class="chip" onclick="sendAction('fw_reset')">🔄 Xóa pháo</button>
+      </div>
+      <div class="chips">
+        <button id="fwThNoel" class="chip" onclick="sendAction('fw_set_theme',{theme:'noel'})">❄️ Noel</button>
+        <button id="fwThTet" class="chip" onclick="sendAction('fw_set_theme',{theme:'tet'})">🏮 Tết</button>
+      </div>
+      <div id="fwSavedBgs" class="chips"></div>
+      <div id="fwCustomTiers" class="chips"></div>
+      <div class="row">
+        <input id="fwNewCoins" type="number" min="1" max="99999" placeholder="Thêm mốc xu (vd: 50, 100)" style="flex:1" />
+        <button class="teal" onclick="addFwTier()">➕ Thêm xu</button>
+      </div>
+      <div id="fwIntroPreviews" class="chips"></div>
     </div>
   </div>
 
@@ -625,12 +632,46 @@ function renderState(d){
   document.getElementById('gmQuiz').className = 'chip' + (isQuiz ? ' on' : '');
   document.getElementById('gmFw').className = 'chip' + (isFw ? ' on' : '');
   document.getElementById('quizActions').className = isQuiz ? 'row' : 'row hide';
-  document.getElementById('fwActions').className = isFw ? 'chips' : 'chips hide';
+  document.getElementById('fwActions').className = isFw ? 'col' : 'col hide';
+  const fw = d.fireworks || {};
   const fwSfx = document.getElementById('fwSfxBtn');
-  if (fwSfx && d.fireworks) {
-    const on = d.fireworks.sfxEnabled !== false;
+  if (fwSfx) {
+    const on = fw.sfxEnabled !== false;
     fwSfx.className = 'chip' + (on ? ' on' : '');
     fwSfx.textContent = on ? '🔊 Tiếng pháo' : '🔇 Tắt tiếng pháo';
+  }
+  const fwBlack = document.getElementById('fwBlackBtn');
+  if (fwBlack) {
+    const bOn = fw.introRemoveBlack !== false;
+    fwBlack.className = 'chip' + (bOn ? ' on' : '');
+    fwBlack.textContent = bOn ? '🖤 Xóa nền đen: BẬT' : '⬛ Xóa nền đen: TẮT';
+  }
+  const noCustom = !fw.customBgPath && !fw.customVideoPath;
+  const thNoel = document.getElementById('fwThNoel');
+  const thTet = document.getElementById('fwThTet');
+  if (thNoel) thNoel.className = 'chip' + (noCustom && fw.themeId !== 'tet' ? ' on' : '');
+  if (thTet) thTet.className = 'chip' + (noCustom && fw.themeId === 'tet' ? ' on' : '');
+  const savedBgsEl = document.getElementById('fwSavedBgs');
+  if (savedBgsEl && Array.isArray(fw.savedBackgrounds)) {
+    savedBgsEl.innerHTML = fw.savedBackgrounds.map(bg =>
+      `<button class="chip ${bg.active?'on':''}" onclick="sendAction('fw_select_saved_bg',{id:'${esc(bg.id)}'})">${bg.isVideo?'🎬':'🖼️'} Nền #${bg.index}</button>`
+    ).join('');
+  }
+  const tiersEl = document.getElementById('fwCustomTiers');
+  if (tiersEl && Array.isArray(fw.customTiers)) {
+    tiersEl.innerHTML = fw.customTiers.map(ct =>
+      `<span style="display:inline-flex;gap:2px;align-items:center">` +
+      `<button class="chip on" onclick="sendAction('fw_test_burst',{coins:${ct.coins}})">${ct.coins} xu${ct.hasIntro?' 🎬':''}</button>` +
+      `<button class="chip" style="padding:5px 7px;color:#fca5a5" onclick="sendAction('fw_remove_tier',{id:'${esc(ct.id)}'})">×</button>` +
+      `</span>`
+    ).join('');
+  }
+  const introEl = document.getElementById('fwIntroPreviews');
+  if (introEl && fw.attachedIntros) {
+    const names = {join:'Vào phòng', like:'Thả tim', follow:'Follow', team:'Tim đội'};
+    introEl.innerHTML = Object.entries(names).filter(([k]) => fw.attachedIntros[k]).map(([k,lbl]) =>
+      `<button class="chip" onclick="sendAction('fw_preview_intro',{slot:'${k}'})">👁 ${lbl}</button>`
+    ).join('');
   }
   if (typeof s.cameraBeauty === 'number') {
     const v = Math.round(s.cameraBeauty*100);
@@ -803,6 +844,13 @@ function toggleSelectedBoxVis(){
   renderStageMirror();
   sendAction('layout_update', { box: selBox, visible: nv });
 }
+function addFwTier() {
+  const inp = document.getElementById('fwNewCoins');
+  const v = parseInt(inp.value || '0', 10);
+  if (!v || v < 1) return;
+  sendAction('fw_add_tier', {coins: v});
+  inp.value = '';
+}
 function renderStageMirror(){
   const stage = document.getElementById('stage916');
   if (!stage) return;
@@ -815,7 +863,7 @@ function renderStageMirror(){
   const chipsEl = document.getElementById('boxChips');
   chipsEl.innerHTML = BOX_META.filter(([k]) => {
     if (isQuiz && PAINTER_ONLY_BOXES.has(k)) return false;
-    if (isFw && (PAINTER_ONLY_BOXES.has(k) || k === 'board')) return false;
+    if (isFw && (k === 'topStats' || k === 'recentBar' || k === 'statusBadge' || k === 'board')) return false;
     return true;
   }).map(([k,lbl]) => {
     const b = getBoxData(k);
@@ -823,7 +871,7 @@ function renderStageMirror(){
   }).join('');
 
   if (isQuiz && PAINTER_ONLY_BOXES.has(selBox)) selBox = 'board';
-  if (isFw && (PAINTER_ONLY_BOXES.has(selBox) || selBox === 'board')) selBox = 'cameraPip';
+  if (isFw && (selBox === 'topStats' || selBox === 'recentBar' || selBox === 'statusBadge' || selBox === 'board')) selBox = 'bottomHud';
   const cur = getBoxData(selBox);
   const meta = BOX_META.find(([k]) => k === selBox) || ['board','Bảng chính'];
   document.getElementById('selBoxName').textContent = meta[1];
@@ -840,7 +888,7 @@ function renderStageMirror(){
   const html = [];
   for (const [k, lbl] of BOX_META) {
     if (isQuiz && PAINTER_ONLY_BOXES.has(k)) continue;
-    if (isFw && (PAINTER_ONLY_BOXES.has(k) || k === 'board')) continue;
+    if (isFw && (k === 'topStats' || k === 'recentBar' || k === 'statusBadge' || k === 'board')) continue;
     if (k === 'cameraPip' && !s.cameraPipEnabled) continue;
     const b = getBoxData(k);
     const cls = ['sbox', selBox===k?'sel':'', b.visible?'':'hidden-box'].join(' ').trim();
@@ -850,7 +898,16 @@ function renderStageMirror(){
     else if (k === 'topStats') inner = `🎨 Đã vẽ ${(lastState&&lastState.totalDrawn)||0} · Chờ ${(lastState&&lastState.queueLength)||0}`;
     else if (k === 'recentBar') inner = `★ VỪA VẼ XONG`;
     else if (k === 'statusBadge') inner = p.drawing ? `🖌️ Đang vẽ ${esc(p.username)} (${p.res||32}px)` : `🎨 XƯỞNG VẼ 3D`;
-    else if (k === 'bottomHud') inner = `1xu · 5xu · 10xu · 30xu · 100xu · 299xu`;
+    else if (k === 'bottomHud') {
+      if (isFw) {
+        const fwT = (lastState && lastState.fireworks && Array.isArray(lastState.fireworks.customTiers))
+          ? lastState.fireworks.customTiers.map(c => c.coins + ' xu').join(' · ')
+          : '10 xu · 20 xu';
+        inner = `✨ Hiệu ứng intro siêu đẹp · ${fwT}`;
+      } else {
+        inner = `1xu · 5xu · 10xu · 30xu · 100xu · 299xu`;
+      }
+    }
     else if (k === 'cameraPip') inner = `<div class="sbox-cam ${camShape}" style="width:62px">📷 LIVE</div>`;
     else if (k === 'board') {
       if (isQuiz && q) {

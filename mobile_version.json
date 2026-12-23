@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.50/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.50: Fix triet de video Intro dung khung dau (synchronized updateTexImage lien tuc) + sua cat chu 100 xu/150 xu/200 xu (FittedBox) + them tieu de Hieu ung intro sieu dep",
-    "build":  50,
-    "version":  "1.0.50"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.51/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.51: Dong bo 100% tinh nang Phao Hoa len remote.html (Noel/Tet, Nen da luu, them/xoa/test moc xu tuy chinh, Xoa nen den Intro, Test Tim doi, Xem thu Intro su kien, hien thanh xu vang trong tab Bo cuc)",
+    "build":  51,
+    "version":  "1.0.51"
 }
