@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.46/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.46: Mo Bo Suu Tap/Gallery co anh xem truoc (thumbnail) khi chon anh/video + Thu vien Nen da luu ngay trong Cai dat (cham 1 cai chuyen nhanh, nut X xoa gon)",
-    "build":  46,
-    "version":  "1.0.46"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.47/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.47: Noi gioi han Co Avatar trong Intro len 48-360px (khop ca vong tron lon) + kem tron bo Gallery co thumbnail \u0026 Thu vien Nen da luu",
+    "build":  47,
+    "version":  "1.0.47"
 }
