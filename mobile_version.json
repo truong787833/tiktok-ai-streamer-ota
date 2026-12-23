@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.45/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.45: Keo tha 1 ngon can Avatar TRUC TIEP tren Video Intro dang chay lap + tu nho toa do theo chinh file video (doi qua/su kien khong mat toa do)",
-    "build":  45,
-    "version":  "1.0.45"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.46/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.46: Mo Bo Suu Tap/Gallery co anh xem truoc (thumbnail) khi chon anh/video + Thu vien Nen da luu ngay trong Cai dat (cham 1 cai chuyen nhanh, nut X xoa gon)",
+    "build":  46,
+    "version":  "1.0.46"
 }
