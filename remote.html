@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.27</title>
+<title>Live 3D từ xa · v1.0.28</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -145,7 +145,7 @@
     <div class="brand-ic">🎛️</div>
     <div>
       <div class="title">Live 3D từ xa</div>
-      <span class="ver">Cloud Studio · v1.0.27</span>
+      <span class="ver">Cloud Studio · v1.0.28</span>
     </div>
   </div>
   <div class="row">
@@ -205,6 +205,7 @@
       <button class="chip" onclick="sendAction('fw_test_burst',{coins:10})">🍩 3</button>
       <button class="chip" onclick="sendAction('fw_test_burst',{coins:30})">💎 4</button>
       <button class="chip" onclick="sendAction('fw_test_burst',{coins:100})">🎆 5</button>
+      <button id="fwSfxBtn" class="chip on" onclick="sendAction('fw_toggle_sfx')">🔊 Tiếng pháo</button>
     </div>
   </div>
 
@@ -621,6 +622,12 @@ function renderState(d){
   document.getElementById('gmFw').className = 'chip' + (isFw ? ' on' : '');
   document.getElementById('quizActions').className = isQuiz ? 'row' : 'row hide';
   document.getElementById('fwActions').className = isFw ? 'chips' : 'chips hide';
+  const fwSfx = document.getElementById('fwSfxBtn');
+  if (fwSfx && d.fireworks) {
+    const on = d.fireworks.sfxEnabled !== false;
+    fwSfx.className = 'chip' + (on ? ' on' : '');
+    fwSfx.textContent = on ? '🔊 Tiếng pháo' : '🔇 Tắt tiếng pháo';
+  }
   if (typeof s.cameraBeauty === 'number') {
     const v = Math.round(s.cameraBeauty*100);
     document.getElementById('sBeauty').value = v;
