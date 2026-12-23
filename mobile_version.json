@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.52/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.52: Nhip tim phao hoa (1 tim = tia nhanh co tieng no, 10 tim = Avatar nho 48px, 100 tim = Avatar to 96px + Intro)",
-    "build":  52,
-    "version":  "1.0.52"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.53/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.53: Bat day du tieng rit phong va tieng no that cho ca tia phao hoa 1 tim / mini (bo chan if !sh.isMini)",
+    "build":  53,
+    "version":  "1.0.53"
 }
