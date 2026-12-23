@@ -1,8 +1,6 @@
 {
-    "build":  29,
-    "version":  "1.0.29",
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.29/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.29: Pháo hoa 125-240 tia khổng lồ + Ông già Noel \u0026 3 tuần lộc vector + Intro Cutscene VIP 4 pha (FIFO) + 4 chủ đề nền 3D (Noel/2027/Tết/Hải Đăng) + Tải ảnh nền riêng.",
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.29/TikTok-AI-Streamer-Standalone.apk",
-    "updated_at":  "2026-12-23T12:15:03Z"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.30/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.30: DESIGN_RULES.md + anh nen that 9:16 (Noel, Tet) + Dark Glassmorphism BackdropFilter (bo vien vang day) + tia phao hoa manh dai fade tail MaskFilter.blur + xoa sach code ve vector tho",
+    "build":  30,
+    "version":  "1.0.30"
 }
