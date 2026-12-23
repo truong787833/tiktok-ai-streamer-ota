@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.30/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.30: DESIGN_RULES.md + anh nen that 9:16 (Noel, Tet) + Dark Glassmorphism BackdropFilter (bo vien vang day) + tia phao hoa manh dai fade tail MaskFilter.blur + xoa sach code ve vector tho",
-    "build":  30,
-    "version":  "1.0.30"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.31/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.31: Fix lag/crash (bo MaskFilter.blur \u0026 BackdropFilter nang, RepaintBoundary, cacheWidth 720) + 6 o troi co dinh khong chong de Avatar + thoi luong 2s qua nho / 3-5s qua to + luat choi 1 lan join/like/follow, tat tu ban khi ranh",
+    "build":  31,
+    "version":  "1.0.31"
 }
