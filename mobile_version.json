@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.31/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.31: Fix lag/crash (bo MaskFilter.blur \u0026 BackdropFilter nang, RepaintBoundary, cacheWidth 720) + 6 o troi co dinh khong chong de Avatar + thoi luong 2s qua nho / 3-5s qua to + luat choi 1 lan join/like/follow, tat tu ban khi ranh",
-    "build":  31,
-    "version":  "1.0.31"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.32/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.32: Hieu ung dac quyen Thanh vien Doi (Tim cam / Tim doi / Heart Me): phao hoa hinh TRAI TIM cam-vang-hong, vong hao quang kep, nhan THANH VIEN DOI, luu nhan dien _fwTeamMembers cho moi lan tha qua \u0026 tuong tac",
+    "build":  32,
+    "version":  "1.0.32"
 }
