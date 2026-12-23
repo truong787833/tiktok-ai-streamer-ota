@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.44/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.44: Sua loi qua chay 2 lan Intro (moi qua dung 1 lan), tam an toan bo phao hoa ngoai khi dang chay Intro, xoa han khung ten vang phia tren (chi giu ten + Avatar ngay giua vong Intro)",
-    "build":  44,
-    "version":  "1.0.44"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.45/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.45: Keo tha 1 ngon can Avatar TRUC TIEP tren Video Intro dang chay lap + tu nho toa do theo chinh file video (doi qua/su kien khong mat toa do)",
+    "build":  45,
+    "version":  "1.0.45"
 }
