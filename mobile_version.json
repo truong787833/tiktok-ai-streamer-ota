@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.41/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.41: OpenGL ES 2.0 Shader xoa sach nen den Intro + Avatar/ten giua vong tron Intro + xoa chu thua/nut Bo qua + tu giam muot nhac nen khi phao hoa/Intro/AI/Micro + bang xu vang kim 10 xu, 20 xu them/sua/xoa tuy y",
-    "build":  41,
-    "version":  "1.0.41"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.42/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.42: Xoa 2 nen co dinh (Giao Thua 2027, Bien \u0026 Hai Dang), chi giu 2 nen anh that (Noel, Tet) + luu ben vung 100% cai dat (bao gom bat/tat tieng phao hoa sfxEnabled)",
+    "build":  42,
+    "version":  "1.0.42"
 }
