@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.39/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.39: Xoa icon hoa/banh/kim cuong tren bang xu (chi giu vang kim 10 xu, 20 xu), tu them/sua/xoa moc xu + gan Intro .mp4 rieng cho tung moc xu va 4 su kien (Vao phong, Tha tim, Follow, Tim doi)",
-    "build":  39,
-    "version":  "1.0.39"
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.41/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "v1.0.41: OpenGL ES 2.0 Shader xoa sach nen den Intro + Avatar/ten giua vong tron Intro + xoa chu thua/nut Bo qua + tu giam muot nhac nen khi phao hoa/Intro/AI/Micro + bang xu vang kim 10 xu, 20 xu them/sua/xoa tuy y",
+    "build":  41,
+    "version":  "1.0.41"
 }
