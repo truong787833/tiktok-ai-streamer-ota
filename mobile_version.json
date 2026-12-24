@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.57",
-    "build":  57,
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.57/TikTok-AI-Streamer-Standalone.apk",
-    "notes":  "v1.0.57: Hỗ trợ thêm NHIỀU video Intro .mp4 trong cùng 1 mốc xu và 4 sự kiện (Vào phòng/Thả tim/Follow/Tim đội), tự phát ngẫu nhiên không lặp, mỗi video căn Avatar/xem/gỡ riêng biệt."
+    "version":  "1.0.58",
+    "build":  58,
+    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.58/TikTok-AI-Streamer-Standalone.apk",
+    "notes":  "v1.0.58: Thêm pháo hoa bình luận lời chúc (Noel / Merry Christmas / Happy New Year / Chúc mừng năm mới) kèm 2 công tắc mở khóa riêng (mặc định TẮT) \u0026 chống spam 12s/người."
 }
