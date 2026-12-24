@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.65",
-  "build": 166,
+  "version": "1.1.66",
+  "build": 167,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.65/update_v1.1.65.zip",
-  "changelog": "Thêm công tắc mở khóa riêng (mặc định TẮT) cho pháo hoa bình luận Noel và pháo hoa bình luận Năm mới trên Dashboard — tránh người xem spam liên tục khi chưa bật."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.66/update_v1.1.66.zip",
+  "changelog": "Thêm 2 mục Intro bình luận (Noel & Năm mới) gắn nhiều Video .mp4, ô chỉnh từ khóa riêng từng mục (cách nhau dấu phẩy), và đổi sang chọn ngẫu nhiên thuần túy (kể cả trùng video vừa phát)."
 }
