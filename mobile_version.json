@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.53/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "v1.0.53: Bat day du tieng rit phong va tieng no that cho ca tia phao hoa 1 tim / mini (bo chan if !sh.isMini)",
-    "build":  53,
-    "version":  "1.0.53"
+    "version":  "1.0.54",
+    "build":  54,
+    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.54/TikTok-AI-Streamer-Standalone.apk",
+    "notes":  "v1.0.54: Đường cong âm lượng nhạc nền logarithmic (pow 1.85), ép hạ nhạc tức thì 0ms khi AI nói, attack nhanh ~40ms giúp giọng chủ phòng \u0026 AI luôn nổi rõ."
 }
