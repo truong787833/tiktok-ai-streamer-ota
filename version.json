@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.62",
-  "build": 163,
+  "version": "1.1.63",
+  "build": 164,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.62/update_v1.1.62.zip",
-  "changelog": "Đồng bộ 100% tính năng Pháo Hoa Avatar 3D từ Mobile lên PC (tải ảnh/video nền lặp, nền đã lưu, thêm/xóa mốc xu, tải Intro .mp4 tự xóa nền đen, kéo thả căn Avatar khớp Intro theo hash video, kéo di chuyển/ẩn-hiện/phóng thu bảng xu), hiệu ứng Avatar tan biến mờ dần kèm tia sáng pháo hoa, và tách biệt 100% kịch bản MC AI riêng cho Pháo Hoa."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.63/update_v1.1.63.zip",
+  "changelog": "Sửa lưu cấu hình & Căn Avatar Pháo Hoa (bao gồm Hiện sau delaySec), xóa sạch hộp đen nền Video Intro (bỏ stacking context), căn gọn thẻ 2 hàng chống tràn lề, và hỗ trợ thêm NHIỀU video Intro .mp4 trong cùng 1 mốc xu/sự kiện tự nhảy ngẫu nhiên không lặp."
 }
