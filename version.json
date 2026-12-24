@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.64",
-  "build": 165,
+  "version": "1.1.65",
+  "build": 166,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.64/update_v1.1.64.zip",
-  "changelog": "Thêm pháo hoa hiệu ứng lời chúc bình luận (Noel / Merry Christmas / Happy New Year / Chúc mừng năm mới) với màu sắc riêng & Avatar + nhãn chúc mừng (chống spam 12s/người) kèm 2 nút Test trên Dashboard."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.65/update_v1.1.65.zip",
+  "changelog": "Thêm công tắc mở khóa riêng (mặc định TẮT) cho pháo hoa bình luận Noel và pháo hoa bình luận Năm mới trên Dashboard — tránh người xem spam liên tục khi chưa bật."
 }
