@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.56",
-    "build":  56,
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.56/TikTok-AI-Streamer-Standalone.apk",
-    "notes":  "v1.0.56: Hiệu ứng Avatar tan biến mờ dần mượt mà (smoothstep fade + bloom nhẹ + bụi sáng pháo hoa vàng/cam rời khỏi viền Avatar), không biến mất đột ngột."
+    "version":  "1.0.57",
+    "build":  57,
+    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.57/TikTok-AI-Streamer-Standalone.apk",
+    "notes":  "v1.0.57: Hỗ trợ thêm NHIỀU video Intro .mp4 trong cùng 1 mốc xu và 4 sự kiện (Vào phòng/Thả tim/Follow/Tim đội), tự phát ngẫu nhiên không lặp, mỗi video căn Avatar/xem/gỡ riêng biệt."
 }
