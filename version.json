@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.61",
-  "build": 162,
+  "version": "1.1.62",
+  "build": 163,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.61/update_v1.1.61.zip",
-  "changelog": "Tích hợp game Pháo Hoa Avatar 3D đồng bộ từ Mobile (nền Noel/Tết thật, 6 âm thanh pháo hoa thật, 1/10/100 tim, Tim đội đặc quyền) và cân bằng lại bộ đề ABCD từ 95% đáp án B về đều 25% mỗi đáp án A/B/C/D."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.62/update_v1.1.62.zip",
+  "changelog": "Đồng bộ 100% tính năng Pháo Hoa Avatar 3D từ Mobile lên PC (tải ảnh/video nền lặp, nền đã lưu, thêm/xóa mốc xu, tải Intro .mp4 tự xóa nền đen, kéo thả căn Avatar khớp Intro theo hash video, kéo di chuyển/ẩn-hiện/phóng thu bảng xu), hiệu ứng Avatar tan biến mờ dần kèm tia sáng pháo hoa, và tách biệt 100% kịch bản MC AI riêng cho Pháo Hoa."
 }
