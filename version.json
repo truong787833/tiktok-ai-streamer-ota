@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.66",
-  "build": 167,
+  "version": "1.1.67",
+  "build": 168,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.66/update_v1.1.66.zip",
-  "changelog": "Thêm 2 mục Intro bình luận (Noel & Năm mới) gắn nhiều Video .mp4, ô chỉnh từ khóa riêng từng mục (cách nhau dấu phẩy), và đổi sang chọn ngẫu nhiên thuần túy (kể cả trùng video vừa phát)."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.67/update_v1.1.67.zip",
+  "changelog": "Nâng cấp toàn diện Rubik 3D (ưu tiên quà/follow, tăng tốc tự động, ánh sáng phòng đẹp, chống kẹt hàng đợi), Pháo Hoa 3D (đồng bộ 5 mức quà Rubik, ẩn bảng quà khi bắn, AI giọng nói tự nhiên), Vẽ Tranh 3D (Chú Bộ Đội 3D, đúng 5 mức pixel quà, Góc trưng bày tranh vĩnh viễn, chữ ký ánh kim lấp lánh, bố cục an toàn điện thoại, kéo chỉnh cột 5 quà độc lập, hàng đợi trên cao, font tiếng Việt đồng đều, CTA trung tính), chống spam & lọc tên an toàn, fix rò lệnh fw_intro_cmd."
 }
