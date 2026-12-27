@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.70</title>
+<title>Live 3D từ xa · v1.0.71</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -145,7 +145,7 @@
     <div class="brand-ic">🎛️</div>
     <div>
       <div class="title">Live 3D từ xa</div>
-      <span class="ver">Cloud Studio · v1.0.70</span>
+      <span class="ver">Cloud Studio · v1.0.71</span>
     </div>
   </div>
   <div class="row">
@@ -405,7 +405,11 @@
       </div>
       <label class="lbl"><span>Tỉ lệ khung (Scale)</span><b id="vBoxScale">100%</b></label>
       <input id="sBoxScale" type="range" min="55" max="165" value="100" oninput="onScaleInput(this.value)" onchange="onScaleCommit(this.value)" />
-      <div id="layCoords" class="note" style="margin-top:2px">X: 0% · Y: 0%</div>
+      <div class="row" style="justify-content:space-between;align-items:center;margin-top:8px">
+        <div id="layCoords" class="note" style="margin:0">X: 0% · Y: 0%</div>
+        <button id="btnSaveLayout" class="green" style="padding:6px 12px;font-size:11.5px;font-weight:800" onclick="saveRemoteLayout()">💾 Lưu bố cục</button>
+      </div>
+      <div id="laySaveMsg" class="note" style="margin-top:4px;color:#4ade80;display:none">✅ Đã lưu cố định bố cục trên máy LIVE (tắt app mở lại vẫn giữ nguyên)!</div>
     </div>
   </div>
 </div>
@@ -932,6 +936,20 @@ function toggleSelectedBoxVis(){
   curLayout[selBox] = { ...b, visible: nv };
   renderStageMirror();
   sendAction('layout_update', { box: selBox, visible: nv });
+}
+let _laySaveTimer = null;
+function saveRemoteLayout(){
+  if (!curLayout) curLayout = JSON.parse(JSON.stringify(DEFAULT_LAYOUT));
+  sendAction('layout_save', { layout: curLayout });
+  const msg = document.getElementById('laySaveMsg');
+  const btn = document.getElementById('btnSaveLayout');
+  if (msg) msg.style.display = 'block';
+  if (btn) btn.textContent = '✅ Đã lưu cố định!';
+  clearTimeout(_laySaveTimer);
+  _laySaveTimer = setTimeout(() => {
+    if (btn) btn.textContent = '💾 Lưu bố cục';
+    if (msg) msg.style.display = 'none';
+  }, 3000);
 }
 function addFwTier() {
   const inp = document.getElementById('fwNewCoins');
