@@ -1,6 +1,6 @@
 {
-  "version": "1.0.70",
-  "build": 70,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.70/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "v1.0.70: Shader Intro Screen như PC (hết đốm đỏ/đen che Avatar) + nút ✨ Sau video; sửa fitScale (min) khớp 100% vòng tròn trên màn hình dài 20:9; Tự ghép Intro PC đầy đủ 100% (1/10/20/30/100 xu + Vào phòng + Follow + Tim đội + Lời chúc Noel/Năm mới)."
+  "version": "1.0.71",
+  "build": 71,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.71/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "v1.0.71: Xóa thanh quà cố định phía trên ở Máy In 3D (chỉ giữ dãy 5 mức quà kéo chỉnh được); lưu cố định vĩnh viễn bố cục chỉnh từ xa + nút 💾 Lưu bố cục; bật cơ chế nhắn me/em/tui/anh/tôi tự lên hàng đợi + ưu tiên Quà > Follow > Chat miễn phí cho cả Vẽ Tranh 3D, Rubik 3D và Máy In 3D như PC."
 }
