@@ -1,6 +1,6 @@
 {
-  "version": "1.0.75",
-  "build": 75,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.75/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "v1.0.75: Camera PiP tách nền trong suốt thật 100% không khung viền (👻 Trong suốt Hòa nền) — chỉ giữ đúng hình người hòa vào mọi nền game (hỗ trợ cả Tách nền AI ML Kit lẫn Phông xanh khử viền)."
+  "version": "1.0.76",
+  "build": 76,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.76/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "v1.0.76: Sửa lỗi khẩn cấp Máy In 3D bị đứng hình khi người chơi tương tác (khôi phục biến nowMs bị xóa nhầm khi tắt tiếng lửa cọc cọc)."
 }
