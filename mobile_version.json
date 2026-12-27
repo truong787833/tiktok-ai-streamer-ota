@@ -1,6 +1,7 @@
 {
-    "version":  "1.0.59",
-    "build":  59,
-    "apk_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.59/TikTok-AI-Streamer-Standalone.apk",
-    "notes":  "v1.0.59: Thêm 2 mục Intro bình luận (Noel \u0026 Năm mới) gắn nhiều Video .mp4, 2 ô chỉnh từ khóa riêng, và chọn ngẫu nhiên thuần túy (kể cả trùng)."
+    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.60/TikTok-AI-Streamer-Standalone.apk",
+    "changelog":  "Đồng bộ toàn bộ tính năng PC mới nhất: thêm game Quay Rubik 3D \u0026 Máy In Chân Dung 3D Tết (nồi Bánh Chưng sôi, cây mai, 3 bộ khung Avatar Set 1/2/3, giữ giấy không mất khi tải lại), Playlist nhạc nền tự chuyển bài không lặp, đổi chữ thương hiệu tùy chỉnh, ẩn/hiện 5 icon quà \u0026 chữ thương hiệu, AI nữ xưng em, lọc tên độc hại mở rộng, cảm ơn đúng tên \u0026 số lượng quà thật, 3 lớp chống dồn Intro Pháo Hoa.",
+    "app_name":  "TikTok AI Streamer Standalone",
+    "version":  "1.0.60",
+    "build":  60
 }
