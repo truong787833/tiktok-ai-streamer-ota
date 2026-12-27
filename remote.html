@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.63</title>
+<title>Live 3D từ xa · v1.0.64</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -227,10 +227,20 @@
     </div>
     <div id="fwActions" class="col hide" style="margin-top:8px">
       <div class="chips">
+        <button id="fwGiftBarBtn" class="chip on" onclick="toggleWeb3dGift()">🎁 Dãy 5 mức quà: BẬT</button>
         <button id="fwSfxBtn" class="chip on" onclick="sendAction('fw_toggle_sfx')">🔊 Tiếng pháo</button>
         <button id="fwBlackBtn" class="chip on" onclick="sendAction('fw_toggle_remove_black')">🖤 Xóa nền đen Intro</button>
-        <button class="chip" onclick="sendAction('fw_test_team_heart')">🧡 Test Tim đội</button>
         <button class="chip" onclick="sendAction('fw_reset')">🔄 Xóa pháo</button>
+      </div>
+      <div class="chips" style="margin-top:6px">
+        <button class="chip" onclick="sendAction('fw_test_tier',{coins:1})">🌹 1 xu</button>
+        <button class="chip" onclick="sendAction('fw_test_tier',{coins:10})">🐷 10 xu</button>
+        <button class="chip" onclick="sendAction('fw_test_tier',{coins:20})">🦭 20 xu</button>
+        <button class="chip" onclick="sendAction('fw_test_tier',{coins:30})">🍩 30 xu</button>
+        <button class="chip" onclick="sendAction('fw_test_tier',{coins:100})">🎉 100 xu</button>
+        <button class="chip" onclick="sendAction('fw_test_team_heart')">🧡 Tim đội</button>
+        <button class="chip" onclick="sendAction('fw_test_noel')">🎄 Test Noel</button>
+        <button class="chip" onclick="sendAction('fw_test_newyear')">🎆 Test Năm mới</button>
       </div>
       <div class="chips">
         <button id="fwThNoel" class="chip" onclick="sendAction('fw_set_theme',{theme:'noel'})">❄️ Noel</button>
@@ -692,6 +702,12 @@ function renderState(d){
   document.getElementById('quizActions').className = isQuiz ? 'row' : 'row hide';
   document.getElementById('fwActions').className = isFw ? 'col' : 'col hide';
   const fw = d.fireworks || {};
+  const fwGiftBar = document.getElementById('fwGiftBarBtn');
+  if (fwGiftBar) {
+    const gOn = s.showGiftIcons !== false;
+    fwGiftBar.className = 'chip' + (gOn ? ' on' : '');
+    fwGiftBar.textContent = gOn ? '🎁 Dãy 5 mức quà: BẬT' : '🚫 Dãy 5 mức quà: TẮT';
+  }
   const fwSfx = document.getElementById('fwSfxBtn');
   if (fwSfx) {
     const on = fw.sfxEnabled !== false;
