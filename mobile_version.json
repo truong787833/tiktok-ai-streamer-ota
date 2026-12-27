@@ -1,6 +1,6 @@
 {
-  "version": "1.0.74",
-  "build": 74,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.74/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "v1.0.74: Thêm nút 🎧 Ép bật Mic tai nghe Bluetooth (HTC 19 / AirPods / BT) dùng chuẩn Android Bluetooth SCO & Communication Device, tự tắt Mic Duck chống xung đột mic với TikTok LIVE."
+  "version": "1.0.75",
+  "build": 75,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.75/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "v1.0.75: Camera PiP tách nền trong suốt thật 100% không khung viền (👻 Trong suốt Hòa nền) — chỉ giữ đúng hình người hòa vào mọi nền game (hỗ trợ cả Tách nền AI ML Kit lẫn Phông xanh khử viền)."
 }
