@@ -1,7 +1,7 @@
 {
   "app_name": "TikTok AI Streamer Standalone",
-  "version": "1.0.65",
-  "build": 65,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.65/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "Tự động ẩn mượt dãy 5 mức quà trên màn hình Pháo Hoa mỗi khi có pháo hoa / Avatar / Video Intro đang chạy (màn hình sạch 100% y hệt PC), tự hiện lại khi trời đêm trống."
+  "version": "1.0.66",
+  "build": 66,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.66/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "Đồng bộ sẵn 31 tọa độ khung Avatar Intro chuẩn từ PC (tự khớp vị trí, cỡ & thời gian hiện theo mã hash video); sửa lỗi xóa video cũ giúp mục 1 xu và mọi mốc thêm thoải mái nhiều video Intro chạy ngẫu nhiên; thêm bộ đếm cộng dồn số lượng quà tặng trực tiếp trên từng icon trong dãy 5 mức quà."
 }
