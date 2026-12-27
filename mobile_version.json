@@ -1,7 +1,7 @@
 {
-    "download_url":  "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.60/TikTok-AI-Streamer-Standalone.apk",
-    "changelog":  "Đồng bộ toàn bộ tính năng PC mới nhất: thêm game Quay Rubik 3D \u0026 Máy In Chân Dung 3D Tết (nồi Bánh Chưng sôi, cây mai, 3 bộ khung Avatar Set 1/2/3, giữ giấy không mất khi tải lại), Playlist nhạc nền tự chuyển bài không lặp, đổi chữ thương hiệu tùy chỉnh, ẩn/hiện 5 icon quà \u0026 chữ thương hiệu, AI nữ xưng em, lọc tên độc hại mở rộng, cảm ơn đúng tên \u0026 số lượng quà thật, 3 lớp chống dồn Intro Pháo Hoa.",
-    "app_name":  "TikTok AI Streamer Standalone",
-    "version":  "1.0.60",
-    "build":  60
+  "app_name": "TikTok AI Streamer Standalone",
+  "version": "1.0.61",
+  "build": 61,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.61/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "Thêm dãy 5 mức quà ngang gọn đẹp (4x4, 5x5, 9x9, 6x6, 7x7) ngay phía trên 5 bục Rubik 3D, bật/tắt 1 chạm bằng công tắc Hiện 5 icon quà trong tab LIVE."
 }
