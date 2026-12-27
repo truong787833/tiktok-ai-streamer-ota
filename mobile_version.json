@@ -1,6 +1,6 @@
 {
-  "version": "1.0.72",
-  "build": 72,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.72/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "v1.0.72: Thêm Khung Xuân Follow (hoa mai, hoa đào, viền ngọc vàng, dấu XUÂN TRI ÂN) cho Máy In 3D; tách bố cục lưu độc lập riêng cho từng game; tắt hẳn tiếng cọc cọc cọc khi không bật nhạc ở Máy In 3D; thêm nút Xóa mới phiên Live dễ thấy trên ĐK Từ Xa."
+  "version": "1.0.73",
+  "build": 73,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.73/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "v1.0.73: Nâng cấp độ nét Full HD 1080p toàn bộ game — mở khóa DPR 2.75 cho Rubik 3D & Máy In 3D + mặt Avatar Rubik 1024x1024 siêu nét, nền Pháo Hoa 1080p & Avatar 420px, Avatar Vẽ Tranh 3D 512px."
 }
