@@ -1,8 +1,8 @@
 {
   "app_name": "TikTok AI Streamer",
-  "version": "1.1.67",
-  "build": 168,
+  "version": "1.1.68",
+  "build": 169,
   "ota_manifest_url": "https://raw.githubusercontent.com/truong787833/tiktok-ai-streamer-ota/main/version.json",
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.67/update_v1.1.67.zip",
-  "changelog": "Nâng cấp toàn diện Rubik 3D (ưu tiên quà/follow, tăng tốc tự động, ánh sáng phòng đẹp, chống kẹt hàng đợi), Pháo Hoa 3D (đồng bộ 5 mức quà Rubik, ẩn bảng quà khi bắn, AI giọng nói tự nhiên), Vẽ Tranh 3D (Chú Bộ Đội 3D, đúng 5 mức pixel quà, Góc trưng bày tranh vĩnh viễn, chữ ký ánh kim lấp lánh, bố cục an toàn điện thoại, kéo chỉnh cột 5 quà độc lập, hàng đợi trên cao, font tiếng Việt đồng đều, CTA trung tính), chống spam & lọc tên an toàn, fix rò lệnh fw_intro_cmd."
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/v1.1.68/update_v1.1.68.zip",
+  "changelog": "Nâng cấp toàn diện Máy In Chân Dung 3D Tết (nồi Bánh Chưng sôi, cây mai, 3 bộ khung Avatar Set 1/2/3, chữ 7 sắc, tốc độ turbo, giữ giấy không mất khi F5, Full HD 1536x2304), Rubik 3D (tối ưu mượt 60fps & Full HD, bỏ 5 icon quà bục, cache UV geometry), Playlist nhạc nền nhiều bài, đổi chữ thương hiệu tùy chỉnh, ẩn/hiện 5 icon quà & chữ thương hiệu, AI nữ xưng em, lọc tên độc hại mở rộng, cảm ơn đúng tên & số lượng quà thật TikTok."
 }
