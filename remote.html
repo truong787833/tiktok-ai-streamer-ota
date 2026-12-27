@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.67</title>
+<title>Live 3D từ xa · v1.0.68</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -322,13 +322,27 @@
 
   <div class="card col">
     <h3><span>🔊 Giọng AI & Âm lượng</span></h3>
+    <div class="row" style="margin-bottom:6px">
+      <select id="personaSel" onchange="sendSetting('aiPersonaId',this.value)" style="flex:1">
+        <option value="linh">👩 Linh — Nữ trẻ trung, duyên dáng (Kore)</option>
+        <option value="baongoc">👩 Bảo Ngọc — Nữ dịu dàng, chữa lành (Leda)</option>
+        <option value="meocon">👩 Mèo Con — Nữ Gen Z năng động (Kore)</option>
+        <option value="havy">👩 Hạ Vy — Nữ kể chuyện đêm khuya (Aoede)</option>
+        <option value="ongchu">👨 Ông Chú Đêm Khuya — Nam trầm kể chuyện (Orus)</option>
+        <option value="minhkhoi">👨 Minh Khôi — Nam trầm ấm Radio (Charon)</option>
+        <option value="tuanhai">👨 Tuấn Hải — Nam hoạt bát hài hước (Puck)</option>
+        <option value="huybian">👨 Huy Bí Ẩn — Nam trầm khàn kỳ án (Fenrir)</option>
+      </select>
+    </div>
     <div class="row">
       <select id="voiceSel" onchange="sendSetting('ttsVoice',this.value)">
-        <option value="gemini-tts-Aoede">★ Gemini Aoede (Nữ trẻ)</option>
-        <option value="gemini-tts-Kore">★ Gemini Kore (Nữ trong)</option>
-        <option value="gemini-tts-Leda">★ Gemini Leda (Nữ dịu)</option>
-        <option value="gemini-tts-Puck">★ Gemini Puck (Nam vui)</option>
-        <option value="gemini-tts-Charon">★ Gemini Charon (Nam trầm)</option>
+        <option value="gemini-tts-Kore">★ Kore — Nữ trẻ trung</option>
+        <option value="gemini-tts-Aoede">★ Aoede — Nữ truyền cảm</option>
+        <option value="gemini-tts-Leda">★ Leda — Nữ dịu dàng</option>
+        <option value="gemini-tts-Puck">★ Puck — Nam hoạt bát</option>
+        <option value="gemini-tts-Charon">★ Charon — Nam trầm ấm</option>
+        <option value="gemini-tts-Orus">★ Orus — Nam trầm kể chuyện</option>
+        <option value="gemini-tts-Fenrir">★ Fenrir — Nam trầm khàn</option>
         <option value="android-tts">Android TTS (Offline nhanh)</option>
       </select>
       <button class="dark" onclick="sendAction('test_voice')">🔊 Thử</button>
@@ -617,6 +631,7 @@ function renderState(d){
   if (document.activeElement !== document.getElementById('ttUser') && s.tiktokUsername) {
     document.getElementById('ttUser').value = s.tiktokUsername;
   }
+  if (s.aiPersonaId && document.getElementById('personaSel')) document.getElementById('personaSel').value = s.aiPersonaId;
   if (s.ttsVoice) document.getElementById('voiceSel').value = s.ttsVoice;
   if (typeof s.aiVolume === 'number') {
     const v = Math.round(s.aiVolume*100);
