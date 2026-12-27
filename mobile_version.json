@@ -1,6 +1,6 @@
 {
-  "version": "1.0.71",
-  "build": 71,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.71/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "v1.0.71: Xóa thanh quà cố định phía trên ở Máy In 3D (chỉ giữ dãy 5 mức quà kéo chỉnh được); lưu cố định vĩnh viễn bố cục chỉnh từ xa + nút 💾 Lưu bố cục; bật cơ chế nhắn me/em/tui/anh/tôi tự lên hàng đợi + ưu tiên Quà > Follow > Chat miễn phí cho cả Vẽ Tranh 3D, Rubik 3D và Máy In 3D như PC."
+  "version": "1.0.72",
+  "build": 72,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.72/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "v1.0.72: Thêm Khung Xuân Follow (hoa mai, hoa đào, viền ngọc vàng, dấu XUÂN TRI ÂN) cho Máy In 3D; tách bố cục lưu độc lập riêng cho từng game; tắt hẳn tiếng cọc cọc cọc khi không bật nhạc ở Máy In 3D; thêm nút Xóa mới phiên Live dễ thấy trên ĐK Từ Xa."
 }
