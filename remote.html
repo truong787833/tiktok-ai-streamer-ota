@@ -515,37 +515,59 @@ function connectCloud(){
   document.getElementById('gate').classList.add('hide');
   openWs();
 }
+let reconnectTimer = null, authRetryTimer = null;
 function openWs(){
-  if (ws) { try { ws.close(); } catch(_){} ws = null; }
-  clearInterval(hbTimer);
+  clearTimeout(reconnectTimer); reconnectTimer = null;
+  clearInterval(hbTimer); hbTimer = null;
+  clearInterval(authRetryTimer); authRetryTimer = null;
+  if (ws) {
+    const oldWs = ws;
+    ws = null;
+    oldWs.onopen = null; oldWs.onmessage = null; oldWs.onclose = null; oldWs.onerror = null;
+    try { oldWs.close(); } catch(_){}
+  }
   connectedToPhone = false;
   document.getElementById('connDot').className = 'dot';
   document.getElementById('connText').textContent = 'Đang nối Cloud...';
   const topic = 'realtime:live-remote-' + cfg.room;
+  let curWs;
   try {
-    ws = new WebSocket(toWsUrl(cfg.url, cfg.key));
+    curWs = new WebSocket(toWsUrl(cfg.url, cfg.key));
   } catch (e) {
     document.getElementById('gErr').textContent = 'URL Supabase không hợp lệ!';
     openGate();
     return;
   }
-  ws.onopen = () => {
-    ws.send(JSON.stringify({
+  ws = curWs;
+  curWs.onopen = () => {
+    if (curWs !== ws) return;
+    curWs.send(JSON.stringify({
       topic, event:'phx_join',
       payload:{ config:{ broadcast:{ self:false, ack:false } } },
       ref: String(ref++)
     }));
     hbTimer = setInterval(()=>{
-      if (ws && ws.readyState === 1) ws.send(JSON.stringify({topic:'phoenix',event:'heartbeat',payload:{},ref:String(ref++)}));
-    }, 25000);
+      if (ws === curWs && curWs.readyState === 1) {
+        curWs.send(JSON.stringify({topic:'phoenix',event:'heartbeat',payload:{},ref:String(ref++)}));
+      }
+    }, 15000);
   };
-  ws.onmessage = (ev) => {
+  curWs.onmessage = (ev) => {
+    if (curWs !== ws) return;
     try {
       const m = JSON.parse(ev.data);
       if (m.event === 'phx_reply' && m.topic === topic) {
         if (m.payload && m.payload.status === 'ok') {
           document.getElementById('connText').textContent = 'Chờ máy LIVE...';
           sendCmd({kind:'auth'});
+          clearInterval(authRetryTimer);
+          authRetryTimer = setInterval(() => {
+            if (ws !== curWs || curWs.readyState !== 1 || connectedToPhone) {
+              clearInterval(authRetryTimer); authRetryTimer = null;
+              return;
+            }
+            sendCmd({kind:'auth'});
+          }, 4000);
         } else {
           document.getElementById('gErr').textContent = 'Không vào được Supabase — kiểm tra Anon Key!';
           openGate();
@@ -559,6 +581,7 @@ function openWs(){
           openGate();
         } else if (be === 'state' && bd) {
           connectedToPhone = true;
+          clearInterval(authRetryTimer); authRetryTimer = null;
           renderState(bd);
         } else if (be === 'ack' && bd && bd.kind === 'voice_clip') {
           document.getElementById('pttStatus').textContent = bd.ok ? '✅ Máy LIVE đã phát giọng nói!' : '⚠️ Không phát được file âm thanh';
@@ -567,13 +590,23 @@ function openWs(){
       }
     } catch(_){}
   };
-  ws.onclose = () => {
-    clearInterval(hbTimer);
+  curWs.onclose = () => {
+    if (curWs !== ws) return;
+    ws = null;
+    clearInterval(hbTimer); hbTimer = null;
+    clearInterval(authRetryTimer); authRetryTimer = null;
+    connectedToPhone = false;
     document.getElementById('connDot').className = 'dot';
     document.getElementById('connText').textContent = 'Mất kết nối, đang nối lại...';
-    setTimeout(()=>{ if(cfg.url && cfg.key) openWs(); }, 4000);
+    clearTimeout(reconnectTimer);
+    reconnectTimer = setTimeout(()=>{ if(cfg.url && cfg.key && !ws) openWs(); }, 4000);
   };
 }
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && cfg.url && cfg.key && (!ws || ws.readyState > 1)) {
+    openWs();
+  }
+});
 function sendCmd(obj){
   if (!ws || ws.readyState !== 1) return false;
   const topic = 'realtime:live-remote-' + cfg.room;
