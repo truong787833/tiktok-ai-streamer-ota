@@ -1,7 +1,7 @@
 {
   "app_name": "TikTok AI Streamer Standalone",
-  "version": "1.0.67",
-  "build": 67,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.67/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "Thêm nút 🪄 Tự ghép Intro theo chuẩn PC: chọn tất cả video Intro trên điện thoại 1 lần duy nhất → tự động nhận diện theo mã hash nội dung, xếp đúng vào các mốc 1/10/20/30/100 xu + Vào phòng/Follow/Tim đội/Noel/Năm mới và tự khớp 100% tọa độ & thời gian hiện Avatar chuẩn PC!"
+  "version": "1.0.68",
+  "build": 68,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.68/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "Đồng bộ 100% hệ thống AI giống PC: đủ 8 Nhân vật/Tính cách (4 Nữ: Linh, Bảo Ngọc, Mèo Con, Hạ Vy · 4 Nam: Ông Chú Đêm Khuya, Minh Khôi, Tuấn Hải, Huy Bí Ẩn) + đủ 7 giọng Gemini TTS (Kore, Aoede, Leda, Puck, Charon, Orus, Fenrir); tải trước âm thanh câu kế tiếp nối câu 0ms; cảm ơn quà xoay vòng 10 lời chúc tự nhiên không lặp; tối ưu tốc độ trả lời bình luận."
 }
