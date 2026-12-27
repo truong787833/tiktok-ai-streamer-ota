@@ -1,7 +1,7 @@
 {
   "app_name": "TikTok AI Streamer Standalone",
-  "version": "1.0.66",
-  "build": 66,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.66/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "Đồng bộ sẵn 31 tọa độ khung Avatar Intro chuẩn từ PC (tự khớp vị trí, cỡ & thời gian hiện theo mã hash video); sửa lỗi xóa video cũ giúp mục 1 xu và mọi mốc thêm thoải mái nhiều video Intro chạy ngẫu nhiên; thêm bộ đếm cộng dồn số lượng quà tặng trực tiếp trên từng icon trong dãy 5 mức quà."
+  "version": "1.0.67",
+  "build": 67,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.67/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "Thêm nút 🪄 Tự ghép Intro theo chuẩn PC: chọn tất cả video Intro trên điện thoại 1 lần duy nhất → tự động nhận diện theo mã hash nội dung, xếp đúng vào các mốc 1/10/20/30/100 xu + Vào phòng/Follow/Tim đội/Noel/Năm mới và tự khớp 100% tọa độ & thời gian hiện Avatar chuẩn PC!"
 }
