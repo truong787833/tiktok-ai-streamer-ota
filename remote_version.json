@@ -1,0 +1,7 @@
+{
+  "app_name": "ĐK Từ Xa LIVE",
+  "version": "1.0.1",
+  "build": 2,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/remote-v1.0.1/TikTok-AI-Remote.apk",
+  "changelog": "Tích hợp cập nhật OTA trực tiếp ngay trong app ĐK Từ Xa LIVE (nút mũi tên tải trên thanh trên cùng + tự dọn APK cũ chống phình dung lượng) và tự đồng bộ giao diện remote.html v1.0.62."
+}
