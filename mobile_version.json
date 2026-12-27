@@ -1,7 +1,7 @@
 {
   "app_name": "TikTok AI Streamer Standalone",
-  "version": "1.0.63",
-  "build": 63,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.63/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "Chuẩn hóa đúng 5 mức quà thật TikTok (🌹 1 xu · 🐷 10 xu · 🦭 20 xu · 🍩 30 xu · 🎉 100 xu) cho cả 4 game (Pháo Hoa, Rubik 3D, Máy In 3D, Vẽ Tranh 3D), xóa bảng hiệu ứng trùng bên dưới ở Pháo Hoa, và sửa dứt điểm lỗi dãy quà bị ẩn sau khi bấm Lưu & Áp dụng."
+  "version": "1.0.64",
+  "build": 64,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.64/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "Nâng cấp 10 dạng pháo hoa nổ ngẫu nhiên không lặp (Hoa cúc, Vòng đôi, Xoắn ốc 4 cánh, Cọ dừa vàng, Cánh bướm, Ngôi sao, Liễu rủ, Bão sét, Anh đào, Xoáy rồng) kèm 6 bảng màu lễ hội; đồng bộ đầy đủ nút Pháo Hoa & test Noel/Năm mới/5 mức xu lên cả app LIVE lẫn app ĐK Từ Xa LIVE."
 }
