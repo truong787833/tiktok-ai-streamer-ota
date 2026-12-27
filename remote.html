@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.61</title>
+<title>Live 3D từ xa · v1.0.62</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -196,6 +196,30 @@
       <button id="gmFw" class="chip" onclick="sendSetting('gameMode','fireworks')">🎆 Pháo Hoa Avatar</button>
       <button id="gmRubik" class="chip" onclick="sendSetting('gameMode','rubik_cube')">🧊 Quay Rubik 3D</button>
       <button id="gmPrinter" class="chip" onclick="sendSetting('gameMode','avatar_printer')">🖨️ Máy In 3D Tết</button>
+    </div>
+    <div id="web3dActions" class="col hide" style="margin-top:8px">
+      <div class="chips">
+        <button id="w3GiftBtn" class="chip on" onclick="toggleWeb3dGift()">🎁 Dãy 5 mức quà: BẬT</button>
+        <button id="w3BrandBtn" class="chip on" onclick="toggleWeb3dBrand()">🏷️ Chữ thương hiệu: BẬT</button>
+      </div>
+      <div id="w3FrameRow" class="chips" style="margin-top:6px">
+        <button id="w3Set1" class="chip on" onclick="sendSetting('printerFrameSet','set1')">🖼️ Bộ 1: Cổ điển</button>
+        <button id="w3Set2" class="chip" onclick="sendSetting('printerFrameSet','set2')">🏮 Bộ 2: Hoàng Gia Tết</button>
+        <button id="w3Set3" class="chip" onclick="sendSetting('printerFrameSet','set3')">🌸 Bộ 3: Đào &amp; Lồng Đèn</button>
+      </div>
+      <div class="row" style="margin-top:6px">
+        <input id="w3BrandInput" type="text" placeholder="Chữ thương hiệu (vd: ꧁༺ℭɦú βộ Độ¡༻꧂)" style="flex:1" />
+        <button class="dark" onclick="applyWeb3dBrandText()">💾 Đổi chữ</button>
+      </div>
+      <div id="w3TestRow" class="chips" style="margin-top:6px">
+        <button class="chip" onclick="sendAction('web3d_test_free')">🧪 Test Free</button>
+        <button class="chip" onclick="sendAction('web3d_test_follow')">⭐ Test Follow</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:1})">🎁 Mức 1</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:5})">🎁 Mức 2</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:10})">🎁 Mức 3</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:20})">🎁 Mức 4</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:30})">🎁 Mức 5</button>
+      </div>
     </div>
     <div id="quizActions" class="row hide" style="margin-top:8px">
       <button class="dark" style="flex:1" onclick="sendAction('quiz_reveal')">👁️ Mở đáp án ngay</button>
@@ -635,6 +659,36 @@ function renderState(d){
   document.getElementById('gmFw').className = 'chip' + (isFw ? ' on' : '');
   if (document.getElementById('gmRubik')) document.getElementById('gmRubik').className = 'chip' + (gm === 'rubik_cube' ? ' on' : '');
   if (document.getElementById('gmPrinter')) document.getElementById('gmPrinter').className = 'chip' + (gm === 'avatar_printer' ? ' on' : '');
+  const isW3 = gm === 'rubik_cube' || gm === 'avatar_printer';
+  const showW3Panel = isW3 || gm === 'painter';
+  const w3Act = document.getElementById('web3dActions');
+  if (w3Act) w3Act.className = showW3Panel ? 'col' : 'col hide';
+  const w3Gift = document.getElementById('w3GiftBtn');
+  if (w3Gift) {
+    const on = s.showGiftIcons !== false;
+    w3Gift.className = 'chip' + (on ? ' on' : '');
+    w3Gift.textContent = on ? '🎁 Dãy 5 mức quà: BẬT' : '🚫 Dãy 5 mức quà: TẮT';
+  }
+  const w3Brand = document.getElementById('w3BrandBtn');
+  if (w3Brand) {
+    const bOn = s.showBrandText !== false;
+    w3Brand.className = 'chip' + (bOn ? ' on' : '');
+    w3Brand.textContent = bOn ? '🏷️ Chữ thương hiệu: BẬT' : '🚫 Chữ thương hiệu: TẮT';
+  }
+  const fSet = s.printerFrameSet || 'set1';
+  if (document.getElementById('w3FrameRow')) {
+    document.getElementById('w3FrameRow').className = (gm === 'avatar_printer' || gm === 'painter') ? 'chips' : 'chips hide';
+    document.getElementById('w3Set1').className = 'chip' + (fSet === 'set1' ? ' on' : '');
+    document.getElementById('w3Set2').className = 'chip' + (fSet === 'set2' ? ' on' : '');
+    document.getElementById('w3Set3').className = 'chip' + (fSet === 'set3' ? ' on' : '');
+  }
+  if (document.getElementById('w3TestRow')) {
+    document.getElementById('w3TestRow').className = isW3 ? 'chips' : 'chips hide';
+  }
+  const bInp = document.getElementById('w3BrandInput');
+  if (bInp && document.activeElement !== bInp && s.brandText) {
+    bInp.value = s.brandText;
+  }
   document.getElementById('quizActions').className = isQuiz ? 'row' : 'row hide';
   document.getElementById('fwActions').className = isFw ? 'col' : 'col hide';
   const fw = d.fireworks || {};
@@ -855,6 +909,20 @@ function addFwTier() {
   sendAction('fw_add_tier', {coins: v});
   inp.value = '';
 }
+function toggleWeb3dGift() {
+  const s = (lastState && lastState.settings) || {};
+  sendSetting('showGiftIcons', !(s.showGiftIcons !== false));
+}
+function toggleWeb3dBrand() {
+  const s = (lastState && lastState.settings) || {};
+  sendSetting('showBrandText', !(s.showBrandText !== false));
+}
+function applyWeb3dBrandText() {
+  const inp = document.getElementById('w3BrandInput');
+  const v = (inp ? inp.value : '').trim();
+  if (!v) return;
+  sendSetting('brandText', v);
+}
 function renderStageMirror(){
   const stage = document.getElementById('stage916');
   if (!stage) return;
@@ -862,20 +930,22 @@ function renderStageMirror(){
   const gm = s.gameMode || 'painter';
   const isQuiz = gm === 'quiz_abcd';
   const isFw = gm === 'fireworks';
-  stage.className = 'stage916' + (isQuiz ? ' quiz-bg' : (isFw ? ' fw-bg' : ''));
+  const isW3 = gm === 'rubik_cube' || gm === 'avatar_printer';
+  stage.className = 'stage916' + (isQuiz ? ' quiz-bg' : ((isFw || isW3) ? ' fw-bg' : ''));
 
   const chipsEl = document.getElementById('boxChips');
   chipsEl.innerHTML = BOX_META.filter(([k]) => {
     if (isQuiz && PAINTER_ONLY_BOXES.has(k)) return false;
-    if (isFw && (k === 'topStats' || k === 'recentBar' || k === 'statusBadge' || k === 'board')) return false;
+    if ((isFw || isW3) && (k === 'topStats' || k === 'recentBar' || k === 'statusBadge' || k === 'board')) return false;
     return true;
   }).map(([k,lbl]) => {
     const b = getBoxData(k);
-    return `<button class="chip ${selBox===k?'on':''}" onclick="selectBox('${k}')">${b.visible?'':'🚫 '}${lbl}</button>`;
+    const niceLbl = k === 'bottomHud' ? '🎁 Dãy 5 mức quà' : lbl;
+    return `<button class="chip ${selBox===k?'on':''}" onclick="selectBox('${k}')">${b.visible?'':'🚫 '}${niceLbl}</button>`;
   }).join('');
 
   if (isQuiz && PAINTER_ONLY_BOXES.has(selBox)) selBox = 'board';
-  if (isFw && (selBox === 'topStats' || selBox === 'recentBar' || selBox === 'statusBadge' || selBox === 'board')) selBox = 'bottomHud';
+  if ((isFw || isW3) && (selBox === 'topStats' || selBox === 'recentBar' || selBox === 'statusBadge' || selBox === 'board')) selBox = 'bottomHud';
   const cur = getBoxData(selBox);
   const meta = BOX_META.find(([k]) => k === selBox) || ['board','Bảng chính'];
   document.getElementById('selBoxName').textContent = meta[1];
@@ -892,7 +962,7 @@ function renderStageMirror(){
   const html = [];
   for (const [k, lbl] of BOX_META) {
     if (isQuiz && PAINTER_ONLY_BOXES.has(k)) continue;
-    if (isFw && (k === 'topStats' || k === 'recentBar' || k === 'statusBadge' || k === 'board')) continue;
+    if ((isFw || isW3) && (k === 'topStats' || k === 'recentBar' || k === 'statusBadge' || k === 'board')) continue;
     if (k === 'cameraPip' && !s.cameraPipEnabled) continue;
     const b = getBoxData(k);
     const cls = ['sbox', selBox===k?'sel':'', b.visible?'':'hidden-box'].join(' ').trim();
@@ -907,9 +977,13 @@ function renderStageMirror(){
         const fwT = (lastState && lastState.fireworks && Array.isArray(lastState.fireworks.customTiers))
           ? lastState.fireworks.customTiers.map(c => c.coins + ' xu').join(' · ')
           : '10 xu · 20 xu';
-        inner = `✨ Hiệu ứng intro siêu đẹp · ${fwT}`;
+        inner = `🎁 5 mức quà · ${fwT}`;
+      } else if (gm === 'rubik_cube') {
+        inner = `🎁 4×4 · 5×5 · 9×9 · 6×6 · 7×7`;
+      } else if (gm === 'avatar_printer') {
+        inner = `🎁 Mức 1 · Mức 2 · Mức 3 · Mức 4 · Mức 5`;
       } else {
-        inner = `1xu · 5xu · 10xu · 30xu · 100xu · 299xu`;
+        inner = `🎁 32×32 · 64×64 · 128×128 · 200×200 · 320×320`;
       }
     }
     else if (k === 'cameraPip') inner = `<div class="sbox-cam ${camShape}" style="width:62px">📷 LIVE</div>`;
