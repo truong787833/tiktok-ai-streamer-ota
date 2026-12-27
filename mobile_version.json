@@ -1,7 +1,7 @@
 {
   "app_name": "TikTok AI Streamer Standalone",
-  "version": "1.0.61",
-  "build": 61,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.61/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "Thêm dãy 5 mức quà ngang gọn đẹp (4x4, 5x5, 9x9, 6x6, 7x7) ngay phía trên 5 bục Rubik 3D, bật/tắt 1 chạm bằng công tắc Hiện 5 icon quà trong tab LIVE."
+  "version": "1.0.62",
+  "build": 62,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.62/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "Đồng bộ dãy 5 mức quà icon đẹp cho cả 4 game (Rubik 3D, Máy In 3D, Vẽ Tranh 3D, Pháo Hoa) kéo thả/phóng thu/ẩn hiện tự do cả trên máy LIVE lẫn app ĐK Từ Xa khi đang LIVE; thêm 2 bộ khung Tết (Hoàng Gia Tết & Đào Lồng Đèn) cho Vẽ Tranh 3D; bảo toàn 100% quà, Top, bục Rubik & giấy đã in khi chuyển game qua lại."
 }
