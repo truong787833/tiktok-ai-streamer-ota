@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.62</title>
+<title>Live 3D từ xa · v1.0.63</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -214,11 +214,11 @@
       <div id="w3TestRow" class="chips" style="margin-top:6px">
         <button class="chip" onclick="sendAction('web3d_test_free')">🧪 Test Free</button>
         <button class="chip" onclick="sendAction('web3d_test_follow')">⭐ Test Follow</button>
-        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:1})">🎁 Mức 1</button>
-        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:5})">🎁 Mức 2</button>
-        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:10})">🎁 Mức 3</button>
-        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:20})">🎁 Mức 4</button>
-        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:30})">🎁 Mức 5</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:1})">🌹 1 xu</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:10})">🐷 10 xu</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:20})">🦭 20 xu</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:30})">🍩 30 xu</button>
+        <button class="chip" onclick="sendAction('web3d_test_gift',{coins:100})">🎉 100 xu</button>
       </div>
     </div>
     <div id="quizActions" class="row hide" style="margin-top:8px">
@@ -974,16 +974,13 @@ function renderStageMirror(){
     else if (k === 'statusBadge') inner = p.drawing ? `🖌️ Đang vẽ ${esc(p.username)} (${p.res||32}px)` : `🎨 XƯỞNG VẼ 3D`;
     else if (k === 'bottomHud') {
       if (isFw) {
-        const fwT = (lastState && lastState.fireworks && Array.isArray(lastState.fireworks.customTiers))
-          ? lastState.fireworks.customTiers.map(c => c.coins + ' xu').join(' · ')
-          : '10 xu · 20 xu';
-        inner = `🎁 5 mức quà · ${fwT}`;
+        inner = `🎁 1 xu · 10 xu · 20 xu · 30 xu · 100 xu`;
       } else if (gm === 'rubik_cube') {
-        inner = `🎁 4×4 · 5×5 · 9×9 · 6×6 · 7×7`;
+        inner = `🎁 4×4 (1) · 5×5 (10) · 9×9 (100) · 6×6 (20) · 7×7 (30)`;
       } else if (gm === 'avatar_printer') {
-        inner = `🎁 Mức 1 · Mức 2 · Mức 3 · Mức 4 · Mức 5`;
+        inner = `🎁 1 xu · 10 xu · 20 xu · 30 xu · 100 xu`;
       } else {
-        inner = `🎁 32×32 · 64×64 · 128×128 · 200×200 · 320×320`;
+        inner = `🎁 80×80 (1) · 96×96 (10) · 128×128 (20) · 160×160 (30) · 320×320 (100)`;
       }
     }
     else if (k === 'cameraPip') inner = `<div class="sbox-cam ${camShape}" style="width:62px">📷 LIVE</div>`;
