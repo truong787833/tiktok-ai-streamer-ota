@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Live 3D từ xa · v1.0.59</title>
+<title>Live 3D từ xa · v1.0.60</title>
 <style>
   :root {
     --bg:#060b16; --bg2:#0b1326; --card:rgba(16,25,44,.88); --card2:#0d1527;
@@ -194,6 +194,8 @@
       <button id="gmPainter" class="chip on" onclick="sendSetting('gameMode','painter')">🎨 Vẽ Tranh 3D</button>
       <button id="gmQuiz" class="chip" onclick="sendSetting('gameMode','quiz_abcd')">❓ Hỏi ABCD (Bộ 20 · 15s)</button>
       <button id="gmFw" class="chip" onclick="sendSetting('gameMode','fireworks')">🎆 Pháo Hoa Avatar</button>
+      <button id="gmRubik" class="chip" onclick="sendSetting('gameMode','rubik_cube')">🧊 Quay Rubik 3D</button>
+      <button id="gmPrinter" class="chip" onclick="sendSetting('gameMode','avatar_printer')">🖨️ Máy In 3D Tết</button>
     </div>
     <div id="quizActions" class="row hide" style="margin-top:8px">
       <button class="dark" style="flex:1" onclick="sendAction('quiz_reveal')">👁️ Mở đáp án ngay</button>
@@ -631,6 +633,8 @@ function renderState(d){
   document.getElementById('gmPainter').className = 'chip' + (gm === 'painter' ? ' on' : '');
   document.getElementById('gmQuiz').className = 'chip' + (isQuiz ? ' on' : '');
   document.getElementById('gmFw').className = 'chip' + (isFw ? ' on' : '');
+  if (document.getElementById('gmRubik')) document.getElementById('gmRubik').className = 'chip' + (gm === 'rubik_cube' ? ' on' : '');
+  if (document.getElementById('gmPrinter')) document.getElementById('gmPrinter').className = 'chip' + (gm === 'avatar_printer' ? ' on' : '');
   document.getElementById('quizActions').className = isQuiz ? 'row' : 'row hide';
   document.getElementById('fwActions').className = isFw ? 'col' : 'col hide';
   const fw = d.fireworks || {};
