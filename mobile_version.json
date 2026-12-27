@@ -1,7 +1,6 @@
 {
-  "app_name": "TikTok AI Streamer Standalone",
-  "version": "1.0.69",
-  "build": 69,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.69/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "Căn chuẩn từng pixel tâm vòng tròn Avatar theo tỷ lệ aspect-cover của video Intro (hết lệch lên trên) + bù 0.26s mở đầu video khớp đúng tích tắc mở vòng; đưa Avatar nằm SAU lớp video Intro trong suốt (behindVideo) giống hệt PC; thêm pháo hoa tự bắn nền ngẫu nhiên khi phòng chưa có người."
+  "version": "1.0.70",
+  "build": 70,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.70/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "v1.0.70: Shader Intro Screen như PC (hết đốm đỏ/đen che Avatar) + nút ✨ Sau video; sửa fitScale (min) khớp 100% vòng tròn trên màn hình dài 20:9; Tự ghép Intro PC đầy đủ 100% (1/10/20/30/100 xu + Vào phòng + Follow + Tim đội + Lời chúc Noel/Năm mới)."
 }
