@@ -1,9 +1,9 @@
 {
-  "version": "1.0.79",
-  "build": 79,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.79/TikTok-AI-Streamer-Standalone.apk",
+  "version": "1.0.80",
+  "build": 80,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.80/TikTok-AI-Streamer-Standalone.apk",
   "web3d_patch_version": 0,
   "web3d_patch_url": "",
   "web3d_patch_changelog": "",
-  "changelog": "v1.0.79: Chế độ đọc nguyên văn bình luận — AI chỉ đọc đúng nội dung bình luận an toàn của người xem, không đọc tên người nhắn và không tự trả lời thêm (0ms chờ AI nghĩ)."
+  "changelog": "v1.0.80: Thêm Nhân vật MC Clip PiP (KHÔNG khung camera) ngay trên màn hình game — kéo thả tự do, hỗ trợ nhiều nhân vật (Chú bộ đội phòng ngủ, Nữ MC, + Thêm nhân vật), 4 clip Ngồi im / Đang nói / Vẫy tay / Cảm ơn quà, kèm xóa nền đen GLSL 60fps & viền mờ hòa nền."
 }
