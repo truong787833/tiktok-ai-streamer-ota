@@ -1,6 +1,6 @@
 {
-  "version": "1.0.76",
-  "build": 76,
-  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.76/TikTok-AI-Streamer-Standalone.apk",
-  "changelog": "v1.0.76: Sửa lỗi khẩn cấp Máy In 3D bị đứng hình khi người chơi tương tác (khôi phục biến nowMs bị xóa nhầm khi tắt tiếng lửa cọc cọc)."
+  "version": "1.0.77",
+  "build": 77,
+  "download_url": "https://github.com/truong787833/tiktok-ai-streamer-ota/releases/download/mobile-v1.0.77/TikTok-AI-Streamer-Standalone.apk",
+  "changelog": "v1.0.77: Khắc phục chuẩn xác phần hạ nhạc khi AI nói trên Mobile (đồng bộ đường cong âm lượng _curveVol, chỉ hạ đúng lúc âm thanh AI bắt đầu phát và hồi mượt lại sau 350ms). Không sửa bất kỳ tính năng nào khác."
 }
